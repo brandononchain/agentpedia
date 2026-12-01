@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:544df19eb05910a4c201980b39b45b70743a0e3b47c8d9745953f6289258808b",
+  "id": "skill-gtm-operating-cadence",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-operating-cadence"
+  },
+  "tier": "listed"
+}

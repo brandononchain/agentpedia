@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c552dc1c54e13ba03b3e19cc54f00a15c25a7db797e7390e5357661cbcec5bce",
+  "id": "skill-macro-regime-detector",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "macro-regime-detector"
+  },
+  "tier": "listed"
+}
