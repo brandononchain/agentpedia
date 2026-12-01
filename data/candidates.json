@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3809,
-    "imported": 56,
+    "queued": 3799,
+    "imported": 66,
     "rejected": 27,
     "discovered": 6693
   },
@@ -525,8 +525,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/systematic-debugging"
     },
     {
       "name": "test-driven-development",
@@ -1533,8 +1533,8 @@
       "licenseState": "compatible",
       "shelf": "docs-writing",
       "score": 178.47,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/docs-writing/architecture-blueprint-generator"
     },
     {
       "name": "study-plan",
@@ -1557,8 +1557,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 178.42,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/typescript-mcp-server-generator"
     },
     {
       "name": "java-junit",
@@ -3189,8 +3189,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 173.96,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-operating-cadence"
     },
     {
       "name": "bigquery-migration-sql-translator",
@@ -19569,8 +19569,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/growth-loops"
     },
     {
       "name": "gtars",
@@ -22473,8 +22473,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 144.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/productivity/office-hours"
     },
     {
       "name": "patterns",
@@ -22677,8 +22677,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.85,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/macro-regime-detector"
     },
     {
       "name": "economic-calendar-fetcher",
@@ -23313,8 +23313,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 142.33,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/k12-lesson-differentiation"
     },
     {
       "name": "drawdown-circuit-breaker",
@@ -31233,8 +31233,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-debrief"
     },
     {
       "name": "asb-interview-goals",
@@ -43137,8 +43137,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 118.95,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/developer-tutorial"
     },
     {
       "name": "devtools-business-model",
