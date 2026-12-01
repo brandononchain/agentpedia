@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3039615af082ff4d73313ea54da968a8f5170040731a95d197596f7d1cfcd437",
+  "id": "skill-asb-interview-debrief",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "asb-interview-debrief"
+  },
+  "tier": "listed"
+}

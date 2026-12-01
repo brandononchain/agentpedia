@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fdd1261554d113cdad63ec05ecd8edc445a54233ba2e5de2b902d0c201a3984f",
+  "id": "skill-architecture-blueprint-generator",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "architecture-blueprint-generator"
+  },
+  "tier": "listed"
+}
