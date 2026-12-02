@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:4eca1d506e4a494002e3632315d6f0ececc727dbbcffe541f2a18545edfcd6bf",
+  "id": "skill-customer-escalation",
+  "issuedAt": "2026-12-02",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ea25100e2bda27d7f1c21f954c5b2602a79ad3dd",
+  "subject": {
+    "kind": "skill",
+    "name": "customer-escalation"
+  },
+  "tier": "listed"
+}

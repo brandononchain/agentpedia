@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1c5854c705d1721d711ddad2cd6867ba79f1f4b4fc18f0fb278dd64d070b95a7",
+  "id": "skill-beachhead-segment",
+  "issuedAt": "2026-12-02",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ea25100e2bda27d7f1c21f954c5b2602a79ad3dd",
+  "subject": {
+    "kind": "skill",
+    "name": "beachhead-segment"
+  },
+  "tier": "listed"
+}

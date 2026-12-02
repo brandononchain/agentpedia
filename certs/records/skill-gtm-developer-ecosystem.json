@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f82893b71f31b391bd6a9020b1be2b5f83a5949f0f563c5442c3360d9bb9d0d3",
+  "id": "skill-gtm-developer-ecosystem",
+  "issuedAt": "2026-12-02",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ea25100e2bda27d7f1c21f954c5b2602a79ad3dd",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-developer-ecosystem"
+  },
+  "tier": "listed"
+}
