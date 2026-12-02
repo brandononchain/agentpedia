@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c7cbe186eb296e30bf00c36eedf7653de6fa5965f32907dd276568143d7cd568",
+  "id": "skill-campaign-plan",
+  "issuedAt": "2026-12-02",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ea25100e2bda27d7f1c21f954c5b2602a79ad3dd",
+  "subject": {
+    "kind": "skill",
+    "name": "campaign-plan"
+  },
+  "tier": "listed"
+}

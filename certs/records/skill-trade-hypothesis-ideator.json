@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e57908263e5e5b00e53e5a904626e2826d1d0f96b7b92bb25f2c750778382807",
+  "id": "skill-trade-hypothesis-ideator",
+  "issuedAt": "2026-12-02",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ea25100e2bda27d7f1c21f954c5b2602a79ad3dd",
+  "subject": {
+    "kind": "skill",
+    "name": "trade-hypothesis-ideator"
+  },
+  "tier": "listed"
+}

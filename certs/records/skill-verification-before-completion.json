@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:88d0687e298b95c7e3ec9ac6c9cf5b4ef350b7c678e17f349c3f973f1d593481",
+  "id": "skill-verification-before-completion",
+  "issuedAt": "2026-12-02",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ea25100e2bda27d7f1c21f954c5b2602a79ad3dd",
+  "subject": {
+    "kind": "skill",
+    "name": "verification-before-completion"
+  },
+  "tier": "listed"
+}
