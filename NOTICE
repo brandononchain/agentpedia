@@ -121,3 +121,5 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/anthropics/financial-services/blob/3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f/plugins/partner-built/lseg/skills/option-vol-analysis/SKILL.md
 - asb-interview-questions, Copyright Jason Cohen, CC-BY-4.0
   Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-questions/SKILL.md
+- seo-audit, Copyright (c) 2026 Akii, MIT
+  Source: https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/blob/aed4de4e3beb80b812c82f628e5a40c36477f15c/skills/seo-audit/SKILL.md
