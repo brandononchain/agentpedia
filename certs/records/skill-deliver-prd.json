@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c54ca5d516044797078bab7763a8919221d6c0894e7034e9b2cb8b9a531f5776",
+  "id": "skill-deliver-prd",
+  "issuedAt": "2026-12-03",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "fcfa9c679803bdd4c5cfa86d2130216d2323bd87",
+  "subject": {
+    "kind": "skill",
+    "name": "deliver-prd"
+  },
+  "tier": "listed"
+}

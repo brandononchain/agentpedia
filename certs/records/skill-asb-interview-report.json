@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3855dc27fd4f5819bceefb6a0a3314b0bb34523947bd6aecddbb8d7d79511864",
+  "id": "skill-asb-interview-report",
+  "issuedAt": "2026-12-03",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "fcfa9c679803bdd4c5cfa86d2130216d2323bd87",
+  "subject": {
+    "kind": "skill",
+    "name": "asb-interview-report"
+  },
+  "tier": "listed"
+}

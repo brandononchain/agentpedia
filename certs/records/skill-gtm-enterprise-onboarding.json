@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d5803638110e926491686c0fcdf58b989c8935cd81a77cca76be9048fa676974",
+  "id": "skill-gtm-enterprise-onboarding",
+  "issuedAt": "2026-12-03",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "fcfa9c679803bdd4c5cfa86d2130216d2323bd87",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-enterprise-onboarding"
+  },
+  "tier": "listed"
+}
