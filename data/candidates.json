@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3809,
-    "imported": 56,
-    "rejected": 27,
+    "queued": 3769,
+    "imported": 66,
+    "rejected": 57,
     "discovered": 6693
   },
   "candidates": [
@@ -525,8 +525,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "test-driven-development",
@@ -1533,8 +1533,8 @@
       "licenseState": "compatible",
       "shelf": "docs-writing",
       "score": 178.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "study-plan",
@@ -1557,8 +1557,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 178.42,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "java-junit",
@@ -2397,8 +2397,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.83,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/go-mcp-server-generator"
     },
     {
       "name": "power-bi-dax-optimization",
@@ -3177,8 +3177,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 174.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-enterprise-onboarding"
     },
     {
       "name": "gtm-operating-cadence",
@@ -3189,8 +3189,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 173.96,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "bigquery-migration-sql-translator",
@@ -3549,8 +3549,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 169.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 50: error link.relative.missing: relative path does not exist: references/remote-http-scaffold.md; error link.relative.missing: relative path does not exist: references/deploy-cloudflare-workers.md"
     },
     {
       "name": "summarize-interview",
@@ -3765,8 +3765,8 @@
       "licenseState": "compatible",
       "shelf": "data-analysis",
       "score": 168.01,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "grill-me",
@@ -3921,8 +3921,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 167.72,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "draft-outreach",
@@ -4329,8 +4329,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "customer-research",
@@ -4545,8 +4545,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "start",
@@ -5553,8 +5553,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 162.26,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "demand-draft",
@@ -12561,8 +12561,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "gtm-enterprise-account-planning",
@@ -16785,8 +16785,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "verify-agent-action",
@@ -17109,8 +17109,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "alphagenome-single-variant-analysis",
@@ -17121,8 +17121,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "alphagenome-variant-impact-score",
@@ -17133,8 +17133,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "chembl-database",
@@ -17145,8 +17145,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn security.absolute-path: hardcoded absolute path: /tmp/status.json"
     },
     {
       "name": "clinical-trials-database",
@@ -17157,8 +17157,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "clinvar-database",
@@ -17169,8 +17169,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "credentials",
@@ -17181,8 +17181,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: generic credential helper, not an education skill, and the adaptation was truncated"
     },
     {
       "name": "dbsnp-database",
@@ -17193,8 +17193,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "embl-ebi-ols",
@@ -17205,8 +17205,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "encode-ccres-database",
@@ -18753,8 +18753,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.47,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/deliver-prd"
     },
     {
       "name": "13c-metabolic-flux",
@@ -18861,8 +18861,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/ansoff-matrix"
     },
     {
       "name": "arbor",
@@ -18909,8 +18909,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "benchling-integration",
@@ -18969,8 +18969,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-experiments-existing"
     },
     {
       "name": "brainstorm-experiments-new",
@@ -18981,8 +18981,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-experiments-new"
     },
     {
       "name": "brainstorm-ideas-existing",
@@ -19017,8 +19017,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-okrs"
     },
     {
       "name": "bulk-rnaseq",
@@ -19041,8 +19041,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/business-model"
     },
     {
       "name": "cantera",
@@ -19569,8 +19569,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "gtars",
@@ -22473,8 +22473,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 144.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "patterns",
@@ -22641,8 +22641,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.97,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/position-sizer"
     },
     {
       "name": "xlsx",
@@ -22677,8 +22677,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.85,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "economic-calendar-fetcher",
@@ -23049,8 +23049,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.54,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "kanchi-dividend-sop",
@@ -23313,8 +23313,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 142.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "drawdown-circuit-breaker",
@@ -31233,8 +31233,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "asb-interview-goals",
@@ -31245,8 +31245,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "asb-interview-report",
@@ -31257,8 +31257,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-report"
     },
     {
       "name": "asb-interview-hypotheses",
@@ -43137,8 +43137,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 118.95,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, or seo-audit submission)"
     },
     {
       "name": "devtools-business-model",
