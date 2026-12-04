@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f7ccda3af0bdfa226fabf4da87390635bd9faddd676797534342e90d3252ce3b",
+  "id": "skill-asb-interview-learning",
+  "issuedAt": "2026-12-04",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "0b0f7be9cd742fefc95a78bc1c72e7f3bf0a9429",
+  "subject": {
+    "kind": "skill",
+    "name": "asb-interview-learning"
+  },
+  "tier": "listed"
+}
