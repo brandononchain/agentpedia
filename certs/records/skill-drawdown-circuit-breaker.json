@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0d819f6f1a6719cbc0f8623d3896eae756ee2933e9e90cfca1976b52647d8c1b",
+  "id": "skill-drawdown-circuit-breaker",
+  "issuedAt": "2026-12-04",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "0b0f7be9cd742fefc95a78bc1c72e7f3bf0a9429",
+  "subject": {
+    "kind": "skill",
+    "name": "drawdown-circuit-breaker"
+  },
+  "tier": "listed"
+}

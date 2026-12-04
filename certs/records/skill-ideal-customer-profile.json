@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d53fc6d81e8b737467a3f0420a26b70a0eaaff39725695c3adddfa628d7511dd",
+  "id": "skill-ideal-customer-profile",
+  "issuedAt": "2026-12-04",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "0b0f7be9cd742fefc95a78bc1c72e7f3bf0a9429",
+  "subject": {
+    "kind": "skill",
+    "name": "ideal-customer-profile"
+  },
+  "tier": "listed"
+}

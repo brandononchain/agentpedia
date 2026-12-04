@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:231b1696cfd9854f55fb04dd3c0a3a13fa11f31176ad6856284a29469d5bcdc0",
+  "id": "skill-content-strategy",
+  "issuedAt": "2026-12-04",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "0b0f7be9cd742fefc95a78bc1c72e7f3bf0a9429",
+  "subject": {
+    "kind": "skill",
+    "name": "content-strategy"
+  },
+  "tier": "listed"
+}
