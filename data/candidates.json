@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3809,
-    "imported": 56,
-    "rejected": 27,
+    "queued": 3768,
+    "imported": 66,
+    "rejected": 58,
     "discovered": 6693
   },
   "candidates": [
@@ -201,8 +201,8 @@
       "licenseState": "compatible",
       "shelf": "devops-cloud",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/devops-cloud/ci-cd-and-automation"
     },
     {
       "name": "code-review-and-quality",
@@ -525,8 +525,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "test-driven-development",
@@ -1533,8 +1533,8 @@
       "licenseState": "compatible",
       "shelf": "docs-writing",
       "score": 178.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "study-plan",
@@ -1557,8 +1557,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 178.42,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "java-junit",
@@ -2397,8 +2397,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.83,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "power-bi-dax-optimization",
@@ -2421,8 +2421,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.83,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/rust-mcp-server-generator"
     },
     {
       "name": "breakdown-epic-pm",
@@ -3177,8 +3177,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 174.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "gtm-operating-cadence",
@@ -3189,8 +3189,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 173.96,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "bigquery-migration-sql-translator",
@@ -3765,8 +3765,8 @@
       "licenseState": "compatible",
       "shelf": "data-analysis",
       "score": 168.01,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "grill-me",
@@ -3921,8 +3921,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 167.72,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "draft-outreach",
@@ -4329,8 +4329,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "customer-research",
@@ -4545,8 +4545,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "start",
@@ -5553,8 +5553,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 162.26,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "demand-draft",
@@ -12561,8 +12561,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "gtm-enterprise-account-planning",
@@ -16785,8 +16785,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "verify-agent-action",
@@ -17721,8 +17721,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/content-strategy"
     },
     {
       "name": "conversion-tracking",
@@ -18753,8 +18753,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "13c-metabolic-flux",
@@ -18861,8 +18861,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "arbor",
@@ -18909,8 +18909,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "benchling-integration",
@@ -18969,8 +18969,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "brainstorm-experiments-new",
@@ -18981,8 +18981,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "brainstorm-ideas-existing",
@@ -19017,8 +19017,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "bulk-rnaseq",
@@ -19041,8 +19041,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "cantera",
@@ -19569,8 +19569,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "gtars",
@@ -19629,8 +19629,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/ideal-customer-profile"
     },
     {
       "name": "identify-assumptions-existing",
@@ -19749,8 +19749,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "lab-hardware-cad",
@@ -19809,8 +19809,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/lean-canvas"
     },
     {
       "name": "liteparse",
@@ -20433,8 +20433,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/prioritize-assumptions"
     },
     {
       "name": "prioritize-features",
@@ -22473,8 +22473,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 144.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "patterns",
@@ -22641,8 +22641,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.97,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "xlsx",
@@ -22677,8 +22677,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.85,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "economic-calendar-fetcher",
@@ -23049,8 +23049,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.54,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "kanchi-dividend-sop",
@@ -23313,8 +23313,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 142.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "drawdown-circuit-breaker",
@@ -23325,8 +23325,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.29,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/drawdown-circuit-breaker"
     },
     {
       "name": "pre-trade-discipline-gate",
@@ -31233,8 +31233,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "asb-interview-goals",
@@ -31245,8 +31245,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "asb-interview-report",
@@ -31257,8 +31257,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "asb-interview-hypotheses",
@@ -31269,8 +31269,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-hypotheses"
     },
     {
       "name": "asb-interview-learning",
@@ -31281,8 +31281,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-learning"
     },
     {
       "name": "asb-interview-questions",
@@ -43113,8 +43113,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 118.95,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/developer-first-gtm"
     },
     {
       "name": "developer-keyword-research",
@@ -43137,8 +43137,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 118.95,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in an open pull request (daily drop 2026-12-01, 2026-12-02, 2026-12-03, or Akii SEO audit)"
     },
     {
       "name": "devtools-business-model",

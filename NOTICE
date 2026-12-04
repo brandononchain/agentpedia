@@ -121,3 +121,23 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/anthropics/financial-services/blob/3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f/plugins/partner-built/lseg/skills/option-vol-analysis/SKILL.md
 - asb-interview-questions, Copyright Jason Cohen, CC-BY-4.0
   Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-questions/SKILL.md
+- ideal-customer-profile, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/ideal-customer-profile/SKILL.md
+- prioritize-assumptions, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md
+- asb-interview-hypotheses, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-hypotheses/SKILL.md
+- asb-interview-learning, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-learning/SKILL.md
+- rust-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/rust-mcp-server-generator/SKILL.md
+- ci-cd-and-automation, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/ci-cd-and-automation/SKILL.md
+- content-strategy, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/content-strategy/SKILL.md
+- developer-first-gtm, Copyright (c) 2026 Samuel Berthe, MIT
+  Source: https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/developer-first-gtm/SKILL.md
+- drawdown-circuit-breaker, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/ca0a3584733b132e78c75e1149c8889c84aca1ef/skills/drawdown-circuit-breaker/SKILL.md
+- lean-canvas, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/lean-canvas/SKILL.md
