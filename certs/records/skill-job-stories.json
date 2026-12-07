@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2aed186f3137840b99b370bf59636ba909e38f7696797d93b6bd28304526ada5",
+  "id": "skill-job-stories",
+  "issuedAt": "2026-12-07",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "a7a29bffc6fdb11e9b16fe114211a572b546d0f7",
+  "subject": {
+    "kind": "skill",
+    "name": "job-stories"
+  },
+  "tier": "listed"
+}

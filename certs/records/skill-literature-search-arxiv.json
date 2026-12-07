@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:5d89240dcc4bc51ad5de022fa475ce784ea46d37dbca2f57b6b75783cb7fed10",
+  "id": "skill-literature-search-arxiv",
+  "issuedAt": "2026-12-07",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "a7a29bffc6fdb11e9b16fe114211a572b546d0f7",
+  "subject": {
+    "kind": "skill",
+    "name": "literature-search-arxiv"
+  },
+  "tier": "listed"
+}

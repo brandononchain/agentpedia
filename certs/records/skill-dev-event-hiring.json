@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e46d9c78e0eaec0067c5352ff649d03f2a0fda9a88ee55dd91d0ebb2b0c8f5ad",
+  "id": "skill-dev-event-hiring",
+  "issuedAt": "2026-12-07",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "a7a29bffc6fdb11e9b16fe114211a572b546d0f7",
+  "subject": {
+    "kind": "skill",
+    "name": "dev-event-hiring"
+  },
+  "tier": "listed"
+}
