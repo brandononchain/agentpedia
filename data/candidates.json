@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3809,
-    "imported": 56,
+    "queued": 3799,
+    "imported": 66,
     "rejected": 27,
     "discovered": 6693
   },
@@ -2625,8 +2625,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.73,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/java-mcp-server-generator"
     },
     {
       "name": "mcp-deploy-manage-agents",
@@ -12621,8 +12621,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-technical-product-pricing"
     },
     {
       "name": "gws-admin-reports",
@@ -17313,8 +17313,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/literature-search-arxiv"
     },
     {
       "name": "literature-search-biorxiv",
@@ -19101,8 +19101,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/citation-management"
     },
     {
       "name": "clinical-decision-support",
@@ -19149,8 +19149,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/cohort-analysis"
     },
     {
       "name": "competitive-battlecard",
@@ -19161,8 +19161,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/competitive-battlecard"
     },
     {
       "name": "competitor-analysis",
@@ -19653,8 +19653,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/identify-assumptions-new"
     },
     {
       "name": "imaging-data-commons",
@@ -19749,8 +19749,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/job-stories"
     },
     {
       "name": "lab-hardware-cad",
@@ -22725,8 +22725,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/market-breadth-analyzer"
     },
     {
       "name": "stanley-druckenmiller-investment",
@@ -34461,8 +34461,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 128.95,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/dev-event-hiring"
     },
     {
       "name": "advertising-hiring",

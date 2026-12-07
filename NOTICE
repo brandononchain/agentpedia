@@ -121,3 +121,23 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/anthropics/financial-services/blob/3e32c2287dcb637c184c01cc0ad82d6af7e9bb0f/plugins/partner-built/lseg/skills/option-vol-analysis/SKILL.md
 - asb-interview-questions, Copyright Jason Cohen, CC-BY-4.0
   Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-questions/SKILL.md
+- literature-search-arxiv, Copyright Google DeepMind, Apache-2.0
+  Source: https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_arxiv/SKILL.md
+- citation-management, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/citation-management/SKILL.md
+- cohort-analysis, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics/skills/cohort-analysis/SKILL.md
+- competitive-battlecard, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/competitive-battlecard/SKILL.md
+- identify-assumptions-new, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/identify-assumptions-new/SKILL.md
+- gtm-technical-product-pricing, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/gtm-technical-product-pricing/SKILL.md
+- market-breadth-analyzer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/4f936fa958bbb1ee30c94dca1e70c9f40744db8b/skills/market-breadth-analyzer/SKILL.md
+- java-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/java-mcp-server-generator/SKILL.md
+- job-stories, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/job-stories/SKILL.md
+- dev-event-hiring, Copyright (c) 2026 Samuel Berthe, MIT
+  Source: https://github.com/samber/dev-event-organizer-skills/blob/981f116c50094bda074eb1aae45856f696bd67b1/skills/dev-event-hiring/SKILL.md
