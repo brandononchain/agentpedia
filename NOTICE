@@ -141,3 +141,97 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/anthropics/claude-plugins-official/blob/d9e78ca5fbf5333a08959c6a0f0ae8cdda83c938/plugins/champion-kit/skills/office-hours/SKILL.md
 - macro-regime-detector, Copyright (c) 2026 TraderMonty, MIT
   Source: https://github.com/tradermonty/claude-trading-skills/blob/59c40f057eb2f65f71ff793ba307612e80db10a8/skills/macro-regime-detector/SKILL.md
+- asb-interview-goals, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-goals/SKILL.md
+- beachhead-segment, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/beachhead-segment/SKILL.md
+- customer-escalation, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/7c79abd1e3d642ae1c56c128d65c9e818d121c33/customer-support/skills/customer-escalation/SKILL.md
+- standup, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/7c79abd1e3d642ae1c56c128d65c9e818d121c33/engineering/skills/standup/SKILL.md
+- marketing-claims-review, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/product-legal/skills/marketing-claims-review/SKILL.md
+- verification-before-completion, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md
+- campaign-plan, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/7c79abd1e3d642ae1c56c128d65c9e818d121c33/marketing/skills/campaign-plan/SKILL.md
+- validate-data, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/7c79abd1e3d642ae1c56c128d65c9e818d121c33/data/skills/validate-data/SKILL.md
+- gtm-developer-ecosystem, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/gtm-developer-ecosystem/SKILL.md
+- trade-hypothesis-ideator, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/9d83e780186940c9e2fff093c8eb5aa9a76ad2c2/skills/trade-hypothesis-ideator/SKILL.md
+- deliver-prd, Copyright 2026 Jonathan Prisant, Apache-2.0
+  Source: https://github.com/product-on-purpose/pm-skills/blob/ff3ee7041b8abc0dcce7a2bb2dfc567a633748e5/skills/deliver-prd/SKILL.md
+- ansoff-matrix, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/ansoff-matrix/SKILL.md
+- brainstorm-experiments-existing, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/brainstorm-experiments-existing/SKILL.md
+- brainstorm-experiments-new, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/brainstorm-experiments-new/SKILL.md
+- brainstorm-okrs, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/brainstorm-okrs/SKILL.md
+- business-model, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/business-model/SKILL.md
+- asb-interview-report, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-report/SKILL.md
+- gtm-enterprise-onboarding, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/gtm-enterprise-onboarding/SKILL.md
+- go-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/248b8a4c2574212218cf6b219c9d8c6eca1eefca/skills/go-mcp-server-generator/SKILL.md
+- ideal-customer-profile, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/ideal-customer-profile/SKILL.md
+- prioritize-assumptions, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/prioritize-assumptions/SKILL.md
+- asb-interview-hypotheses, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-hypotheses/SKILL.md
+- asb-interview-learning, Copyright Jason Cohen, CC-BY-4.0
+  Source: https://github.com/asmartbear/asb-skills/blob/fe5c300fb92a36e541ff059ff89e9fe2085c1a88/.claude/skills/asb-interview-learning/SKILL.md
+- rust-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/43a11657b19afaa96568f4736a14f80583b8f583/skills/rust-mcp-server-generator/SKILL.md
+- ci-cd-and-automation, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/ci-cd-and-automation/SKILL.md
+- content-strategy, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/content-strategy/SKILL.md
+- developer-first-gtm, Copyright (c) 2026 Samuel Berthe, MIT
+  Source: https://github.com/samber/developer-relations-skills/blob/2b1c9c90204bf3feafff44060962861984aa8a9a/skills/developer-first-gtm/SKILL.md
+- drawdown-circuit-breaker, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/ca0a3584733b132e78c75e1149c8889c84aca1ef/skills/drawdown-circuit-breaker/SKILL.md
+- lean-canvas, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/lean-canvas/SKILL.md
+- literature-search-arxiv, Copyright Google DeepMind, Apache-2.0
+  Source: https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_arxiv/SKILL.md
+- citation-management, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/citation-management/SKILL.md
+- cohort-analysis, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-data-analytics/skills/cohort-analysis/SKILL.md
+- competitive-battlecard, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/competitive-battlecard/SKILL.md
+- identify-assumptions-new, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/identify-assumptions-new/SKILL.md
+- gtm-technical-product-pricing, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/gtm-technical-product-pricing/SKILL.md
+- market-breadth-analyzer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/4f936fa958bbb1ee30c94dca1e70c9f40744db8b/skills/market-breadth-analyzer/SKILL.md
+- java-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/8d5f0a6ce22af2bf95525d1a547fc59793f5cf9e/skills/java-mcp-server-generator/SKILL.md
+- job-stories, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/job-stories/SKILL.md
+- dev-event-hiring, Copyright (c) 2026 Samuel Berthe, MIT
+  Source: https://github.com/samber/dev-event-organizer-skills/blob/981f116c50094bda074eb1aae45856f696bd67b1/skills/dev-event-hiring/SKILL.md
+- market-sizing, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/market-sizing/SKILL.md
+- pricing-strategy, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/pricing-strategy/SKILL.md
+- stakeholder-map, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/stakeholder-map/SKILL.md
+- revops-hiring, Copyright (c) 2026 Nativa Labs, MIT
+  Source: https://github.com/mbfinotti/revops-skills/blob/12fd9f5537bbc6c23bff6222bc774685245a110b/skills/revops-hiring/SKILL.md
+- kotlin-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/ddc1b0bf3722e2e08edf8178bf9a53b7b72f3268/skills/kotlin-mcp-server-generator/SKILL.md
+- gtm-ai-gtm, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/ddc1b0bf3722e2e08edf8178bf9a53b7b72f3268/skills/gtm-ai-gtm/SKILL.md
+- vcp-screener, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/d8d8acb61ac4f17e9ca11a6a5cef6d1fee248cff/skills/vcp-screener/SKILL.md
+- exam-ready, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/ddc1b0bf3722e2e08edf8178bf9a53b7b72f3268/skills/exam-ready/SKILL.md
