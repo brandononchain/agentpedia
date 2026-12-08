@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:24d56a1f7c26e9287fe6b29eec7b0301b781268afa629905a519602806b3fbf2",
+  "id": "skill-exam-ready",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "23b3fa04642a2afc9c160c90f4adf7c20fce3c35",
+  "subject": {
+    "kind": "skill",
+    "name": "exam-ready"
+  },
+  "tier": "listed"
+}

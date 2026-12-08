@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:371d525bef5f2de66a75d8424f7d000e9f9824c52c19017213d2a60f87beab48",
+  "id": "skill-gtm-ai-gtm",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "23b3fa04642a2afc9c160c90f4adf7c20fce3c35",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-ai-gtm"
+  },
+  "tier": "listed"
+}

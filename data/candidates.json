@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3809,
-    "imported": 56,
+    "queued": 3801,
+    "imported": 64,
     "rejected": 27,
     "discovered": 6693
   },
@@ -2841,8 +2841,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.69,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/kotlin-mcp-server-generator"
     },
     {
       "name": "mcp-copilot-studio-server-generator",
@@ -10879,10 +10879,10 @@
       "path": "skills/exam-ready/SKILL.md",
       "license": "MIT",
       "licenseState": "compatible",
-      "shelf": "dev-tools",
+      "shelf": "education",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/exam-ready"
     },
     {
       "name": "eyeball",
@@ -12549,8 +12549,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-ai-gtm"
     },
     {
       "name": "gtm-developer-ecosystem",
@@ -19917,8 +19917,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/market-sizing"
     },
     {
       "name": "matchms",
@@ -20385,8 +20385,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/pricing-strategy"
     },
     {
       "name": "primekg",
@@ -21033,8 +21033,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/stakeholder-map"
     },
     {
       "name": "startup-canvas",
@@ -22773,8 +22773,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.7,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/vcp-screener"
     },
     {
       "name": "edge-strategy-reviewer",
@@ -32625,8 +32625,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 130.22,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/revops-hiring"
     },
     {
       "name": "write-feature-docs",

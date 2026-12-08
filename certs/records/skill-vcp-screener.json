@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0af9c7fe3e0e13c33332dc73bd596c124667644259b2cb846930fc79d169db52",
+  "id": "skill-vcp-screener",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "23b3fa04642a2afc9c160c90f4adf7c20fce3c35",
+  "subject": {
+    "kind": "skill",
+    "name": "vcp-screener"
+  },
+  "tier": "listed"
+}
