@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fd54315112a46fcae6fa8477ff496faf6b10d206c9669450acb71c808e51e4c9",
+  "id": "skill-developer-tutorial",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "developer-tutorial"
+  },
+  "tier": "listed"
+}

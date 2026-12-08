@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a4cbe190408b5abaf37fede6891a5fcbad24e97ee58ae03a04231ce1d78eacfd",
+  "id": "skill-growth-loops",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "growth-loops"
+  },
+  "tier": "listed"
+}

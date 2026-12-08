@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f089c296fcf5a693a273ab84fda706c41eee7035b8581bdb77b940c2a1e6d018",
+  "id": "skill-systematic-debugging",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "systematic-debugging"
+  },
+  "tier": "listed"
+}

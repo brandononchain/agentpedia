@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1466aaf2a1f2bc2f3909818d27d1e375817352bfe297e51d9febf698b32c9af5",
+  "id": "skill-office-hours",
+  "issuedAt": "2026-12-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1c45f2316d5c8866c3b7b32d06d6335ae9779adf",
+  "subject": {
+    "kind": "skill",
+    "name": "office-hours"
+  },
+  "tier": "listed"
+}
