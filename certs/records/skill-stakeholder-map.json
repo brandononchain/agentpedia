@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a99047808ea8aa49af53869c1061c458e32c6e124bc3579ab1301c48f72e412b",
+  "id": "skill-stakeholder-map",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "stakeholder-map"
+  },
+  "tier": "listed"
+}

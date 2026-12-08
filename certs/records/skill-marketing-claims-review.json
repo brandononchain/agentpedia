@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e55371520d992b753d96c7800049a4c3264881835703fc81f68482eac4802733",
+  "id": "skill-marketing-claims-review",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "marketing-claims-review"
+  },
+  "tier": "listed"
+}

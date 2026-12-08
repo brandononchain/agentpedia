@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:97351c13e9b68bbae0242c58823cf31ad428434e5e1b23b2f991e5fdfafa8537",
+  "id": "skill-market-sizing",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "market-sizing"
+  },
+  "tier": "listed"
+}

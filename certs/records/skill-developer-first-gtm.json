@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d4e1ba3bc53b742d78165afbe5801159db22207896b1a0da6e8e81e0bee3be0b",
+  "id": "skill-developer-first-gtm",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "developer-first-gtm"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e5325eb387e8f4b1b836a34275108dc86cd18562425295b460c228edc961fe11",
+  "id": "skill-validate-data",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "validate-data"
+  },
+  "tier": "listed"
+}
