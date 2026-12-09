@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:55a8fc0b82faee59ff97b145484393558cbcc81d2e7b38afc2e299cfa9ae6e3b",
+  "id": "skill-brainstorm-ideas-new",
+  "issuedAt": "2026-12-09",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8753a07b23bfff2c11806da650f02e6fb3f0a5d1",
+  "subject": {
+    "kind": "skill",
+    "name": "brainstorm-ideas-new"
+  },
+  "tier": "listed"
+}

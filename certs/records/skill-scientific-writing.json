@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b6b5eab2b8fe862190bcb273c00a165f3801aafa6d549a0ed87c8c21275fc4ad",
+  "id": "skill-scientific-writing",
+  "issuedAt": "2026-12-09",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8753a07b23bfff2c11806da650f02e6fb3f0a5d1",
+  "subject": {
+    "kind": "skill",
+    "name": "scientific-writing"
+  },
+  "tier": "listed"
+}

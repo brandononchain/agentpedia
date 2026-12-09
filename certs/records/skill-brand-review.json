@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:da983f92a435b154fd769e4ba3e8714a63f1372b91743e5faa9be8940877d844",
+  "id": "skill-brand-review",
+  "issuedAt": "2026-12-09",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8753a07b23bfff2c11806da650f02e6fb3f0a5d1",
+  "subject": {
+    "kind": "skill",
+    "name": "brand-review"
+  },
+  "tier": "listed"
+}
