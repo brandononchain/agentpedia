@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:480c56907b5c5a2d7a8ab55ee9d8c1a242d49c4d97e706f17502905235a72d03",
+  "id": "skill-standup",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "standup"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3dc6d2a9c13fcc3a35791f23a886af2663168cb5367478a5243e617352d7d017",
+  "id": "skill-prioritize-assumptions",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "prioritize-assumptions"
+  },
+  "tier": "listed"
+}

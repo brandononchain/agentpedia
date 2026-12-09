@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:8a359e61280f86df6c5f753e25c4c55c5ede9cf8208450d53ba8bbe39d7f3fe0",
+  "id": "skill-competitive-battlecard",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "competitive-battlecard"
+  },
+  "tier": "listed"
+}

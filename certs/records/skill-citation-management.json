@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:8ab93a48acc948b32e0c31999f3f2a0c252af646b4e8c4c0676b50c60f4332fa",
+  "id": "skill-citation-management",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "citation-management"
+  },
+  "tier": "listed"
+}

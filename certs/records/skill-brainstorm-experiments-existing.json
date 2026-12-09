@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7a853923147d509b1eb5e1aaebff3708c8e16da7dfd4bba2968a2c69d2c20d4b",
+  "id": "skill-brainstorm-experiments-existing",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "brainstorm-experiments-existing"
+  },
+  "tier": "listed"
+}

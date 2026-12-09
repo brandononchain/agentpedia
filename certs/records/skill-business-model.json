@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fda8b46abfe994dccc79cba9b342606ee2bfb574fba33016baa7145845460e65",
+  "id": "skill-business-model",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "business-model"
+  },
+  "tier": "listed"
+}

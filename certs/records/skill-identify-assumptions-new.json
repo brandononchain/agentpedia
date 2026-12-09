@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c51ae8f11bf30e7569ff76b5378e531494ac1a2ec90fe3b79885bced16035163",
+  "id": "skill-identify-assumptions-new",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "identify-assumptions-new"
+  },
+  "tier": "listed"
+}

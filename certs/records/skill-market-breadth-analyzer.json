@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:100e120777c96ed093184bd25fd41fdd5d3dfe0711178ecc06707f1bff60d805",
+  "id": "skill-market-breadth-analyzer",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "market-breadth-analyzer"
+  },
+  "tier": "listed"
+}

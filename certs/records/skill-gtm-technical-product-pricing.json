@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a62f50d54424ca391e265a4b69089f4552605c6c1df22440fb771cb35d1a5cda",
+  "id": "skill-gtm-technical-product-pricing",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-technical-product-pricing"
+  },
+  "tier": "listed"
+}

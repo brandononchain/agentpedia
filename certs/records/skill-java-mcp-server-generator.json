@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6768b75807c008b4cb531a10044a1bade3476e30986bb22c421e85f7f628b604",
+  "id": "skill-java-mcp-server-generator",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "java-mcp-server-generator"
+  },
+  "tier": "listed"
+}

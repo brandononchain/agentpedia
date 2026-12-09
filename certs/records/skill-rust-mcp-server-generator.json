@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ec576bb30fafcafc57a02c72fa6651fba73ba8e5f74cb014d3e6b4fe977b9bf1",
+  "id": "skill-rust-mcp-server-generator",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "rust-mcp-server-generator"
+  },
+  "tier": "listed"
+}

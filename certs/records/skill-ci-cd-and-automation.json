@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ab1b4728f77a9b44a0d9b60652aae5c603123c0330d0351d59cc36db867b9ed2",
+  "id": "skill-ci-cd-and-automation",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "ci-cd-and-automation"
+  },
+  "tier": "listed"
+}

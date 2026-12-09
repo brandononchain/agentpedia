@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fe73955559e52d3256f35cfc12e4d892bcc8c8695fd668dd7d33de4e74c8a0db",
+  "id": "skill-go-mcp-server-generator",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "go-mcp-server-generator"
+  },
+  "tier": "listed"
+}

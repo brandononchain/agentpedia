@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bb75f1b45bc4adf9bba1c9b20eb7d27ca1a8b143d21dfd1da8783b14fc727b27",
+  "id": "skill-pricing-strategy",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "pricing-strategy"
+  },
+  "tier": "listed"
+}

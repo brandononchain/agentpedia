@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d02f21827cdcc3ba91a51edf60e6d8b502e9c5d5265d1cfcb1811ce019614f29",
+  "id": "skill-asb-interview-hypotheses",
+  "issuedAt": "2026-12-08",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
+  "subject": {
+    "kind": "skill",
+    "name": "asb-interview-hypotheses"
+  },
+  "tier": "listed"
+}

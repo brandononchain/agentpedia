@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3799,
-    "imported": 66,
-    "rejected": 27,
+    "queued": 3741,
+    "imported": 113,
+    "rejected": 38,
     "discovered": 6693
   },
   "candidates": [
@@ -201,8 +201,8 @@
       "licenseState": "compatible",
       "shelf": "devops-cloud",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/devops-cloud/ci-cd-and-automation"
     },
     {
       "name": "code-review-and-quality",
@@ -2397,8 +2397,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.83,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/go-mcp-server-generator"
     },
     {
       "name": "power-bi-dax-optimization",
@@ -2421,8 +2421,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.83,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/rust-mcp-server-generator"
     },
     {
       "name": "breakdown-epic-pm",
@@ -2625,8 +2625,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.73,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/java-mcp-server-generator"
     },
     {
       "name": "mcp-deploy-manage-agents",
@@ -2841,8 +2841,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.69,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/kotlin-mcp-server-generator"
     },
     {
       "name": "mcp-copilot-studio-server-generator",
@@ -3177,8 +3177,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 174.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-enterprise-onboarding"
     },
     {
       "name": "gtm-operating-cadence",
@@ -3549,8 +3549,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 169.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 50: error link.relative.missing: relative path does not exist: references/remote-http-scaffold.md; error link.relative.missing: relative path does not exist: references/deploy-cloudflare-workers.md"
     },
     {
       "name": "summarize-interview",
@@ -3765,8 +3765,8 @@
       "licenseState": "compatible",
       "shelf": "data-analysis",
       "score": 168.01,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/data-analysis/validate-data"
     },
     {
       "name": "grill-me",
@@ -3921,8 +3921,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 167.72,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/campaign-plan"
     },
     {
       "name": "draft-outreach",
@@ -4329,8 +4329,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/customer-support/customer-escalation"
     },
     {
       "name": "customer-research",
@@ -4545,8 +4545,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/productivity/standup"
     },
     {
       "name": "start",
@@ -5553,8 +5553,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 162.26,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/marketing-claims-review"
     },
     {
       "name": "demand-draft",
@@ -10881,8 +10881,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/exam-ready"
     },
     {
       "name": "eyeball",
@@ -12549,8 +12549,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-ai-gtm"
     },
     {
       "name": "gtm-developer-ecosystem",
@@ -12561,8 +12561,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-developer-ecosystem"
     },
     {
       "name": "gtm-enterprise-account-planning",
@@ -12621,8 +12621,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-technical-product-pricing"
     },
     {
       "name": "gws-admin-reports",
@@ -16785,8 +16785,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/verification-before-completion"
     },
     {
       "name": "verify-agent-action",
@@ -17109,8 +17109,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "alphagenome-single-variant-analysis",
@@ -17121,8 +17121,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "alphagenome-variant-impact-score",
@@ -17133,8 +17133,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "chembl-database",
@@ -17145,8 +17145,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn security.absolute-path: hardcoded absolute path: /tmp/status.json"
     },
     {
       "name": "clinical-trials-database",
@@ -17157,8 +17157,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "clinvar-database",
@@ -17169,8 +17169,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "credentials",
@@ -17181,8 +17181,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: generic credential helper, not an education skill, and the adaptation was truncated"
     },
     {
       "name": "dbsnp-database",
@@ -17193,8 +17193,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "embl-ebi-ols",
@@ -17205,8 +17205,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments and cite scripts that are not part of the entry"
     },
     {
       "name": "encode-ccres-database",
@@ -17313,8 +17313,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/literature-search-arxiv"
     },
     {
       "name": "literature-search-biorxiv",
@@ -17721,8 +17721,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/content-strategy"
     },
     {
       "name": "conversion-tracking",
@@ -18753,8 +18753,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.47,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/deliver-prd"
     },
     {
       "name": "13c-metabolic-flux",
@@ -18861,8 +18861,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/ansoff-matrix"
     },
     {
       "name": "arbor",
@@ -18909,8 +18909,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/beachhead-segment"
     },
     {
       "name": "benchling-integration",
@@ -18969,8 +18969,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-experiments-existing"
     },
     {
       "name": "brainstorm-experiments-new",
@@ -18981,8 +18981,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-experiments-new"
     },
     {
       "name": "brainstorm-ideas-existing",
@@ -19017,8 +19017,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-okrs"
     },
     {
       "name": "bulk-rnaseq",
@@ -19041,8 +19041,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/business-model"
     },
     {
       "name": "cantera",
@@ -19101,8 +19101,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/citation-management"
     },
     {
       "name": "clinical-decision-support",
@@ -19149,8 +19149,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/cohort-analysis"
     },
     {
       "name": "competitive-battlecard",
@@ -19161,8 +19161,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/competitive-battlecard"
     },
     {
       "name": "competitor-analysis",
@@ -19629,8 +19629,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/ideal-customer-profile"
     },
     {
       "name": "identify-assumptions-existing",
@@ -19653,8 +19653,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/identify-assumptions-new"
     },
     {
       "name": "imaging-data-commons",
@@ -19749,8 +19749,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/job-stories"
     },
     {
       "name": "lab-hardware-cad",
@@ -19809,8 +19809,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/lean-canvas"
     },
     {
       "name": "liteparse",
@@ -19917,8 +19917,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/market-sizing"
     },
     {
       "name": "matchms",
@@ -20385,8 +20385,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/pricing-strategy"
     },
     {
       "name": "primekg",
@@ -20433,8 +20433,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/prioritize-assumptions"
     },
     {
       "name": "prioritize-features",
@@ -21033,8 +21033,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/stakeholder-map"
     },
     {
       "name": "startup-canvas",
@@ -22641,8 +22641,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.97,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: duplicates position-risk-sizer, which already sizes a position from account equity, a risk fraction, and a stop"
     },
     {
       "name": "xlsx",
@@ -22725,8 +22725,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/market-breadth-analyzer"
     },
     {
       "name": "stanley-druckenmiller-investment",
@@ -22773,8 +22773,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.7,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/vcp-screener"
     },
     {
       "name": "edge-strategy-reviewer",
@@ -23049,8 +23049,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.54,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/trade-hypothesis-ideator"
     },
     {
       "name": "kanchi-dividend-sop",
@@ -23325,8 +23325,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.29,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/drawdown-circuit-breaker"
     },
     {
       "name": "pre-trade-discipline-gate",
@@ -31245,8 +31245,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-goals"
     },
     {
       "name": "asb-interview-report",
@@ -31257,8 +31257,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.8,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-report"
     },
     {
       "name": "asb-interview-hypotheses",
@@ -31269,8 +31269,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-hypotheses"
     },
     {
       "name": "asb-interview-learning",
@@ -31281,8 +31281,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 133.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/asb-interview-learning"
     },
     {
       "name": "asb-interview-questions",
@@ -32625,8 +32625,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 130.22,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/revops-hiring"
     },
     {
       "name": "write-feature-docs",
@@ -34461,8 +34461,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 128.95,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/dev-event-hiring"
     },
     {
       "name": "advertising-hiring",
@@ -43113,8 +43113,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 118.95,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/developer-first-gtm"
     },
     {
       "name": "developer-keyword-research",
