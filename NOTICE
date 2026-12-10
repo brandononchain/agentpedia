@@ -255,3 +255,21 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/executing-plans/SKILL.md
 - partnerships-hiring, Copyright (c) 2026 Nativa Labs, MIT
   Source: https://github.com/mbfinotti/partnerships-skills/blob/5764ab1dae47cdf00598c0abfcdb64c03c3c4560/skills/partnerships-hiring/SKILL.md
+- literature-search-europepmc, Copyright Google DeepMind, Apache-2.0
+  Source: https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_europepmc/SKILL.md
+- literature-search-openalex, Copyright Google DeepMind, Apache-2.0
+  Source: https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_openalex/SKILL.md
+- brainstorm-ideas-existing, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/brainstorm-ideas-existing/SKILL.md
+- value-proposition, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/value-proposition/SKILL.md
+- survey-design, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/survey-design/SKILL.md
+- sales-enablement, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/e3c5fbbd53ff1d45fd9e868025a78f23064383e3/skills/sales-enablement/SKILL.md
+- scenario-analyzer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/6a86a3b2e61fe52f7205b385c800e18a4ede572d/skills/scenario-analyzer/SKILL.md
+- php-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/fd7ed59cc7f06e827716d93460fd830fab64a4ac/skills/php-mcp-server-generator/SKILL.md
+- vendor-check, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/legal/skills/vendor-check/SKILL.md
