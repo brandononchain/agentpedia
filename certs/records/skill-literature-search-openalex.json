@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:87c65c7d9e7af8bae9d588374a5cafba3897941a0e26a59c79e8772d5901a7db",
+  "id": "skill-literature-search-openalex",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "literature-search-openalex"
+  },
+  "tier": "listed"
+}

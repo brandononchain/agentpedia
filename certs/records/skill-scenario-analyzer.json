@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3ec9a5a14e927b2e5cec226791b747f1d33dcb7b5947f56801560ebc008090e0",
+  "id": "skill-scenario-analyzer",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "scenario-analyzer"
+  },
+  "tier": "listed"
+}
