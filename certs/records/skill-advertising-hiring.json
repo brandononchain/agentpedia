@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bf2e419918a7b4d4947a80b67115bbe717b48ce5610185409799445dffdefb85",
+  "id": "skill-advertising-hiring",
+  "issuedAt": "2026-12-09",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8753a07b23bfff2c11806da650f02e6fb3f0a5d1",
+  "subject": {
+    "kind": "skill",
+    "name": "advertising-hiring"
+  },
+  "tier": "listed"
+}

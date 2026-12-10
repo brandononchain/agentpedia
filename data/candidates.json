@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3741,
-    "imported": 113,
+    "queued": 3731,
+    "imported": 123,
     "rejected": 38,
     "discovered": 6693
   },
@@ -285,8 +285,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/executing-plans"
     },
     {
       "name": "find-skills",
@@ -3957,8 +3957,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 167.66,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/brand-review"
     },
     {
       "name": "sprint-planning",
@@ -4689,8 +4689,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 166.34,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/bond-futures-basis"
     },
     {
       "name": "tear-sheet",
@@ -12573,8 +12573,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-enterprise-account-planning"
     },
     {
       "name": "gtm-partnership-architecture",
@@ -17325,8 +17325,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/literature-search-biorxiv"
     },
     {
       "name": "literature-search-europepmc",
@@ -19005,8 +19005,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-ideas-new"
     },
     {
       "name": "brainstorm-okrs",
@@ -19641,8 +19641,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/identify-assumptions-existing"
     },
     {
       "name": "identify-assumptions-new",
@@ -20877,8 +20877,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/scientific-writing"
     },
     {
       "name": "scikit-bio",
@@ -34473,8 +34473,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 128.9,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/advertising-hiring"
     },
     {
       "name": "om-auto-create-pr",
@@ -34845,8 +34845,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 127.95,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/partnerships-hiring"
     },
     {
       "name": "obsidian-markdown",

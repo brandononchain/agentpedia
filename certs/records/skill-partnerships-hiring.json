@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:514290a525ebb72289ea2f4188a152348122957c0abcdca07c1fb31daf258dc2",
+  "id": "skill-partnerships-hiring",
+  "issuedAt": "2026-12-09",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8753a07b23bfff2c11806da650f02e6fb3f0a5d1",
+  "subject": {
+    "kind": "skill",
+    "name": "partnerships-hiring"
+  },
+  "tier": "listed"
+}
