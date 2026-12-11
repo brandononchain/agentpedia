@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:07daf3c8594cae5f443b662121f82419ec615e467ad1efcfa6b0122ae5c3c622",
+  "id": "skill-dpa-review",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "dpa-review"
+  },
+  "tier": "listed"
+}
