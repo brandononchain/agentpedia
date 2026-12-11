@@ -138,7 +138,7 @@ export function BrowseExplorer({
           {sorted.length === 0 ? (
             <div className="empty-note">
               <h2>Nothing matches</h2>
-              <p className="quiet" style={{ marginTop: "0.45rem" }}>
+              <p className="quiet">
                 Try a broader word, or clear the shelf and tag. Every published skill is still lint-clean.
               </p>
               <p className="page-actions">

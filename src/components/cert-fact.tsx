@@ -9,7 +9,7 @@ export function CertFact({ kind, name }: { kind: "skill" | "agent"; name: string
     <>
       <dt>Certificate</dt>
       <dd>
-        <Link href={`/cert/${payload.id}`}>{tierLabel(payload.displayTier)}</Link>
+        <Link className="tier-chip" href={`/cert/${payload.id}`}>{tierLabel(payload.displayTier)}</Link>
         {/* Static SVG badge. next/image does not serve this shields-style file at its exact pixel size. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img

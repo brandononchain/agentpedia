@@ -38,10 +38,10 @@ export function InstallPanel({ install }: { install: Record<(typeof ORDER)[numbe
         ))}
       </div>
       <div role="tabpanel" id={`install-panel-${current}`} aria-labelledby={`install-tab-${current}`}>
-        <p className="quiet" style={{ marginTop: "0.55rem" }}>
+        <p className="quiet">
           {target.hint}
         </p>
-        <p style={{ marginTop: "0.45rem" }}>
+        <p>
           <CopyButton text={target.snippet} label="Copy install" />
         </p>
         <pre className="snippet">

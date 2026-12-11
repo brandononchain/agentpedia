@@ -8,7 +8,7 @@ export function CopyButton({ text, label = "Copy" }: { text: string; label?: str
   return (
     <button
       type="button"
-      className="text-button"
+      className={`text-button${message === "Copied" ? " is-done" : ""}${message === "Copy failed" ? " is-failed" : ""}`}
       onClick={async () => {
         try {
           await navigator.clipboard.writeText(text);

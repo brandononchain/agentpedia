@@ -35,7 +35,7 @@ export default function BrowsePage() {
       <h1 className="entry-title">Search</h1>
       <p className="lede">Search the encyclopedia by name, tag, or the job a skill does.</p>
     </div>
-    <Suspense fallback={<p className="page-wrap quiet" style={{ padding: "2rem 0" }}>Opening the index…</p>}>
+    <Suspense fallback={<p className="page-wrap quiet loading-note">Opening the index…</p>}>
       <BrowseExplorer
         skills={skillSummaries().map((skill) => ({
           ...skill,
