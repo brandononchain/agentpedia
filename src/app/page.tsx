@@ -101,10 +101,10 @@ export default function HomePage() {
                 ) : null}
                 .
               </p>
-              <p className="quiet" style={{ marginTop: "0.55rem" }}>
+              <p className="quiet">
                 {firstSentence(featured.description)}
               </p>
-              <p style={{ marginTop: "0.55rem" }}>
+              <p>
                 <Link href={`/skills/${featured.name}`}>Read the entry</Link>
               </p>
             </div>

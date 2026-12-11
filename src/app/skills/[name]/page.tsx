@@ -180,11 +180,11 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
 
       <section className="see-also" id="lint-report">
         <h2 className="section-title">Lint report</h2>
-        <p className="quiet" style={{ marginTop: "0.45rem" }}>
+        <p className="quiet">
           Score {skill.lint.score}. {skill.lint.errors} errors, {skill.lint.warnings} warnings, {skill.lint.info} notes.
         </p>
         {skill.lint.findings.length === 0 ? (
-          <p style={{ marginTop: "0.45rem" }}>skill-lint reported no errors, warnings, or notes.</p>
+          <p>skill-lint reported no errors, warnings, or notes.</p>
         ) : (
           <ul className="entry-list">
             {skill.lint.findings.map((finding) => (
