@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2bd7f7f6cb02d43f1d4c7d6e92c86539a95957b65d1c95909aa2e04d22cfef57",
+  "id": "skill-sales-hiring",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "sales-hiring"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b6155b12fac7c8cee2ab3782897b97dc54b4b1922e656212a36703ee2532b039",
+  "id": "skill-signal-postmortem",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "signal-postmortem"
+  },
+  "tier": "listed"
+}

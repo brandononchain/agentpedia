@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2365e8e397ae3100922ff27f174a2d2e1768f403f0fa0d3ddb7e7a38f7ac0168",
+  "id": "skill-porters-five-forces",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "porters-five-forces"
+  },
+  "tier": "listed"
+}

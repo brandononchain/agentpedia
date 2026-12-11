@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:00f6ca15ba3c2afa666092d1f9044668aa9e816f86b0cad564fc0fde94d0252a",
+  "id": "skill-pestle-analysis",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "pestle-analysis"
+  },
+  "tier": "listed"
+}
