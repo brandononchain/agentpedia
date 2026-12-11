@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ceb230a9fe5f902780dd63a88abacd1d55ea73c1435b8f7d379d4d7169d33f81",
+  "id": "skill-value-proposition",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "value-proposition"
+  },
+  "tier": "listed"
+}

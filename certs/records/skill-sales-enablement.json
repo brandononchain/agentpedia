@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:001e2ff3e192d94c066a5c3215c9ca1bcc2d05bf6f89c8f158d9ddc8b9b08281",
+  "id": "skill-sales-enablement",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "sales-enablement"
+  },
+  "tier": "listed"
+}

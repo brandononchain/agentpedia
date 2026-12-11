@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3731,
-    "imported": 123,
-    "rejected": 38,
+    "queued": 3714,
+    "imported": 132,
+    "rejected": 46,
     "discovered": 6693
   },
   "candidates": [
@@ -2577,8 +2577,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.75,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/php-mcp-server-generator"
     },
     {
       "name": "power-bi-performance-troubleshooting",
@@ -4125,8 +4125,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.35,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/vendor-check"
     },
     {
       "name": "nextjs-on-cloudflare",
@@ -15657,8 +15657,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/sales-enablement"
     },
     {
       "name": "salesforce-apex-quality",
@@ -17217,8 +17217,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "ensembl-database",
@@ -17229,8 +17229,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "foldseek-structural-search",
@@ -17241,8 +17241,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that require a Foldseek script and a coordinate file the import did not include"
     },
     {
       "name": "gnomad-database",
@@ -17253,8 +17253,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "gtex-database",
@@ -17265,8 +17265,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "human-protein-atlas-database",
@@ -17277,8 +17277,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "interpro-database",
@@ -17289,8 +17289,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "jaspar-database",
@@ -17301,8 +17301,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps are fragments that tell the agent to install uv and run helper scripts the import did not include"
     },
     {
       "name": "literature-search-arxiv",
@@ -17337,8 +17337,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/literature-search-europepmc"
     },
     {
       "name": "literature-search-openalex",
@@ -17349,8 +17349,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/literature-search-openalex"
     },
     {
       "name": "ncbi-sequence-fetch",
@@ -18993,8 +18993,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/brainstorm-ideas-existing"
     },
     {
       "name": "brainstorm-ideas-new",
@@ -21093,8 +21093,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/survey-design"
     },
     {
       "name": "swot-analysis",
@@ -21321,8 +21321,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/value-proposition"
     },
     {
       "name": "waypoint-bio",
@@ -22833,8 +22833,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.65,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/scenario-analyzer"
     },
     {
       "name": "golang-pkg-go-dev",

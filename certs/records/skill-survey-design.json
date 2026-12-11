@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fb59dd20c7d3d61368b3144c0401a7b171c4b1b9f62e81401d896ca7e0a338e4",
+  "id": "skill-survey-design",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "survey-design"
+  },
+  "tier": "listed"
+}

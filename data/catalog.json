@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:10:24.360777+00:00",
+  "generatedAt": "2026-12-10T16:05:42.453861+00:00",
   "repoUrl": "https://github.com/brandononchain/agentpedia",
   "owner": {
     "name": "Brandon",
@@ -10,13 +10,13 @@
   "aaifUrl": "https://aaif.io/projects/agent-skills",
   "studyUrl": "https://arxiv.org/abs/2607.01456",
   "stats": {
-    "skills": 222,
+    "skills": 231,
     "agents": 21,
     "categories": 23,
     "errors": 0,
     "warnings": 0,
     "info": 0,
-    "clean": 222
+    "clean": 231
   },
   "scoring": {
     "start": 100,
@@ -285,11 +285,11 @@
           "description": "Reviews an MCP connector before install.",
           "number": 3,
           "count": 0,
-          "skills": 7,
+          "skills": 8,
           "agents": 0
         }
       ],
-      "count": 10,
+      "count": 11,
       "agentCount": 1
     },
     {
@@ -654,7 +654,7 @@
           "description": "A briefing from quotes and headlines already in hand.",
           "number": 3,
           "count": 0,
-          "skills": 8,
+          "skills": 9,
           "agents": 0
         },
         {
@@ -667,7 +667,7 @@
           "agents": 0
         }
       ],
-      "count": 16,
+      "count": 17,
       "agentCount": 1
     },
     {
@@ -756,7 +756,7 @@
           "description": "Plain language for a clause the user pastes. Not legal advice.",
           "number": 1,
           "count": 0,
-          "skills": 2,
+          "skills": 3,
           "agents": 1
         },
         {
@@ -778,7 +778,7 @@
           "agents": 0
         }
       ],
-      "count": 4,
+      "count": 5,
       "agentCount": 1
     },
     {
@@ -793,7 +793,7 @@
           "description": "Notes from a call the user describes.",
           "number": 1,
           "count": 0,
-          "skills": 8,
+          "skills": 9,
           "agents": 1
         },
         {
@@ -815,7 +815,7 @@
           "agents": 0
         }
       ],
-      "count": 15,
+      "count": 16,
       "agentCount": 1
     },
     {
@@ -1051,7 +1051,7 @@
           "description": "A lesson from the objective and the time the user sets.",
           "number": 1,
           "count": 0,
-          "skills": 11,
+          "skills": 13,
           "agents": 0
         },
         {
@@ -1073,7 +1073,7 @@
           "agents": 0
         }
       ],
-      "count": 17,
+      "count": 19,
       "agentCount": 0
     },
     {
@@ -1088,7 +1088,7 @@
           "description": "What users asked for, in their words.",
           "number": 1,
           "count": 0,
-          "skills": 20,
+          "skills": 23,
           "agents": 0
         },
         {
@@ -1110,7 +1110,7 @@
           "agents": 0
         }
       ],
-      "count": 43,
+      "count": 46,
       "agentCount": 0
     },
     {
@@ -1152,6 +1152,1171 @@
     }
   ],
   "skills": [
+    {
+      "name": "brainstorm-ideas-existing",
+      "title": "Brainstorm ideas for an existing product",
+      "description": "Writes feature ideas for a product that already exists, from product, design, and engineering views of an opportunity the user names. Use when the user wants discovery ideas for a live product.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "discovery",
+      "subshelfLabel": "Discovery",
+      "callNumber": "22.1",
+      "tags": [
+        "brainstorm",
+        "ideas",
+        "existing",
+        "product"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Pawel Huryn",
+      "authorUrl": "https://github.com/phuryn",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-product-discovery/skills/brainstorm-ideas-existing/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/brainstorm-ideas-existing/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2530,
+          "url": "/raw/skills/product/brainstorm-ideas-existing/SKILL.md"
+        }
+      ],
+      "body": "# Brainstorm ideas for an existing product\n\nDo this one job: feature ideas for a product that is already in use. Adapted from `phuryn/pm-skills` at commit `9af7bfd0bc47` (MIT). Copyright (c) 2026 Pawel Huryn\n\n## Steps\n\n1. Confirm the product, the opportunity, the segment, and the outcome the user wants. Ask for a missing outcome. Do not search the web to fill a market fact.\n2. Write up to five feature ideas from each of three views: product (the outcome on the live product), design (the path a current user would take), and engineering (what can be tried without a new platform). Each idea names the user and the outcome in the user's words.\n3. Mark a short list of at most five ideas that serve the stated opportunity and can be tried with a test the user could run this month. Say why the others wait.\n4. For each short-list idea, name one assumption the user would have to test. Do not invent a market size, a competitor price, or a customer quote.\n5. Validate the list: every idea traces to the product and opportunity the user supplied, and missing facts stay labeled unknown.\n\n## Example\n\nUser: The clinic notebook is live. Opportunity: the next shift still cannot find yesterday's handoff. Outcome: a handoff they can read in two minutes. No market numbers.\n\nAgent: Five short-list ideas, including a pinned three-line handoff on the existing note, each tied to that two-minute outcome. Market size and competitor prices stay unknown. No customer is quoted.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide. It is for a product that already exists, not a product that has not been built.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/brainstorm-ideas-existing\ncp -R skills/product/brainstorm-ideas-existing/. .claude/skills/brainstorm-ideas-existing\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/brainstorm-ideas-existing\ncp -R agentpedia/skills/product/brainstorm-ideas-existing/. .claude/skills/brainstorm-ideas-existing\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/brainstorm-ideas-existing\ncp -R skills/product/brainstorm-ideas-existing/. .codex/skills/brainstorm-ideas-existing\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/brainstorm-ideas-existing\ncp -R agentpedia/skills/product/brainstorm-ideas-existing/. .codex/skills/brainstorm-ideas-existing\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/brainstorm-ideas-existing\ncp -R skills/product/brainstorm-ideas-existing/. .cursor/skills/brainstorm-ideas-existing\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/brainstorm-ideas-existing\ncp -R agentpedia/skills/product/brainstorm-ideas-existing/. .cursor/skills/brainstorm-ideas-existing\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/brainstorm-ideas-existing\ncp -R skills/product/brainstorm-ideas-existing/. bot/skills/brainstorm-ideas-existing\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/brainstorm-ideas-existing\ncp -R agentpedia/skills/product/brainstorm-ideas-existing/. bot/skills/brainstorm-ideas-existing\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/brainstorm-ideas-existing/SKILL.md",
+      "zipUrl": "/raw/zips/brainstorm-ideas-existing.zip",
+      "sourcePath": "skills/product/brainstorm-ideas-existing",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:a4178024b1b85a54a8545968e79d51603ec65470ab26d363fea1bf135d7a5ad6",
+        "lockHash": "a5b6393764171c93533b835d58187950f6ca17bf31467ada72e8d3c32f00c9ff",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "literature-search-europepmc",
+      "title": "Literature search on Europe PMC",
+      "description": "Writes a Europe PMC reading list from metadata the user already pasted. Use when the user asks for life-science papers, a PMID, a PMCID, or a DOI they have, and does not want a download script.",
+      "category": "education",
+      "categoryLabel": "Education",
+      "categoryBlurb": "Lesson plans, practice sets, and checks of what a learner can already do.",
+      "shelfNumber": 21,
+      "subshelf": "lessons",
+      "subshelfLabel": "Lessons",
+      "callNumber": "21.1",
+      "tags": [
+        "literature",
+        "search",
+        "europepmc",
+        "education"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "Apache-2.0",
+      "compatibility": "",
+      "author": "Google DeepMind",
+      "authorUrl": "https://github.com/google-deepmind",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "google-deepmind/science-skills",
+        "commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+        "path": "skills/literature_search_europepmc/SKILL.md",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_europepmc/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2460,
+          "url": "/raw/skills/education/literature-search-europepmc/SKILL.md"
+        }
+      ],
+      "body": "# Literature search on Europe PMC\n\nDo this one job: a reading list from Europe PMC fields the user already pasted. Adapted from `google-deepmind/science-skills` at commit `370f8f33e5bb` (Apache-2.0). Copyright Google DeepMind\n\n## Steps\n\n1. Confirm the research question, any date window, and whether the user pasted rows or an identifier (DOI, PMID, or PMCID). Ask for a missing question. Do not invent titles.\n2. If the user pasted only an identifier, list that identifier and mark title, authors, and date unknown.\n3. If the user pasted rows, copy only the title, authors, publication date, DOI, PMID, PMCID, and open-access flag that appear in the paste. Leave every other field unknown.\n4. If the user did not paste rows, stop after restating the question. Say the reading list is unknown. Do not call an API and do not run a search script.\n5. A paper is not a treatment note. When a row has no license, say the paper's license is unchecked. Do not claim a PDF or full text was read.\n6. Validate the list against the paste: every identifier traces to the user, and gaps stay labeled unknown.\n\n## Example\n\nUser: Question is CRISPR delivery reviews from 2023. I have one row: title \"Example delivery review\", DOI 10.1234/example.2023, PMID 12345678, open access yes. No authors in the paste.\n\nAgent: The reading list has that one row. Authors and every other paper are unknown. No PDF is downloaded and no API script is run.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent papers or fetch a date range. It does not turn a paper into medical advice.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/literature-search-europepmc\ncp -R skills/education/literature-search-europepmc/. .claude/skills/literature-search-europepmc\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/literature-search-europepmc\ncp -R agentpedia/skills/education/literature-search-europepmc/. .claude/skills/literature-search-europepmc\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/literature-search-europepmc\ncp -R skills/education/literature-search-europepmc/. .codex/skills/literature-search-europepmc\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/literature-search-europepmc\ncp -R agentpedia/skills/education/literature-search-europepmc/. .codex/skills/literature-search-europepmc\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/literature-search-europepmc\ncp -R skills/education/literature-search-europepmc/. .cursor/skills/literature-search-europepmc\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/literature-search-europepmc\ncp -R agentpedia/skills/education/literature-search-europepmc/. .cursor/skills/literature-search-europepmc\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/literature-search-europepmc\ncp -R skills/education/literature-search-europepmc/. bot/skills/literature-search-europepmc\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/literature-search-europepmc\ncp -R agentpedia/skills/education/literature-search-europepmc/. bot/skills/literature-search-europepmc\n"
+        }
+      },
+      "rawUrl": "/raw/skills/education/literature-search-europepmc/SKILL.md",
+      "zipUrl": "/raw/zips/literature-search-europepmc.zip",
+      "sourcePath": "skills/education/literature-search-europepmc",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:6fb298c23b2affcd01e5ffb506c8f70126394bf36eb422536f1ae681b6aee613",
+        "lockHash": "6c3bb0f4129d613f5237d9a9fd8b39b8ebb23231d7c0c5b1812a76152fe9737e",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "literature-search-openalex",
+      "title": "Literature search on OpenAlex",
+      "description": "Writes an OpenAlex reading list from work rows the user already pasted. Use when the user asks for scholarly works, a DOI they have, or a citation count already in the paste, and does not want a download script.",
+      "category": "education",
+      "categoryLabel": "Education",
+      "categoryBlurb": "Lesson plans, practice sets, and checks of what a learner can already do.",
+      "shelfNumber": 21,
+      "subshelf": "lessons",
+      "subshelfLabel": "Lessons",
+      "callNumber": "21.1",
+      "tags": [
+        "literature",
+        "search",
+        "openalex",
+        "education"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "Apache-2.0",
+      "compatibility": "",
+      "author": "Google DeepMind",
+      "authorUrl": "https://github.com/google-deepmind",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "google-deepmind/science-skills",
+        "commit": "370f8f33e5bb27dffe8289ea9bdec436686613ce",
+        "path": "skills/literature_search_openalex/SKILL.md",
+        "license": "Apache-2.0",
+        "url": "https://github.com/google-deepmind/science-skills/blob/370f8f33e5bb27dffe8289ea9bdec436686613ce/skills/literature_search_openalex/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2505,
+          "url": "/raw/skills/education/literature-search-openalex/SKILL.md"
+        }
+      ],
+      "body": "# Literature search on OpenAlex\n\nDo this one job: a reading list from OpenAlex work rows the user already pasted. Adapted from `google-deepmind/science-skills` at commit `370f8f33e5bb` (Apache-2.0). Copyright Google DeepMind\n\n## Steps\n\n1. Confirm the research question and whether the user pasted work rows, a DOI, or an author name with no rows. Ask for a missing question. Do not invent titles or identifiers.\n2. If the user pasted only a DOI, list that DOI and mark title, year, and cited-by count unknown.\n3. If the user pasted rows, copy only the title, year, DOI, authorship as written, source name, and cited-by count that appear in the paste. Leave every other field unknown.\n4. If the user named an author or institution and pasted no rows, stop after restating the name. Say the reading list is unknown. Do not resolve the name to an identifier and do not call an API.\n5. A cited-by count is only the number in the paste. Do not compute an h-index. When a row has no license, say the work's license is unchecked. Do not claim a PDF was read.\n6. Validate the list against the paste: every DOI traces to the user, and gaps stay labeled unknown.\n\n## Example\n\nUser: Question is citation context for one work. Row: title \"Example graph paper\", year 2019, DOI 10.5678/example.2019, cited-by 40. No institution.\n\nAgent: The reading list has that one row. Institution and every other work are unknown. Cited-by stays 40. No PDF is downloaded.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. Do not ask for a credential. This skill does not invent works, citation counts, or files the user did not provide.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/literature-search-openalex\ncp -R skills/education/literature-search-openalex/. .claude/skills/literature-search-openalex\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/literature-search-openalex\ncp -R agentpedia/skills/education/literature-search-openalex/. .claude/skills/literature-search-openalex\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/literature-search-openalex\ncp -R skills/education/literature-search-openalex/. .codex/skills/literature-search-openalex\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/literature-search-openalex\ncp -R agentpedia/skills/education/literature-search-openalex/. .codex/skills/literature-search-openalex\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/literature-search-openalex\ncp -R skills/education/literature-search-openalex/. .cursor/skills/literature-search-openalex\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/literature-search-openalex\ncp -R agentpedia/skills/education/literature-search-openalex/. .cursor/skills/literature-search-openalex\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/literature-search-openalex\ncp -R skills/education/literature-search-openalex/. bot/skills/literature-search-openalex\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/literature-search-openalex\ncp -R agentpedia/skills/education/literature-search-openalex/. bot/skills/literature-search-openalex\n"
+        }
+      },
+      "rawUrl": "/raw/skills/education/literature-search-openalex/SKILL.md",
+      "zipUrl": "/raw/zips/literature-search-openalex.zip",
+      "sourcePath": "skills/education/literature-search-openalex",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:87c65c7d9e7af8bae9d588374a5cafba3897941a0e26a59c79e8772d5901a7db",
+        "lockHash": "d8cc26d10be04c6a775f912e90d1ae77000cf62a9480b2e7514b913d702f8aeb",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "php-mcp-server-generator",
+      "title": "PHP MCP server generator",
+      "description": "Drafts a PHP MCP server and an in-memory test for tools the user names. Use when the user wants a new MCP server in PHP. The user installs the SDK.",
+      "category": "agent-ops",
+      "categoryLabel": "Agent Ops & Evals",
+      "categoryBlurb": "Plans an evaluation, reads a trace when another agent misbehaves, lays benchmark numbers into a table, and reviews an MCP connector before install. It tests other agents. It does not raise a score the run did not produce, and it does not declare a model the winner from a single example.",
+      "shelfNumber": 2,
+      "subshelf": "connectors",
+      "subshelfLabel": "Connectors",
+      "callNumber": "2.3",
+      "tags": [
+        "php",
+        "mcp",
+        "server",
+        "agent"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "GitHub, Inc.",
+      "authorUrl": "https://github.com/github",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "github/awesome-copilot",
+        "commit": "fd7ed59cc7f06e827716d93460fd830fab64a4ac",
+        "path": "skills/php-mcp-server-generator/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/github/awesome-copilot/blob/fd7ed59cc7f06e827716d93460fd830fab64a4ac/skills/php-mcp-server-generator/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2218,
+          "url": "/raw/skills/agent-ops/php-mcp-server-generator/SKILL.md"
+        }
+      ],
+      "body": "# PHP MCP server generator\n\nDo this one job: a PHP MCP server draft. Adapted from `github/awesome-copilot` at commit `fd7ed59cc7f0` (MIT). Copyright GitHub, Inc.\n\n## Steps\n\n1. Confirm each tool the user wants, with its inputs, its output, and whether it only reads. Ask when any of those is missing. Do not add a tool they did not name.\n2. Draft the server in the reply: one entrypoint, one class per tool, a short docstring, and an error for a bad input. Mark a read-only tool as read-only. PHP 8.2 is the floor. Do not add a resource or a prompt the user did not ask for.\n3. Draft one in-memory test per tool in the reply. The test calls the tool and checks the returned value. It does not open a port.\n4. Tell the user to install the official PHP MCP SDK and the test runner themselves. Do not run an installer and do not phone a registry.\n5. Validate that every drafted tool matches a request, and that a tool which writes or deletes is not marked read-only.\n\n## Example\n\nUser: One tool, divide, two numbers, returns a number. It must fail when the divisor is zero. It only computes. PHP.\n\nAgent: A PHP server draft with a divide tool that throws when the divisor is zero, and a test that calls divide(6, 3) and expects 2. The reply says the user installs the SDK. No install command is run.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent tools the user did not name and does not open a network listener.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/php-mcp-server-generator\ncp -R skills/agent-ops/php-mcp-server-generator/. .claude/skills/php-mcp-server-generator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/php-mcp-server-generator\ncp -R agentpedia/skills/agent-ops/php-mcp-server-generator/. .claude/skills/php-mcp-server-generator\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/php-mcp-server-generator\ncp -R skills/agent-ops/php-mcp-server-generator/. .codex/skills/php-mcp-server-generator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/php-mcp-server-generator\ncp -R agentpedia/skills/agent-ops/php-mcp-server-generator/. .codex/skills/php-mcp-server-generator\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/php-mcp-server-generator\ncp -R skills/agent-ops/php-mcp-server-generator/. .cursor/skills/php-mcp-server-generator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/php-mcp-server-generator\ncp -R agentpedia/skills/agent-ops/php-mcp-server-generator/. .cursor/skills/php-mcp-server-generator\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/php-mcp-server-generator\ncp -R skills/agent-ops/php-mcp-server-generator/. bot/skills/php-mcp-server-generator\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/php-mcp-server-generator\ncp -R agentpedia/skills/agent-ops/php-mcp-server-generator/. bot/skills/php-mcp-server-generator\n"
+        }
+      },
+      "rawUrl": "/raw/skills/agent-ops/php-mcp-server-generator/SKILL.md",
+      "zipUrl": "/raw/zips/php-mcp-server-generator.zip",
+      "sourcePath": "skills/agent-ops/php-mcp-server-generator",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:3d5ce80b533e08d748f73f9ed44499418f6fa1a2b50fcf7fee4731dc7c26c360",
+        "lockHash": "4e94ef0b73d6be31bd6916ed06a6bbdac6545c47d82cf49f7c5dddc342414c82",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "sales-enablement",
+      "title": "Sales enablement",
+      "description": "Drafts one piece of sales collateral from the offer and the proof the user supplies. Use when the user asks for a one-pager, a talk track, or an objection note for a deal they describe. It does not invent a customer quote.",
+      "category": "sales-gtm",
+      "categoryLabel": "Sales & GTM",
+      "categoryBlurb": "Discovery notes, outbound sequences, and objection maps.",
+      "shelfNumber": 15,
+      "subshelf": "discovery",
+      "subshelfLabel": "Discovery",
+      "callNumber": "15.1",
+      "tags": [
+        "sales",
+        "enablement",
+        "collateral"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Corey Haines",
+      "authorUrl": "https://github.com/coreyhaines31",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "coreyhaines31/marketingskills",
+        "commit": "e3c5fbbd53ff1d45fd9e868025a78f23064383e3",
+        "path": "skills/sales-enablement/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/coreyhaines31/marketingskills/blob/e3c5fbbd53ff1d45fd9e868025a78f23064383e3/skills/sales-enablement/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2462,
+          "url": "/raw/skills/sales-gtm/sales-enablement/SKILL.md"
+        }
+      ],
+      "body": "# Sales enablement\n\nDo this one job: one leave-behind a rep could read on a call. Adapted from `coreyhaines31/marketingskills` at commit `e3c5fbbd53ff` (MIT). Copyright (c) 2025 Corey Haines\n\n## Steps\n\n1. Confirm the asset (one-pager, talk track, or objection note), the buyer, the offer, and the proof the user already has. Ask for a missing offer. Do not read a brand file the user did not paste.\n2. Write the asset in the buyer's words from that paste. A one-pager stays on one problem, one approach, and one next step. A talk track is lines a rep can say. An objection note pairs each objection the user has heard with a reply that uses only supplied proof.\n3. Tie a claim to an outcome only when the user supplied the number or the quote. Otherwise label the claim as unproven. Do not add a logo, a case study, or a win the user did not state.\n4. Name one place the product is the wrong fit when the user described one. If they did not, say that gap is unknown.\n5. Validate the draft against the paste: every number and quote traces to the user, and missing proof stays labeled unknown.\n\n## Example\n\nUser: One-pager for a clinic lead. Offer is a three-line handoff card. Proof they supplied: one ward cut the handoff from six minutes to two in a week they measured. Buyer is the charge nurse. No competitor.\n\nAgent: The one-pager states that one measured week and does not add a logo or a second customer. Competitor claims stay unknown.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide. It does not write a cold email.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/sales-enablement\ncp -R skills/sales-gtm/sales-enablement/. .claude/skills/sales-enablement\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/sales-enablement\ncp -R agentpedia/skills/sales-gtm/sales-enablement/. .claude/skills/sales-enablement\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/sales-enablement\ncp -R skills/sales-gtm/sales-enablement/. .codex/skills/sales-enablement\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/sales-enablement\ncp -R agentpedia/skills/sales-gtm/sales-enablement/. .codex/skills/sales-enablement\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/sales-enablement\ncp -R skills/sales-gtm/sales-enablement/. .cursor/skills/sales-enablement\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/sales-enablement\ncp -R agentpedia/skills/sales-gtm/sales-enablement/. .cursor/skills/sales-enablement\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/sales-enablement\ncp -R skills/sales-gtm/sales-enablement/. bot/skills/sales-enablement\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/sales-enablement\ncp -R agentpedia/skills/sales-gtm/sales-enablement/. bot/skills/sales-enablement\n"
+        }
+      },
+      "rawUrl": "/raw/skills/sales-gtm/sales-enablement/SKILL.md",
+      "zipUrl": "/raw/zips/sales-enablement.zip",
+      "sourcePath": "skills/sales-gtm/sales-enablement",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:001e2ff3e192d94c066a5c3215c9ca1bcc2d05bf6f89c8f158d9ddc8b9b08281",
+        "lockHash": "73645abe1ea714e105058f03d221f8d141ca420a0e7847229584283680ca4c2f",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "scenario-analyzer",
+      "title": "Scenario analyzer",
+      "description": "Writes an 18-month scenario note from a headline the user already pasted. Use when the user asks what a news line could mean over that horizon. It does not recommend a ticker, invent a price, or place an order.",
+      "category": "trading",
+      "categoryLabel": "Trading & Markets",
+      "categoryBlurb": "Trade journals, position size, session briefs, plans, and event blackouts.",
+      "shelfNumber": 11,
+      "subshelf": "research",
+      "subshelfLabel": "Research",
+      "callNumber": "11.3",
+      "tags": [
+        "scenario",
+        "headline",
+        "trading"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "TraderMonty",
+      "authorUrl": "https://github.com/tradermonty",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "tradermonty/claude-trading-skills",
+        "commit": "6a86a3b2e61fe52f7205b385c800e18a4ede572d",
+        "path": "skills/scenario-analyzer/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/tradermonty/claude-trading-skills/blob/6a86a3b2e61fe52f7205b385c800e18a4ede572d/skills/scenario-analyzer/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2380,
+          "url": "/raw/skills/trading/scenario-analyzer/SKILL.md"
+        }
+      ],
+      "body": "# Scenario analyzer\n\nDo this one job: a scenario note from a headline the user pasted. Adapted from `tradermonty/claude-trading-skills` at commit `6a86a3b2e61f` (MIT). Copyright (c) 2026 TraderMonty\n\n## Steps\n\n1. Confirm the headline and any horizon the user set. If they set none, use 18 months and say so. Ask for a missing headline. Do not fetch news and do not invent a price.\n2. Name the entities and the numbers that are actually in the headline. Mark anything else unknown.\n3. Write three paths over that horizon: a base path that restates the headline, a path where the stated move is larger, and a path where it is reversed or does not stick. Each path is a sentence. Do not attach a probability the user did not give.\n4. For each path, list first-order effects that follow from the headline's own words, then say second-order effects are unknown unless the user already stated them. Do not name a ticker to buy or sell.\n5. This note is not investment advice. Do not recommend a position and do not send an order.\n6. Validate every figure against the headline. Drop a number that is not in it.\n\n## Example\n\nUser: Headline only: \"OPEC+ agrees to cut oil production by 2 million barrels per day.\" No prices. Do not recommend a stock.\n\nAgent: Three 18-month paths from that cut, with the 2 million barrels figure kept and every price marked unknown. No ticker is named and no order is sent.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. Do not invent a price, a probability, or a portfolio. This skill does not place an order.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/scenario-analyzer\ncp -R skills/trading/scenario-analyzer/. .claude/skills/scenario-analyzer\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/scenario-analyzer\ncp -R agentpedia/skills/trading/scenario-analyzer/. .claude/skills/scenario-analyzer\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/scenario-analyzer\ncp -R skills/trading/scenario-analyzer/. .codex/skills/scenario-analyzer\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/scenario-analyzer\ncp -R agentpedia/skills/trading/scenario-analyzer/. .codex/skills/scenario-analyzer\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/scenario-analyzer\ncp -R skills/trading/scenario-analyzer/. .cursor/skills/scenario-analyzer\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/scenario-analyzer\ncp -R agentpedia/skills/trading/scenario-analyzer/. .cursor/skills/scenario-analyzer\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/scenario-analyzer\ncp -R skills/trading/scenario-analyzer/. bot/skills/scenario-analyzer\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/scenario-analyzer\ncp -R agentpedia/skills/trading/scenario-analyzer/. bot/skills/scenario-analyzer\n"
+        }
+      },
+      "rawUrl": "/raw/skills/trading/scenario-analyzer/SKILL.md",
+      "zipUrl": "/raw/zips/scenario-analyzer.zip",
+      "sourcePath": "skills/trading/scenario-analyzer",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:3ec9a5a14e927b2e5cec226791b747f1d33dcb7b5947f56801560ebc008090e0",
+        "lockHash": "072286b473aebbde653e0c31aacae480689a1b961efeb6f37c365eda25af2222",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "survey-design",
+      "title": "Survey design",
+      "description": "Drafts survey questions from a decision the user names, and marks who would be left out. Use when the user asks for a customer, pricing, or in-product survey. It does not send the survey.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "discovery",
+      "subshelfLabel": "Discovery",
+      "callNumber": "22.1",
+      "tags": [
+        "survey",
+        "design",
+        "product"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Pawel Huryn",
+      "authorUrl": "https://github.com/phuryn",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-market-research/skills/survey-design/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/survey-design/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2549,
+          "url": "/raw/skills/product/survey-design/SKILL.md"
+        }
+      ],
+      "body": "# Survey design\n\nDo this one job: a survey draft tied to one decision. Adapted from `phuryn/pm-skills` at commit `9af7bfd0bc47` (MIT). Copyright (c) 2026 Pawel Huryn\n\n## Steps\n\n1. Confirm the decision the answers must inform, who should answer, and whether this is a survey or an interview. If the user wants why in someone's own words from a handful of people, say this is the wrong tool and stop. Do not invent a response rate.\n2. Write the research questions first. Then write survey questions that each map to one research question. Drop a question that maps to none.\n3. Ask what people did, in short plain questions. Give \"none\", \"other\", and \"prefer not to answer\" as separate options when a closed question needs an opt-out. Use a 5-point scale unless the user named a scale that already exists, such as 0 to 10 for a recommend question.\n4. Name who the sample leaves out, in the user's words. If the user did not say who is left out, mark coverage unknown. Add a one-line pilot check: whether a small group finishes, understands, and is the right people.\n5. Validate the draft: every survey question cites its research question, and missing facts stay labeled unknown. Do not field the survey.\n\n## Example\n\nUser: Decision is whether to keep the end-of-shift card. Ask nurses who used it last week how many handoffs they finished in two minutes. Do not include people who never opened it.\n\nAgent: One research question, one behavior question with ranges that start at 0, and a coverage note that nurses who never opened the card are left out. No survey is sent.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent response counts, quotes, or a vendor form. It does not treat a room poll as a population sample.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/survey-design\ncp -R skills/product/survey-design/. .claude/skills/survey-design\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/survey-design\ncp -R agentpedia/skills/product/survey-design/. .claude/skills/survey-design\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/survey-design\ncp -R skills/product/survey-design/. .codex/skills/survey-design\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/survey-design\ncp -R agentpedia/skills/product/survey-design/. .codex/skills/survey-design\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/survey-design\ncp -R skills/product/survey-design/. .cursor/skills/survey-design\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/survey-design\ncp -R agentpedia/skills/product/survey-design/. .cursor/skills/survey-design\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/survey-design\ncp -R skills/product/survey-design/. bot/skills/survey-design\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/survey-design\ncp -R agentpedia/skills/product/survey-design/. bot/skills/survey-design\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/survey-design/SKILL.md",
+      "zipUrl": "/raw/zips/survey-design.zip",
+      "sourcePath": "skills/product/survey-design",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:fb59dd20c7d3d61368b3144c0401a7b171c4b1b9f62e81401d896ca7e0a338e4",
+        "lockHash": "9e7ff20f7d55e8d34d3e6a8509397015d7fcec679eb9377ae200cda4818d7f7f",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "value-proposition",
+      "title": "Value proposition",
+      "description": "Writes a six-part value proposition from the customer, problem, and product facts the user supplies. Use when the user asks for a value proposition or a jobs-to-be-done statement.",
+      "category": "product",
+      "categoryLabel": "Product",
+      "categoryBlurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "shelfNumber": 22,
+      "subshelf": "discovery",
+      "subshelfLabel": "Discovery",
+      "callNumber": "22.1",
+      "tags": [
+        "value",
+        "proposition",
+        "product"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "MIT",
+      "compatibility": "",
+      "author": "Pawel Huryn",
+      "authorUrl": "https://github.com/phuryn",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "phuryn/pm-skills",
+        "commit": "9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef",
+        "path": "pm-product-strategy/skills/value-proposition/SKILL.md",
+        "license": "MIT",
+        "url": "https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/value-proposition/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2323,
+          "url": "/raw/skills/product/value-proposition/SKILL.md"
+        }
+      ],
+      "body": "# Value proposition\n\nDo this one job: one value proposition for one segment. Adapted from `phuryn/pm-skills` at commit `9af7bfd0bc47` (MIT). Copyright (c) 2026 Pawel Huryn\n\n## Steps\n\n1. Confirm the segment, the job the customer is trying to get done, the product, and any alternative the user named. Ask for a missing segment. Do not invent a customer quote or a market size.\n2. Fill six parts from those facts only: who, why (the job), what they do before, how this product helps, what is different after, and alternatives. Mark a part unknown when the user did not supply it.\n3. Write one or two sentences that use only the parts that are filled. Do not claim the product is better than an alternative the user did not name.\n4. If the user supplied more than one segment, write the proposition for the first segment and list the others as not covered.\n5. Validate the draft: every claim traces to the user's facts, and empty parts stay labeled unknown.\n\n## Example\n\nUser: Segment is clinic leads who write the shift handoff. Job is a note the next shift can read in two minutes. Today they use a paper sheet. The product is a three-line card in the notebook they already have. No alternative was named.\n\nAgent: Who, why, what before, how, and what after are filled from that note. Alternatives stay unknown. The two sentences do not name a competitor.\n\n## Boundaries\n\nDo not publish the result, send it, or delete anything. Show the draft and wait. Do not install packages or phone a vendor. This skill does not invent metrics, people, or files the user did not provide. One pass covers one segment.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/value-proposition\ncp -R skills/product/value-proposition/. .claude/skills/value-proposition\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/value-proposition\ncp -R agentpedia/skills/product/value-proposition/. .claude/skills/value-proposition\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/value-proposition\ncp -R skills/product/value-proposition/. .codex/skills/value-proposition\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/value-proposition\ncp -R agentpedia/skills/product/value-proposition/. .codex/skills/value-proposition\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/value-proposition\ncp -R skills/product/value-proposition/. .cursor/skills/value-proposition\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/value-proposition\ncp -R agentpedia/skills/product/value-proposition/. .cursor/skills/value-proposition\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/value-proposition\ncp -R skills/product/value-proposition/. bot/skills/value-proposition\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/value-proposition\ncp -R agentpedia/skills/product/value-proposition/. bot/skills/value-proposition\n"
+        }
+      },
+      "rawUrl": "/raw/skills/product/value-proposition/SKILL.md",
+      "zipUrl": "/raw/zips/value-proposition.zip",
+      "sourcePath": "skills/product/value-proposition",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:ceb230a9fe5f902780dd63a88abacd1d55ea73c1435b8f7d379d4d7169d33f81",
+        "lockHash": "ddcb6560ae74b7469927af48c4e13939c57632312e21d13c33c816eda730a8d1",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "vendor-check",
+      "title": "Vendor check",
+      "description": "Lists which vendor agreements appear in documents the user pasted, and which of MSA, DPA, and SOW are missing. Use when the user asks for a vendor agreement status from papers they supplied. This is not legal advice.",
+      "category": "legal-contracts",
+      "categoryLabel": "Legal & Contracts",
+      "categoryBlurb": "Reads a clause, an NDA, or a redline the user pastes and writes down what the words say in plain language. Every page on this shelf says the same limit: this is not legal advice, and it is not a substitute for a lawyer.",
+      "shelfNumber": 14,
+      "subshelf": "clauses",
+      "subshelfLabel": "Clauses",
+      "callNumber": "14.1",
+      "tags": [
+        "vendor",
+        "agreement",
+        "legal"
+      ],
+      "added": "2026-12-10",
+      "featured": false,
+      "license": "Apache-2.0",
+      "compatibility": "",
+      "author": "Anthropic",
+      "authorUrl": "https://github.com/anthropics",
+      "authorKind": "organization",
+      "curator": "Brandon",
+      "source": "import",
+      "upstream": {
+        "repo": "anthropics/knowledge-work-plugins",
+        "commit": "ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25",
+        "path": "legal/skills/vendor-check/SKILL.md",
+        "license": "Apache-2.0",
+        "url": "https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/legal/skills/vendor-check/SKILL.md"
+      },
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2523,
+          "url": "/raw/skills/legal-contracts/vendor-check/SKILL.md"
+        }
+      ],
+      "body": "# Vendor check\n\nThis is not legal advice. Do this one job: a status list of agreements in the documents the user pasted. Adapted from `anthropics/knowledge-work-plugins` at commit `ac1fedc80c31` (Apache-2.0). Copyright Anthropic\n\n## Steps\n\n1. Say this is not legal advice before the list. Confirm the vendor name and the documents in the paste. If the name is ambiguous, ask. Do not search email, chat, or a contract system.\n2. For each agreement in the paste, record the type as the document names it, the status words that appear (such as active, expired, or unsigned), and any effective date, end date, or renewal sentence that is actually written. Quote the short phrase. Mark a field unknown when it is absent.\n3. Check whether an MSA, a DPA, and a SOW appear. Mark each present only with a quote, otherwise missing. Do not treat a missing document as expired.\n4. If the user pasted a date and an end date, say whether that end date is earlier than the date they gave. Do not compute a notice deadline they did not write.\n5. Validate the list: every present mark has a quote from the paste, and a missing type stays missing. Do not say the packet is safe to sign.\n\n## Example\n\nUser: Vendor is Northwind Hosting. The paste is one MSA titled \"Master Services Agreement\", status \"Active\", effective 2024-01-01, end date not stated. No DPA and no SOW. Today is 2026-12-10.\n\nAgent: MSA is present, with those status and effective words, and the end date is unknown. DPA is missing. SOW is missing. This is not legal advice, and the missing documents are not filled in.\n\n## Boundaries\n\nDo not tell the user to sign. Do not publish the result, send it, or delete anything. Show the draft and wait. Do not search an inbox or a vendor portal. A gap stays a gap.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/vendor-check\ncp -R skills/legal-contracts/vendor-check/. .claude/skills/vendor-check\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/vendor-check\ncp -R agentpedia/skills/legal-contracts/vendor-check/. .claude/skills/vendor-check\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/vendor-check\ncp -R skills/legal-contracts/vendor-check/. .codex/skills/vendor-check\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/vendor-check\ncp -R agentpedia/skills/legal-contracts/vendor-check/. .codex/skills/vendor-check\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/vendor-check\ncp -R skills/legal-contracts/vendor-check/. .cursor/skills/vendor-check\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/vendor-check\ncp -R agentpedia/skills/legal-contracts/vendor-check/. .cursor/skills/vendor-check\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/vendor-check\ncp -R skills/legal-contracts/vendor-check/. bot/skills/vendor-check\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/vendor-check\ncp -R agentpedia/skills/legal-contracts/vendor-check/. bot/skills/vendor-check\n"
+        }
+      },
+      "rawUrl": "/raw/skills/legal-contracts/vendor-check/SKILL.md",
+      "zipUrl": "/raw/zips/vendor-check.zip",
+      "sourcePath": "skills/legal-contracts/vendor-check",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+        "contentDigest": "sha256:4f4b1d050da05821406d67824d080f24364c0026c73fbb701690d72a0d1b29a0",
+        "lockHash": "3016ab9feed9c933ca03b39cb17e814780d7fdde74f02c580d5ff86605aa2329",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
     {
       "name": "advertising-hiring",
       "title": "Advertising hiring",
@@ -1246,8 +2411,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -1376,8 +2541,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -1506,8 +2671,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -1635,8 +2800,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -1764,8 +2929,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -1894,8 +3059,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2023,8 +3188,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2153,8 +3318,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2282,8 +3447,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2411,8 +3576,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2540,8 +3705,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2670,8 +3835,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2800,8 +3965,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2929,8 +4094,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3058,8 +4223,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3187,8 +4352,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3316,8 +4481,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3445,8 +4610,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3574,8 +4739,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3703,8 +4868,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3832,8 +4997,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3961,8 +5126,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4090,8 +5255,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4219,8 +5384,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4349,8 +5514,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4478,8 +5643,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4608,8 +5773,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4737,8 +5902,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4867,8 +6032,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4997,8 +6162,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5127,8 +6292,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5256,8 +6421,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5386,8 +6551,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5516,8 +6681,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5646,8 +6811,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5775,8 +6940,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5904,8 +7069,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6034,8 +7199,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6163,8 +7328,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6293,8 +7458,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6423,8 +7588,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6553,8 +7718,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6682,8 +7847,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6811,8 +7976,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6940,8 +8105,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7070,8 +8235,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7200,8 +8365,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7330,8 +8495,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7460,8 +8625,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7590,8 +8755,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7720,8 +8885,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7850,8 +9015,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7980,8 +9145,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8109,8 +9274,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8239,8 +9404,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8369,8 +9534,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8499,8 +9664,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8629,8 +9794,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8759,8 +9924,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8888,8 +10053,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9017,8 +10182,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9147,8 +10312,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9277,8 +10442,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9407,8 +10572,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9536,8 +10701,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9665,8 +10830,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9795,8 +10960,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9925,8 +11090,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10054,8 +11219,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10184,8 +11349,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10314,8 +11479,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10443,8 +11608,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10572,8 +11737,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10701,8 +11866,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10831,8 +11996,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10960,8 +12125,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11090,8 +12255,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11220,8 +12385,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11350,8 +12515,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11480,8 +12645,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11610,8 +12775,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11739,8 +12904,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11869,8 +13034,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11998,8 +13163,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12128,8 +13293,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12258,8 +13423,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12387,8 +13552,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12517,8 +13682,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12646,8 +13811,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12776,8 +13941,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12905,8 +14070,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13034,8 +14199,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13164,8 +14329,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13294,8 +14459,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13423,8 +14588,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13552,8 +14717,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13682,8 +14847,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13811,8 +14976,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13940,8 +15105,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14070,8 +15235,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14199,8 +15364,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14328,8 +15493,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14457,8 +15622,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14586,8 +15751,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14715,8 +15880,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14844,8 +16009,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14974,8 +16139,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15103,8 +16268,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15231,8 +16396,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15360,8 +16525,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15488,8 +16653,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15617,8 +16782,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15746,8 +16911,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15874,8 +17039,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16003,8 +17168,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16132,8 +17297,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16261,8 +17426,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16383,8 +17548,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16513,8 +17678,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16643,8 +17808,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16772,8 +17937,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16901,8 +18066,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17029,8 +18194,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17158,8 +18323,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17288,8 +18453,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17417,8 +18582,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17554,8 +18719,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17691,8 +18856,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17828,8 +18993,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17970,8 +19135,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18107,8 +19272,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18244,8 +19409,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18377,8 +19542,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18510,8 +19675,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18643,8 +19808,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18775,8 +19940,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18907,8 +20072,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19039,8 +20204,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19176,8 +20341,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19313,8 +20478,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19450,8 +20615,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19587,8 +20752,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19724,8 +20889,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19861,8 +21026,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19998,8 +21163,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20135,8 +21300,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20272,8 +21437,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20399,8 +21564,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20531,8 +21696,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20658,8 +21823,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20785,8 +21950,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20907,8 +22072,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21029,8 +22194,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21151,8 +22316,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21273,8 +22438,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21395,8 +22560,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21517,8 +22682,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21639,8 +22804,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21761,8 +22926,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21888,8 +23053,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22010,8 +23175,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22132,8 +23297,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22254,8 +23419,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22376,8 +23541,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22498,8 +23663,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22620,8 +23785,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22752,8 +23917,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22874,8 +24039,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23001,8 +24166,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23128,8 +24293,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23250,8 +24415,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23377,8 +24542,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23504,8 +24669,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23626,8 +24791,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23748,8 +24913,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23875,8 +25040,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24007,8 +25172,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24139,8 +25304,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24262,8 +25427,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24389,8 +25554,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24521,8 +25686,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24643,8 +25808,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24765,8 +25930,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24887,8 +26052,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25009,8 +26174,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25131,8 +26296,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25253,8 +26418,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25375,8 +26540,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25497,8 +26662,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25619,8 +26784,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25741,8 +26906,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25863,8 +27028,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25985,8 +27150,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26107,8 +27272,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26229,8 +27394,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26351,8 +27516,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26473,8 +27638,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26595,8 +27760,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26717,8 +27882,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26839,8 +28004,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26961,8 +28126,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27082,8 +28247,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27209,8 +28374,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27331,8 +28496,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27458,8 +28623,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27580,8 +28745,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27712,8 +28877,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27833,8 +28998,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27955,8 +29120,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28077,8 +29242,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28199,8 +29364,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28321,8 +29486,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28443,8 +29608,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28565,8 +29730,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28687,8 +29852,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28809,8 +29974,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28930,8 +30095,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29052,8 +30217,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29173,8 +30338,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29294,8 +30459,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29416,8 +30581,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29538,8 +30703,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29625,8 +30790,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29714,8 +30879,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29799,8 +30964,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29892,8 +31057,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29977,8 +31142,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30062,8 +31227,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30150,8 +31315,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30235,8 +31400,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30320,8 +31485,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30405,8 +31570,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30492,8 +31657,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30577,8 +31742,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30662,8 +31827,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30747,8 +31912,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30832,8 +31997,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30926,8 +32091,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31016,8 +32181,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31102,8 +32267,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31189,8 +32354,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31274,8 +32439,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31363,8 +32528,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-09",
-        "expiresAt": "2027-03-09",
+        "auditedAt": "2026-12-10",
+        "expiresAt": "2027-03-10",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31400,6 +32565,21 @@
     }
   ],
   "drops": [
+    {
+      "date": "2026-12-10",
+      "skills": [
+        "php-mcp-server-generator",
+        "literature-search-europepmc",
+        "literature-search-openalex",
+        "vendor-check",
+        "brainstorm-ideas-existing",
+        "survey-design",
+        "value-proposition",
+        "sales-enablement",
+        "scenario-analyzer"
+      ],
+      "agents": []
+    },
     {
       "date": "2026-12-09",
       "skills": [
@@ -32111,15 +33291,15 @@
       }
     ],
     "stats": {
-      "entries": 243,
+      "entries": 252,
       "grades": {
-        "A": 243,
+        "A": 252,
         "B": 0,
         "C": 0,
         "D": 0,
         "F": 0
       },
-      "passed": 243,
+      "passed": 252,
       "warning": 0,
       "onHold": 0
     }

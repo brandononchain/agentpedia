@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3d5ce80b533e08d748f73f9ed44499418f6fa1a2b50fcf7fee4731dc7c26c360",
+  "id": "skill-php-mcp-server-generator",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "php-mcp-server-generator"
+  },
+  "tier": "listed"
+}

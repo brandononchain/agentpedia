@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6fb298c23b2affcd01e5ffb506c8f70126394bf36eb422536f1ae681b6aee613",
+  "id": "skill-literature-search-europepmc",
+  "issuedAt": "2026-12-10",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "subject": {
+    "kind": "skill",
+    "name": "literature-search-europepmc"
+  },
+  "tier": "listed"
+}
