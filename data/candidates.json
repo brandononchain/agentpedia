@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3714,
-    "imported": 132,
-    "rejected": 46,
+    "queued": 3695,
+    "imported": 141,
+    "rejected": 56,
     "discovered": 6693
   },
   "candidates": [
@@ -2877,8 +2877,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.67,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/ruby-mcp-server-generator"
     },
     {
       "name": "knap",
@@ -5517,8 +5517,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.39,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/dpa-review"
     },
     {
       "name": "chronology",
@@ -14601,8 +14601,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/performance-review-writer"
     },
     {
       "name": "persona-content-creator",
@@ -17361,8 +17361,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "openfda-database",
@@ -17373,8 +17373,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "opentargets-database",
@@ -17385,8 +17385,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "pdb-database",
@@ -17397,8 +17397,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "predictingthepast",
@@ -17409,8 +17409,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "protein-sequence-msa",
@@ -17421,8 +17421,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "protein-sequence-similarity-search",
@@ -17433,8 +17433,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "pubchem-database",
@@ -17445,8 +17445,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "pubmed-database",
@@ -17457,8 +17457,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "pymol",
@@ -17469,8 +17469,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: adapted steps were fragments of a lab-database or structure tool (install uv, helper scripts, or sequence lookup) and are not a lesson"
     },
     {
       "name": "quickgo-database",
@@ -20277,8 +20277,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/pestle-analysis"
     },
     {
       "name": "phylogenetics",
@@ -20349,8 +20349,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/porters-five-forces"
     },
     {
       "name": "pr",
@@ -21105,8 +21105,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/swot-analysis"
     },
     {
       "name": "sympy",
@@ -22953,8 +22953,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.6,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/signal-postmortem"
     },
     {
       "name": "kanchi-dividend-us-tax-accounting",
@@ -33153,8 +33153,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-motions"
     },
     {
       "name": "gtm-strategy",
@@ -43881,8 +43881,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 115.67,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/sales-hiring"
     },
     {
       "name": "sales-kickoff",
