@@ -54,14 +54,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl(`/category/${category.id}`),
       lastModified: latestDate([`skills/${category.id}`, `src/app/category`], fallback),
     }));
-  const subshelves = catalog.categories.flatMap((category) =>
-    category.subshelves
-      .filter((subshelf) => subshelf.skills + subshelf.agents > 0)
-      .map((subshelf) => ({
-        url: absoluteUrl(`/category/${category.id}/${subshelf.slug}`),
-        lastModified: latestDate([`skills/${category.id}`, `src/app/category`], fallback),
-      })),
-  );
+  const subshelves = catalog.categories
+    .filter((category) => category.count + category.agentCount > 0)
+    .flatMap((category) =>
+      category.subshelves
+        .filter((subshelf) => subshelf.skills + subshelf.agents > 0)
+        .map((subshelf) => ({
+          url: absoluteUrl(`/category/${category.id}/${subshelf.slug}`),
+          lastModified: latestDate([`skills/${category.id}`, `src/app/category`], fallback),
+        })),
+    );
   const skills = catalog.skills.flatMap((skill) => {
     const lastModified = latestDate([skill.sourcePath], `${skill.added}T00:00:00Z`);
     return [

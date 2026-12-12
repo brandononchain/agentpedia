@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:939c0136ca1b5b9640e2a9c57fa45d5e7701d5a3e4ae4494d33056d7b92ba503",
+  "id": "skill-pylabrobot",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "pylabrobot"
+  },
+  "tier": "listed"
+}

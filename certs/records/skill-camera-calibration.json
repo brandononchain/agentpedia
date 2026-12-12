@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7eba2312613983ef19786fd53495dd4ecc0425e3673e48dde22671dbf35f5e12",
+  "id": "skill-camera-calibration",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "camera-calibration"
+  },
+  "tier": "listed"
+}

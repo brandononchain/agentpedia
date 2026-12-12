@@ -19,14 +19,17 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools" / "skill-lint"))
+sys.path.insert(0, str(ROOT / "tools"))
 
 from skill_lint.frontmatter import split_frontmatter  # noqa: E402
 from skill_lint.rules import lint_skill  # noqa: E402
 from skill_lint.shelf_case import shelf_label_error  # noqa: E402
+from taxonomy import load_taxonomy, validate_taxonomy  # noqa: E402
 
 SKILLS_DIR = ROOT / "skills"
 AGENTS_DIR = ROOT / "agents"
 DATA_PATH = ROOT / "data" / "catalog.json"
+TAXONOMY_PATH = ROOT / "data" / "taxonomy.json"
 RAW_DIR = ROOT / "public" / "raw"
 REPO_URL = "https://github.com/brandononchain/agentpedia"
 REPO_DIR = REPO_URL.rstrip("/").rsplit("/", 1)[-1]
@@ -351,25 +354,36 @@ def finding_payload(finding) -> dict[str, object]:
     }
 
 
+def load_taxonomy_catalog() -> dict:
+    """Validate data/taxonomy.json and return domains plus every shelf."""
+    return validate_taxonomy(load_taxonomy(TAXONOMY_PATH), SKILLS_DIR)
+
+
 def load_shelves() -> list[dict]:
-    if not SKILLS_DIR.is_dir():
-        raise SystemExit("skills/ directory is missing")
-    shelves = []
-    for folder in sorted(path for path in SKILLS_DIR.iterdir() if (path / "category.json").is_file()):
-        shelves.append(read_category(folder))
-    numbers = [item["number"] for item in shelves]
-    if len(numbers) != len(set(numbers)):
-        raise SystemExit("shelf numbers must be unique")
-    return shelves
+    return load_taxonomy_catalog()["shelves"]
 
 
-def load_skills() -> tuple[list[dict], list[str]]:
+def load_skills(shelves: list[dict] | None = None) -> tuple[list[dict], list[str]]:
     problems: list[str] = []
     skills: list[dict] = []
     if not SKILLS_DIR.is_dir():
         raise SystemExit("skills/ is missing")
+    shelf_rows = shelves if shelves is not None else load_shelves()
+    by_id = {item["id"]: item for item in shelf_rows}
     for category_dir in sorted(path for path in SKILLS_DIR.iterdir() if path.is_dir()):
-        meta = read_category(category_dir)
+        if not any(child.is_dir() and (child / "SKILL.md").is_file() for child in category_dir.iterdir()):
+            # Empty shelf folders (or taxonomy mirrors without entries) are fine.
+            if not (category_dir / "category.json").is_file() and not any(category_dir.iterdir()):
+                continue
+            if not any(child.is_dir() for child in category_dir.iterdir()):
+                continue
+        meta = by_id.get(category_dir.name)
+        if meta is None:
+            if (category_dir / "category.json").is_file() or any(
+                child.is_dir() and (child / "SKILL.md").is_file() for child in category_dir.iterdir()
+            ):
+                problems.append(f"skills/{category_dir.name}/ is not a taxonomy shelf")
+            continue
         label, blurb = meta["label"], meta["blurb"]
         category = category_dir.name
         allowed = {item["slug"]: item for item in meta["subshelves"]}
@@ -393,7 +407,7 @@ def load_skills() -> tuple[list[dict], list[str]]:
             subshelf = meta_value(front.fields, "subshelf")
             sub = allowed.get(subshelf)
             if sub is None:
-                problems.append(f"{name} metadata.subshelf must be one of: {', '.join(allowed)}")
+                problems.append(f"{name} metadata.subshelf must be one of: {', '.join(sorted(allowed))}")
             errors = report.error_count
             warnings = report.warn_count
             info = report.info_count
@@ -408,6 +422,8 @@ def load_skills() -> tuple[list[dict], list[str]]:
                     "category": category,
                     "categoryLabel": label,
                     "categoryBlurb": blurb,
+                    "domain": meta.get("domain", ""),
+                    "domainLabel": meta.get("domainLabel", ""),
                     "shelfNumber": meta["number"],
                     "subshelf": subshelf,
                     "subshelfLabel": sub["label"] if sub else "",
@@ -496,10 +512,12 @@ def build(allow_findings: bool) -> dict:
     if RAW_DIR.exists():
         shutil.rmtree(RAW_DIR)
     RAW_DIR.mkdir(parents=True)
-    skills, skill_problems = load_skills()
+    taxonomy = load_taxonomy_catalog()
+    domains = taxonomy["domains"]
+    categories = taxonomy["shelves"]
+    skills, skill_problems = load_skills(categories)
     agents, agent_problems = load_agents({item["name"] for item in skills})
     problems = skill_problems + agent_problems
-    categories = load_shelves()
     by_id = {item["id"]: item for item in categories}
     for skill in skills:
         shelf = by_id.get(skill["category"])
@@ -521,6 +539,8 @@ def build(allow_findings: bool) -> dict:
             continue
         sub["agents"] = sub.get("agents", 0) + 1
         agent["categoryLabel"] = shelf["label"]
+        agent["domain"] = shelf.get("domain", "")
+        agent["domainLabel"] = shelf.get("domainLabel", "")
         agent["shelfNumber"] = shelf["number"]
         agent["subshelfLabel"] = sub["label"]
         agent["callNumber"] = f"{shelf['number']}.{sub['number']}"
@@ -531,6 +551,21 @@ def build(allow_findings: bool) -> dict:
         shelf["count"] = sum(sub["skills"] for sub in shelf["subshelves"])
         shelf["agentCount"] = sum(sub["agents"] for sub in shelf["subshelves"])
     categories.sort(key=lambda item: item["number"])
+    occupied = sum(1 for item in categories if item["count"] + item["agentCount"] > 0)
+    domain_rows = []
+    for domain in domains:
+        domain_shelves = [by_id[sid] for sid in domain["shelves"] if sid in by_id]
+        domain_rows.append(
+            {
+                **domain,
+                "shelfCount": len(domain_shelves),
+                "occupiedShelfCount": sum(
+                    1 for item in domain_shelves if item["count"] + item["agentCount"] > 0
+                ),
+                "skills": sum(item["count"] for item in domain_shelves),
+                "agents": sum(item["agentCount"] for item in domain_shelves),
+            }
+        )
     dates = sorted({item["added"] for item in skills} | {item["added"] for item in agents}, reverse=True)
     drops = []
     for day in dates:
@@ -559,7 +594,9 @@ def build(allow_findings: bool) -> dict:
         "stats": {
             "skills": len(skills),
             "agents": len(agents),
-            "categories": len(categories),
+            "categories": occupied,
+            "shelves": len(categories),
+            "domains": len(domain_rows),
             "errors": errors,
             "warnings": warnings,
             "info": info,
@@ -576,6 +613,7 @@ def build(allow_findings: bool) -> dict:
             }
             for group in RULES
         ],
+        "domains": domain_rows,
         "categories": categories,
         "skills": sorted(skills, key=lambda item: (item["added"], item["name"]), reverse=True),
         "agents": sorted(agents, key=lambda item: (item["added"], item["name"]), reverse=True),

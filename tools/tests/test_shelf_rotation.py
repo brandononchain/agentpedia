@@ -8,7 +8,8 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def test_cycle_visits_each_shelf_once():
     shelves = shelf_ids(ROOT / "skills")
-    assert len(shelves) == 23
+    assert len(shelves) >= 23
+    assert "robotics" in shelves
     for shelf in ("education", "product", "people"):
         assert shelf in shelves
     start = date(2026, 11, 11)

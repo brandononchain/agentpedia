@@ -13,6 +13,9 @@ GOOD = [
     "Design & Frontend",
     "Crypto & Onchain",
     "Rules of the Road",
+    "ROS 2",
+    "Perception & SLAM",
+    "Physical World & Robotics",
 ]
 
 

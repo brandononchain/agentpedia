@@ -13,6 +13,7 @@ export function GET(request: Request) {
       query: parsed.query,
       kind: parsed.kind,
       shelf: parsed.shelf,
+      domain: parsed.domain,
       minTier: parsed.minTier,
       minGrade: parsed.minGrade,
       limit: parsed.limit,

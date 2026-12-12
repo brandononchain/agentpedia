@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:45b31f38c5318e3ef9407d47af884b361a169e15b2090ee11655d755f636ea95",
+  "id": "skill-embedded-bringup-note",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "embedded-bringup-note"
+  },
+  "tier": "listed"
+}

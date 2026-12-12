@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c47545da02fc1ba23e5a5ab013e1f05b646df8b5f7ab38f3a52c8879c4c91269",
+  "id": "skill-collision-geometry",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "collision-geometry"
+  },
+  "tier": "listed"
+}

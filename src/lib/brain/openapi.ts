@@ -19,7 +19,8 @@ export function openApiDocument() {
           parameters: [
             { name: "query", in: "query", required: true, schema: { type: "string" } },
             { name: "kind", in: "query", schema: { type: "string", enum: ["skill", "agent", "any"], default: "any" } },
-            { name: "shelf", in: "query", schema: { type: "string" } },
+            { name: "shelf", in: "query", schema: { type: "string" }, description: "Filter to one shelf id" },
+            { name: "domain", in: "query", schema: { type: "string" }, description: "Filter to one taxonomy domain slug" },
             { name: "min_tier", in: "query", schema: { type: "string", enum: ["listed", "verified", "certified"] } },
             { name: "min_grade", in: "query", schema: { type: "string", enum: ["A", "B", "C", "D"] } },
             { name: "limit", in: "query", schema: { type: "integer", minimum: 1, maximum: 20, default: 10 } },
@@ -52,6 +53,21 @@ export function openApiDocument() {
         },
       },
       "/api/v1/shelves": { get: { operationId: "listShelves", summary: "Shelves that still have a served entry", responses: { "200": { description: "Shelves" } } } },
+      "/api/v1/shelves/{id}": {
+        get: {
+          operationId: "getShelf",
+          summary: "One shelf and its served skills and agents",
+          parameters: [{ name: "id", in: "path", required: true, schema: { type: "string" } }],
+          responses: { "200": { description: "Shelf and entries" }, "404": { description: "Unknown shelf" } },
+        },
+      },
+      "/api/v1/domains": {
+        get: {
+          operationId: "listDomains",
+          summary: "Taxonomy domains with shelf and entry counts",
+          responses: { "200": { description: "Domains" } },
+        },
+      },
       "/api/v1/usage": { get: { operationId: "usage", summary: "Calls used by this key or IP", responses: { "200": { description: "Usage" } } } },
     },
     components: {

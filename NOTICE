@@ -273,3 +273,25 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/github/awesome-copilot/blob/fd7ed59cc7f06e827716d93460fd830fab64a4ac/skills/php-mcp-server-generator/SKILL.md
 - vendor-check, Copyright Anthropic, Apache-2.0
   Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/legal/skills/vendor-check/SKILL.md
+- colcon-workspace, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/colcon-workspace/SKILL.md
+- coordinate-frames-and-tf, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/coordinate-frames-and-tf/SKILL.md
+- camera-calibration, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/camera-calibration/SKILL.md
+- collision-geometry, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/collision-geometry/SKILL.md
+- urdf-gz-plugins, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/urdf-gz-plugins/SKILL.md
+- controller-frequency-tuning, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/controller-frequency-tuning/SKILL.md
+- cartographer-tuning, Copyright 2026 Michael Wimble, Apache-2.0
+  Source: https://github.com/wimblerobotics/ros2-copilot-skills/blob/46d1a54b83c9632aac3c01174c23385052da9b26/cartographer-tuning/SKILL.md
+- imitation-learning, Copyright 2026 robotics-agent-skills contributors, Apache-2.0
+  Source: https://github.com/arpitg1304/robotics-agent-skills/blob/ab403ef170a4d03e6aae318200ede1025cbf1d35/skills/imitation-learning/SKILL.md
+- isaac-sim, Copyright 2026 robotics-agent-skills contributors, Apache-2.0
+  Source: https://github.com/arpitg1304/robotics-agent-skills/blob/ab403ef170a4d03e6aae318200ede1025cbf1d35/skills/isaac-sim/SKILL.md
+- ros2-node-scaffold, Copyright 2026 robotics-agent-skills contributors, Apache-2.0
+  Source: https://github.com/arpitg1304/robotics-agent-skills/blob/ab403ef170a4d03e6aae318200ede1025cbf1d35/skills/ros2/SKILL.md
+- pylabrobot, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pylabrobot/SKILL.md
