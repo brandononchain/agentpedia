@@ -1,8 +1,8 @@
 """Pick the shelf for the next daily entry.
 
-Every directory under skills/ that has a category.json is in the rotation,
-in alphabetical id order. The calendar day selects one shelf, and a run of
-days equal to the shelf count visits each shelf once.
+Occupied taxonomy shelves (those with at least one SKILL.md) are in the
+rotation, in alphabetical id order. The calendar day selects one shelf, and a
+run of days equal to the shelf count visits each shelf once.
 """
 
 from __future__ import annotations
@@ -16,7 +16,9 @@ def shelf_ids(skills_root: Path) -> list[str]:
         return []
     names = []
     for path in sorted(skills_root.iterdir()):
-        if path.is_dir() and (path / "category.json").is_file():
+        if not path.is_dir() or not (path / "category.json").is_file():
+            continue
+        if any((child / "SKILL.md").is_file() for child in path.iterdir() if child.is_dir()):
             names.append(path.name)
     return names
 

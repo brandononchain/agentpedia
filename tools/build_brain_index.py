@@ -147,6 +147,8 @@ def build_entry(kind: str, item: dict, document: dict | None) -> dict | None:
         [
             str(item.get("category") or ""),
             str(item.get("categoryLabel") or ""),
+            str(item.get("domain") or ""),
+            str(item.get("domainLabel") or ""),
             str(item.get("subshelf") or ""),
             str(item.get("subshelfLabel") or ""),
             str(item.get("callNumber") or ""),
@@ -174,6 +176,8 @@ def build_entry(kind: str, item: dict, document: dict | None) -> dict | None:
         "tags": [str(tag) for tag in tags],
         "shelf": item.get("category") or "",
         "shelfLabel": item.get("categoryLabel") or "",
+        "domain": item.get("domain") or "",
+        "domainLabel": item.get("domainLabel") or "",
         "subShelf": item.get("subshelf") or "",
         "subShelfLabel": item.get("subshelfLabel") or "",
         "callNumber": item.get("callNumber") or "",
@@ -245,6 +249,9 @@ def build() -> dict:
                 "label": category.get("label"),
                 "number": category.get("number"),
                 "blurb": category.get("blurb") or "",
+                "domain": category.get("domain") or "",
+                "domainLabel": category.get("domainLabel") or "",
+                "aliases": category.get("aliases") or [],
                 "subshelves": [
                     {
                         "slug": subshelf.get("slug"),
@@ -254,6 +261,22 @@ def build() -> dict:
                     }
                     for subshelf in category.get("subshelves") or []
                 ],
+            }
+        )
+    domains = []
+    for domain in catalog.get("domains") or []:
+        domain_shelves = [shelf for shelf in shelves if shelf.get("domain") == domain.get("slug")]
+        if not domain_shelves:
+            continue
+        domains.append(
+            {
+                "slug": domain.get("slug"),
+                "label": domain.get("label"),
+                "description": domain.get("description") or "",
+                "number": domain.get("number"),
+                "shelves": [shelf["id"] for shelf in domain_shelves],
+                "skills": sum(1 for entry in entries if entry.get("domain") == domain.get("slug") and entry["kind"] == "skill"),
+                "agents": sum(1 for entry in entries if entry.get("domain") == domain.get("slug") and entry["kind"] == "agent"),
             }
         )
     return {
@@ -268,6 +291,7 @@ def build() -> dict:
         "docCount": len(entries),
         "entries": entries,
         "postings": postings,
+        "domains": domains,
         "shelves": shelves,
     }
 

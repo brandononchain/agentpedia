@@ -41,46 +41,56 @@ export function llmsTxt() {
     "",
     HOME_NOTE,
     "",
+    "## Domains",
+    ...(catalog.domains ?? []).flatMap((domain) => [
+      "",
+      `### ${domain.number} ${domain.label}`,
+      "",
+      `${oneLine(domain.description)} ${domain.occupiedShelfCount} open shelves, ${domain.skills} skills.`,
+    ]),
+    "",
     "## Shelves",
-    ...catalog.categories.flatMap((category) => {
-      const block = [
-        "",
-        `### ${category.number} ${category.label}`,
-        "",
-        `${oneLine(category.blurb)} ${category.count} skills.`,
-      ];
-      for (const subshelf of category.subshelves) {
-        const callNumber = `${category.number}.${subshelf.number}`;
-        const href = absoluteUrl(`/category/${category.id}/${subshelf.slug}`);
-        block.push("", `#### ${callNumber} ${subshelf.label}`, "");
-        const skills = catalog.skills.filter(
-          (skill) => skill.category === category.id && skill.subshelf === subshelf.slug,
-        );
-        const agents = catalog.agents.filter(
-          (agent) => agent.category === category.id && agent.subshelf === subshelf.slug,
-        );
-        if (skills.length + agents.length === 0) {
-          block.push(`Being written. ${oneLine(subshelf.description)}`);
-          continue;
-        }
-        block.push(`[${subshelf.label}](${href}): ${oneLine(subshelf.description)}`);
-        for (const skill of skills) {
-          const tier = certificateFor("skill", skill.name);
-          const mark = tier ? tierLabel(tier.payload.displayTier) : "unlisted";
-          block.push(
-            `- [${skill.title}](${absoluteUrl(`/skills/${skill.name}`)}): ${oneLine(skill.description)} Call number ${skill.callNumber}. Lint ${skill.lint.score}. ${skill.audit ? `Audit ${skill.audit.grade} ${skill.audit.status}. ` : ""}${mark}. Markdown: ${absoluteUrl(`/skills/${skill.name}.md`)}.`,
+    ...catalog.categories
+      .filter((category) => category.count + category.agentCount > 0)
+      .flatMap((category) => {
+        const block = [
+          "",
+          `### ${category.number} ${category.label}`,
+          "",
+          `${oneLine(category.blurb)} ${category.count} skills.${category.domainLabel ? ` Domain: ${category.domainLabel}.` : ""}`,
+        ];
+        for (const subshelf of category.subshelves) {
+          const callNumber = `${category.number}.${subshelf.number}`;
+          const href = absoluteUrl(`/category/${category.id}/${subshelf.slug}`);
+          block.push("", `#### ${callNumber} ${subshelf.label}`, "");
+          const skills = catalog.skills.filter(
+            (skill) => skill.category === category.id && skill.subshelf === subshelf.slug,
           );
-        }
-        for (const agent of agents) {
-          const tier = certificateFor("agent", agent.name);
-          const mark = tier ? tierLabel(tier.payload.displayTier) : "unlisted";
-          block.push(
-            `- [${agent.name}](${absoluteUrl(`/agents/${agent.name}`)}): ${oneLine(agent.description)} Call number ${agent.callNumber}. ${agent.skills.length} skills. ${agent.audit ? `Audit ${agent.audit.grade} ${agent.audit.status}. ` : ""}${mark}. Markdown: ${absoluteUrl(`/agents/${agent.name}.md`)}.`,
+          const agents = catalog.agents.filter(
+            (agent) => agent.category === category.id && agent.subshelf === subshelf.slug,
           );
+          if (skills.length + agents.length === 0) {
+            block.push(`Being written. ${oneLine(subshelf.description)}`);
+            continue;
+          }
+          block.push(`[${subshelf.label}](${href}): ${oneLine(subshelf.description)}`);
+          for (const skill of skills) {
+            const tier = certificateFor("skill", skill.name);
+            const mark = tier ? tierLabel(tier.payload.displayTier) : "unlisted";
+            block.push(
+              `- [${skill.title}](${absoluteUrl(`/skills/${skill.name}`)}): ${oneLine(skill.description)} Call number ${skill.callNumber}. Lint ${skill.lint.score}. ${skill.audit ? `Audit ${skill.audit.grade} ${skill.audit.status}. ` : ""}${mark}. Markdown: ${absoluteUrl(`/skills/${skill.name}.md`)}.`,
+            );
+          }
+          for (const agent of agents) {
+            const tier = certificateFor("agent", agent.name);
+            const mark = tier ? tierLabel(tier.payload.displayTier) : "unlisted";
+            block.push(
+              `- [${agent.name}](${absoluteUrl(`/agents/${agent.name}`)}): ${oneLine(agent.description)} Call number ${agent.callNumber}. ${agent.skills.length} skills. ${agent.audit ? `Audit ${agent.audit.grade} ${agent.audit.status}. ` : ""}${mark}. Markdown: ${absoluteUrl(`/agents/${agent.name}.md`)}.`,
+            );
+          }
         }
-      }
-      return block;
-    }),
+        return block;
+      }),
     "",
     "## Key pages",
     `- [Home](${origin}/): ${oneLine(homeDescription())}`,

@@ -48,11 +48,13 @@ export function ArticleFrame({
       <WikiRail
         current={current}
         names={names}
-        categories={catalog.categories.map((category) => ({
-          id: category.id,
-          label: `${category.number} ${category.label}`,
-          count: category.count,
-        }))}
+        categories={catalog.categories
+          .filter((category) => category.count + category.agentCount > 0)
+          .map((category) => ({
+            id: category.id,
+            label: `${category.number} ${category.label}`,
+            count: category.count,
+          }))}
       />
       <div>
         <nav className="crumbs" aria-label="Breadcrumb">

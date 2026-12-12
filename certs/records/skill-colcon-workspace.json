@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a453cf14d603920b2ffd5971b560779d236673cc7ff8a0a1e86adabca8d0de3e",
+  "id": "skill-colcon-workspace",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "colcon-workspace"
+  },
+  "tier": "listed"
+}

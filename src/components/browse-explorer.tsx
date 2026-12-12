@@ -9,20 +9,24 @@ import type { SkillSummary } from "@/lib/catalog";
 import { formatDropDate } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
-type Category = { id: string; label: string; count: number };
+type Category = { id: string; label: string; count: number; domain?: string };
+type Domain = { slug: string; label: string };
 
 export function BrowseExplorer({
   skills,
   categories,
+  domains = [],
 }: {
   skills: Array<SkillSummary & { tier?: string }>;
   categories: Category[];
+  domains?: Domain[];
 }) {
   const params = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();
   const q = params.get("q") ?? "";
   const category = params.get("category") ?? "";
+  const domain = params.get("domain") ?? "";
   const tag = params.get("tag") ?? "";
   const sort = params.get("sort") ?? "newest";
 
@@ -40,12 +44,26 @@ export function BrowseExplorer({
   }
   const tags = [...tagCounts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
 
+  const visibleCategories = domain ? categories.filter((item) => item.domain === domain) : categories;
+
   const needle = q.trim().toLowerCase();
   const filtered = skills.filter((skill) => {
+    if (domain && skill.domain !== domain) return false;
     if (category && skill.category !== category) return false;
     if (tag && !skill.tags.includes(tag)) return false;
     if (!needle) return true;
-    const haystack = [skill.name, skill.title, skill.description, skill.categoryLabel, skill.subshelfLabel, skill.callNumber, ...skill.tags].join(" ").toLowerCase();
+    const haystack = [
+      skill.name,
+      skill.title,
+      skill.description,
+      skill.categoryLabel,
+      skill.domainLabel,
+      skill.subshelfLabel,
+      skill.callNumber,
+      ...skill.tags,
+    ]
+      .join(" ")
+      .toLowerCase();
     return haystack.includes(needle);
   });
 
@@ -55,8 +73,9 @@ export function BrowseExplorer({
     return b.added.localeCompare(a.added) || a.name.localeCompare(b.name);
   });
 
-  const filtersActive = Boolean(q || category || tag || (sort && sort !== "newest"));
+  const filtersActive = Boolean(q || category || domain || tag || (sort && sort !== "newest"));
   const activeCategory = categories.find((item) => item.id === category);
+  const activeDomain = domains.find((item) => item.slug === domain);
 
   return (
     <div className="page-wrap" style={{ padding: "0 0 2rem" }}>
@@ -65,10 +84,48 @@ export function BrowseExplorer({
           {activeCategory.label} has {activeCategory.count} entries. Narrow them here, or open the shelf page.{" "}
           <Link href={`/category/${activeCategory.id}`}>Open {activeCategory.label}</Link>.
         </p>
+      ) : activeDomain ? (
+        <p className="lede">
+          Showing entries in {activeDomain.label}. Pick a shelf to narrow further, or clear the domain filter.
+        </p>
       ) : null}
 
       <div className="search-layout">
         <aside>
+          {domains.length ? (
+            <>
+              <h2 className="section-title">Domains</h2>
+              <ul className="filters">
+                <li>
+                  <FilterButton
+                    active={!domain}
+                    onClick={() => {
+                      setParam("domain", "");
+                    }}
+                  >
+                    All domains
+                  </FilterButton>
+                </li>
+                {domains.map((item) => (
+                  <li key={item.slug}>
+                    <FilterButton
+                      active={domain === item.slug}
+                      onClick={() => {
+                        const next = new URLSearchParams(params.toString());
+                        if (domain === item.slug) next.delete("domain");
+                        else next.set("domain", item.slug);
+                        next.delete("category");
+                        const query = next.toString();
+                        router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+                      }}
+                    >
+                      {item.label}
+                    </FilterButton>
+                  </li>
+                ))}
+              </ul>
+            </>
+          ) : null}
           <h2 className="section-title">Shelves</h2>
           <ul className="filters">
             <li>
@@ -76,7 +133,7 @@ export function BrowseExplorer({
                 All <span className="quiet">{skills.length}</span>
               </FilterButton>
             </li>
-            {categories.map((item) => (
+            {visibleCategories.map((item) => (
               <li key={item.id}>
                 <FilterButton active={category === item.id} onClick={() => setParam("category", category === item.id ? "" : item.id)}>
                   {item.label} <span className="quiet">{item.count}</span>
