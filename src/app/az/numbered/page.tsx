@@ -31,7 +31,9 @@ export default function NumberedIndexPage() {
           Numbered
         </Link>
       </p>
-      {catalog.categories.map((shelf) => (
+      {catalog.categories
+        .filter((shelf) => shelf.count + shelf.agentCount > 0)
+        .map((shelf) => (
         <section key={shelf.id} className="letter-block" id={`shelf-${shelf.number}`}>
           <h2>
             <Link href={`/category/${shelf.id}`}>

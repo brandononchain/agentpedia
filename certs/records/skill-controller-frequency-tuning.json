@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e66798392a2fba94ccc6ff415e1742a4eee35fa15d40343d258bdc7db68b816c",
+  "id": "skill-controller-frequency-tuning",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "controller-frequency-tuning"
+  },
+  "tier": "listed"
+}

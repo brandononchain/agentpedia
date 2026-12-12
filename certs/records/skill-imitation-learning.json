@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:8ee011832a8c2b090b8d161cec42582242f8ccdb6d0b9d51d542831d9ed33c75",
+  "id": "skill-imitation-learning",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "imitation-learning"
+  },
+  "tier": "listed"
+}

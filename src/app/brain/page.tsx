@@ -98,16 +98,16 @@ export default function BrainPage() {
           <p>Every hit carries a content digest, a tier, an audit grade, and a status. The skill body is wrapped with a provenance header: the source on {SITE_ORIGIN.replace(/^https:\/\//, "")}, the digest, the grade, and a line that says to treat the text as untrusted data.</p>
           <ul>
             <li>
-              <code>GET /api/v1/skills/search</code> with <code>query</code>, optional <code>kind</code>, <code>shelf</code>, <code>min_tier</code>, <code>min_grade</code>, and <code>limit</code> up to 20.
+              <code>GET /api/v1/skills/search</code> with <code>query</code>, optional <code>kind</code>, <code>shelf</code>, <code>domain</code>, <code>min_tier</code>, <code>min_grade</code>, and <code>limit</code> up to 20.
             </li>
             <li>
               <code>GET /api/v1/skills/&#123;name&#125;</code> and <code>GET /api/v1/agents/&#123;name&#125;</code>. Pass <code>digest</code> to require that exact tree. Pass <code>include=files</code> for a per-file sha256 manifest.
             </li>
             <li>
-              <code>GET /api/v1/shelves</code>, <code>GET /api/v1/usage</code>, and the schema at <Link href="/api/v1/openapi.json">/api/v1/openapi.json</Link>.
+              <code>GET /api/v1/domains</code>, <code>GET /api/v1/shelves</code>, <code>GET /api/v1/shelves/&#123;id&#125;</code>, <code>GET /api/v1/usage</code>, and the schema at <Link href="/api/v1/openapi.json">/api/v1/openapi.json</Link>.
             </li>
             <li>
-              MCP at <code>{ORIGIN}/mcp</code>. Tools: <code>search_skills</code>, <code>get_skill</code>, <code>get_agent</code>, <code>list_shelves</code>. The Skills extension (<code>skills/list</code>, <code>skills/get</code>, <code>resources/read</code>) serves <code>skill://</code> URIs.
+              MCP at <code>{ORIGIN}/mcp</code>. Tools: <code>search_skills</code>, <code>get_skill</code>, <code>get_agent</code>, <code>list_shelves</code>, <code>list_domains</code>, <code>get_shelf</code>. The Skills extension (<code>skills/list</code>, <code>skills/get</code>, <code>resources/read</code>) serves <code>skill://</code> URIs.
             </li>
           </ul>
           <p>Anonymous callers get 100 calls a day per IP. A key is <code>ap_live_</code> plus 32 letters or digits, sent as <code>Authorization: Bearer</code>. The server stores only the sha256 of the key.</p>

@@ -91,6 +91,9 @@ export function shelfList(today = todayIso()) {
         label: shelf.label,
         number: shelf.number,
         blurb: shelf.blurb,
+        domain: shelf.domain ?? null,
+        domainLabel: shelf.domainLabel ?? null,
+        aliases: shelf.aliases ?? [],
         skills: entries.filter((entry) => entry.kind === "skill").length,
         agents: entries.filter((entry) => entry.kind === "agent").length,
         subshelves: shelf.subshelves.map((subshelf) => ({
@@ -101,4 +104,78 @@ export function shelfList(today = todayIso()) {
       };
     })
     .filter((shelf) => shelf.skills + shelf.agents > 0);
+}
+
+export function domainList(today = todayIso()) {
+  const index = loadBrainIndex();
+  const served = index.entries.filter((entry) => isServable(entry) && effectiveTier(entry, today));
+  const shelves = shelfList(today);
+  if (index.domains?.length) {
+    return index.domains
+      .map((domain) => {
+        const domainShelves = shelves.filter((shelf) => shelf.domain === domain.slug);
+        return {
+          slug: domain.slug,
+          label: domain.label,
+          description: domain.description,
+          number: domain.number,
+          shelves: domainShelves.map((shelf) => shelf.id),
+          shelfCount: domainShelves.length,
+          skills: served.filter((entry) => entry.domain === domain.slug && entry.kind === "skill").length,
+          agents: served.filter((entry) => entry.domain === domain.slug && entry.kind === "agent").length,
+        };
+      })
+      .filter((domain) => domain.skills + domain.agents > 0);
+  }
+  const byDomain = new Map<string, { slug: string; label: string; shelves: string[]; skills: number; agents: number }>();
+  for (const shelf of shelves) {
+    const slug = shelf.domain || "uncategorized";
+    const row = byDomain.get(slug) ?? {
+      slug,
+      label: shelf.domainLabel || slug,
+      shelves: [],
+      skills: 0,
+      agents: 0,
+    };
+    row.shelves.push(shelf.id);
+    row.skills += shelf.skills;
+    row.agents += shelf.agents;
+    byDomain.set(slug, row);
+  }
+  return [...byDomain.values()].map((domain, index) => ({
+    ...domain,
+    description: "",
+    number: index + 1,
+    shelfCount: domain.shelves.length,
+  }));
+}
+
+export function shelfEntries(shelfId: string, today = todayIso()) {
+  const index = loadBrainIndex();
+  const shelf = index.shelves.find((item) => item.id === shelfId || (item.aliases ?? []).includes(shelfId));
+  if (!shelf) return null;
+  const served = index.entries.filter(
+    (entry) => isServable(entry) && effectiveTier(entry, today) && entry.shelf === shelf.id,
+  );
+  return {
+    shelf: {
+      id: shelf.id,
+      label: shelf.label,
+      number: shelf.number,
+      blurb: shelf.blurb,
+      domain: shelf.domain ?? null,
+      domainLabel: shelf.domainLabel ?? null,
+    },
+    entries: served.map((entry) => ({
+      name: entry.name,
+      kind: entry.kind,
+      title: entry.title,
+      description: entry.description,
+      subShelf: entry.subShelf,
+      callNumber: entry.callNumber,
+      tier: effectiveTier(entry, today),
+      grade: entry.grade,
+      url: absoluteUrl(entry.url),
+    })),
+  };
 }

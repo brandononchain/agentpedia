@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1b16f99ce31e4f691e7e949fdc98f5d6771cfd35a001df7e43b1690b823c645e",
+  "id": "skill-robot-stop-review",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "robot-stop-review"
+  },
+  "tier": "listed"
+}

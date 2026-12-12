@@ -108,6 +108,8 @@ export type Skill = {
   category: string;
   categoryLabel: string;
   categoryBlurb: string;
+  domain?: string;
+  domainLabel?: string;
   shelfNumber: number;
   subshelf: string;
   subshelfLabel: string;
@@ -146,6 +148,8 @@ export type Agent = {
   added: string;
   category: string;
   categoryLabel: string;
+  domain?: string;
+  domainLabel?: string;
   shelfNumber: number;
   subshelf: string;
   subshelfLabel: string;
@@ -173,6 +177,32 @@ export type Subshelf = {
   agents: number;
 };
 
+export type CatalogShelf = {
+  id: string;
+  label: string;
+  blurb: string;
+  number: number;
+  domain?: string;
+  domainLabel?: string;
+  domainNumber?: number;
+  aliases?: string[];
+  count: number;
+  agentCount: number;
+  subshelves: Subshelf[];
+};
+
+export type CatalogDomain = {
+  slug: string;
+  label: string;
+  description: string;
+  number: number;
+  shelves: string[];
+  shelfCount: number;
+  occupiedShelfCount: number;
+  skills: number;
+  agents: number;
+};
+
 export type Catalog = {
   generatedAt: string;
   repoUrl: string;
@@ -184,6 +214,8 @@ export type Catalog = {
     skills: number;
     agents: number;
     categories: number;
+    shelves?: number;
+    domains?: number;
     errors: number;
     warnings: number;
     info: number;
@@ -200,15 +232,8 @@ export type Catalog = {
     group: string;
     rules: { id: string; severity: string; summary: string }[];
   }[];
-  categories: {
-    id: string;
-    label: string;
-    blurb: string;
-    number: number;
-    count: number;
-    agentCount: number;
-    subshelves: Subshelf[];
-  }[];
+  domains?: CatalogDomain[];
+  categories: CatalogShelf[];
   skills: Skill[];
   agents: Agent[];
   drops: { date: string; skills: string[]; agents: string[] }[];
@@ -216,6 +241,15 @@ export type Catalog = {
 };
 
 export const catalog = raw as Catalog;
+
+/** Shelves that still have at least one skill or agent (browse UI). */
+export function occupiedShelves(categories: CatalogShelf[] = catalog.categories) {
+  return categories.filter((category) => category.count + category.agentCount > 0);
+}
+
+export function shelvesForDomain(domainSlug: string) {
+  return catalog.categories.filter((category) => category.domain === domainSlug);
+}
 
 export function getSkill(name: string) {
   return catalog.skills.find((skill) => skill.name === name);
@@ -232,6 +266,8 @@ export function skillSummaries() {
     description: skill.description,
     category: skill.category,
     categoryLabel: skill.categoryLabel,
+    domain: (skill as Skill & { domain?: string }).domain ?? "",
+    domainLabel: (skill as Skill & { domainLabel?: string }).domainLabel ?? "",
     subshelf: skill.subshelf,
     subshelfLabel: skill.subshelfLabel,
     callNumber: skill.callNumber,

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a8264a14ae2bc59e4714c9dc4fd2833cae871db6ede81aea14b5c820577ab349",
+  "id": "skill-isaac-sim",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "isaac-sim"
+  },
+  "tier": "listed"
+}
