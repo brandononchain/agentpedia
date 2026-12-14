@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/dev-tools/semver-bump-plan",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=2740\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/plan_bump.py",
+        "--self-test"
+      ],
+      "cwd": "skills/dev-tools/semver-bump-plan",
+      "durationMs": 37,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "self-test",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "self-test=ok\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:dee36734b5c060889253c3171380dbf1b546fbd6cf27a8f9db519bcb9af10d67",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-semver-bump-plan",
+  "manifestDigest": "sha256:6b9d6a08bd5773631b8c90fb8945f46287e317eaddfc876edeb92c88a3c083d5",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.022500+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "03a43b98f01ffe9a652c0f8f44791a278aa37d76"
+}

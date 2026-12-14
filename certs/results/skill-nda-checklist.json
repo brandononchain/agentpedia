@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/legal-contracts/nda-checklist",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1860\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_nda.py",
+        "assets/nda.txt"
+      ],
+      "cwd": "skills/legal-contracts/nda-checklist",
+      "durationMs": 40,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "nda-present",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "parties=present\ndefinition=present\nexclusions=present\nterm=present\nreturn_or_destroy=present\npresent_count=5\nlegal_advice=no\nsign_recommendation=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:2d1c90bb1f77a7738a56b22bb713ac23187a3fbe3d48df9ea80136132497eb24",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-nda-checklist",
+  "manifestDigest": "sha256:297a05b993da99fe9b49be12c9e3325bb94fc60e39c554cf5ec47695f0278054",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.639627+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

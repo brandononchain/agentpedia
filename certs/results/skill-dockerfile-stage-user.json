@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/devops-cloud/dockerfile-stage-user",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=2903\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/read_stages.py",
+        "assets/Dockerfile"
+      ],
+      "cwd": "skills/devops-cloud/dockerfile-stage-user",
+      "durationMs": 39,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "read-stages",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "ok=yes\nstages=2\nstage=0\nfrom_line=3\nimage=ubuntu:24.04\nname=base\nplatform=absent\nuser=unset\nuser_line=absent\nuser_count=0\nuser_root=no\nuser_numeric=no\nstage=1\nfrom_line=6\nimage=base\nname=absent\nplatform=absent\nuser=app\nuser_line=7\nuser_count=1\nuser_root=no\nuser_numeric=no\nhealthcheck=cmd\nhealthcheck_count=1\nhealthcheck_line=8\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:489e89ed31fc62ee222d3a6251dc97c7cf6c7d27a4399469ba0165569f824c66",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-dockerfile-stage-user",
+  "manifestDigest": "sha256:4b59c56d42eee9e4919f54bea8b845827ce542d445ce478c928e023a25e0718b",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.103190+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "1eb0868abeff3e66f5fd7c6b368b90476e4ec00f"
+}

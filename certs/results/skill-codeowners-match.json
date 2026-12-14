@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/dev-tools/codeowners-match",
+      "durationMs": 1,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=5\nSKILL.md=present\nbytes=2926\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/match_owners.py",
+        "--self-test"
+      ],
+      "cwd": "skills/dev-tools/codeowners-match",
+      "durationMs": 42,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "self-test",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "self-test=ok\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:dba420c1711c844fc2e5970a7d4a22dc0b5ba32b210c5a28ff2e28f37569e9a0",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-codeowners-match",
+  "manifestDigest": "sha256:08de2ce0883391acd419ee42b06ec84a5c409f31f79bd10f8cac248f24f49d36",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:31.753682+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "03a43b98f01ffe9a652c0f8f44791a278aa37d76"
+}

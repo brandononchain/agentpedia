@@ -1,0 +1,62 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/data-engineering/snapshot-strategy-plan",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=2530\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_snapshot.py",
+        "--strategy",
+        "timestamp",
+        "--unique-key",
+        "id",
+        "--key-unique",
+        "yes",
+        "--updated-at",
+        "updated_at"
+      ],
+      "cwd": "skills/data-engineering/snapshot-strategy-plan",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "snapshot-ready",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "status=ready\nunique_key=id\nkey_unique=yes\nstrategy=timestamp\nupdated_at=updated_at\ncheck_cols=not-stated\nhard_deletes=not-stated\nfull_refresh=ignored\nnote=hard deletes were not stated; the dbt default is ignore\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:e2c99c535913215d4ef25cd1b2ea860a5e1f27872e5d608fbcfa91dc0d861f92",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-snapshot-strategy-plan",
+  "manifestDigest": "sha256:989b7a1f9ad886e21ed4ba9c59821cfed2885a1cb1f1066afd65321ed9029506",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.172468+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "29b86b99b1d4a568c66818d092eb304f5f5a208b"
+}

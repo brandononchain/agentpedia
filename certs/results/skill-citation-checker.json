@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/web-research/citation-checker",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=1683\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_citations.py",
+        "--draft",
+        "assets/draft.txt",
+        "--source",
+        "assets/source.txt"
+      ],
+      "cwd": "skills/web-research/citation-checker",
+      "durationMs": 35,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "check-draft",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "claims=2\nclaim_status=supported\nclaim_status=unsupported\nsupported=1\nunsupported=1\nuses_outside_source=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:aedc137342aae2eeb65f75602412d369e3cfbc590054eba697d16d6e30f11483",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-citation-checker",
+  "manifestDigest": "sha256:76f8e407907d91b4877a2eccfe94351b624462b4275a3dc162c343cb0673253c",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:31.699414+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

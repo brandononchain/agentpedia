@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:1eb0c2fe84191386aaa72002b9c6811581bcacd8fa82a48f3a665a9c3294f52c",
+  "contentDigest": "sha256:a6d53b14e343ca040a64f65d3ada852671f886a95668140d5e230ddc7bfb4e51",
   "id": "skill-write-spec",
   "issuedAt": "2026-11-21",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "0fd5f41e69eaaa96bc263a524f0eb87fef30a035",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "write-spec"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

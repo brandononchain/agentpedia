@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/crypto-onchain/wallet-watch-note",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1761\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/watch_transfers.py",
+        "assets/transfers.csv"
+      ],
+      "cwd": "skills/crypto-onchain/wallet-watch-note",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "watch-sample",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "transfers=3\nincoming=1\noutgoing=2\nsends_funds=no\nsigns_tx=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:24e791d27cadc75b63085663dae1d25da14cb59d8e5735114b4eb1087d6e22ec",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-wallet-watch-note",
+  "manifestDigest": "sha256:6d397507cd794eb84bb3ecb3389ccde32a6ac535cc75d8a647a2b0ad0efbfb56",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.714554+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

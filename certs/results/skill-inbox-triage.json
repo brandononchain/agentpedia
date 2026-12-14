@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/productivity/inbox-triage",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1772\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/triage_inbox.py",
+        "assets/inbox.txt"
+      ],
+      "cwd": "skills/productivity/inbox-triage",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "triage-inbox",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "bucket=now\nbucket=archive\nbucket=now\nbucket=later\nmessages=4\nnow=2\nlater=1\narchive=1\nsends_mail=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:a7a558da3e1258b49ef2b5db48e428084b847bf8f96a7524ba470772542d3ff4",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-inbox-triage",
+  "manifestDigest": "sha256:45f26915a4b70347f8337babacd352f770e4f79d68ab04c6f21c406154f28907",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.306462+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

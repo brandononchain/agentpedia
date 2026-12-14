@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/marketing/pricing-page-copy",
+      "durationMs": 1,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1661\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_pricing_copy.py",
+        "assets/plans.txt"
+      ],
+      "cwd": "skills/marketing/pricing-page-copy",
+      "durationMs": 37,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "pricing-plans",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "plans=3\nmissing_price=0\nhas_free=yes\npublishes=no\ninvents_discounts=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:5052ed3f35d6f4c5fc08af4d8d15c82ed141a0c243e9a076b7f597faac44881a",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-pricing-page-copy",
+  "manifestDigest": "sha256:105bccc1fda3c927f22d3fdcb2d70d6a5f96f7a3aedc1aedc82886023049fe51",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.884702+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

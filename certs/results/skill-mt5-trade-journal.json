@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/trading/mt5-trade-journal",
+      "durationMs": 1,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=1998\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/journal_summary.py",
+        "assets/sample.csv"
+      ],
+      "cwd": "skills/trading/mt5-trade-journal",
+      "durationMs": 38,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "journal-sample",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "rows=3\ntrades_with_pnl=3\nwins=2\nlosses=1\nnet_pnl=15.00\nplaces_orders=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:cae2eeb882ce5d54c7e18e0d985f5543ae3989eef108b66def46d12397843908",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-mt5-trade-journal",
+  "manifestDigest": "sha256:a1b1e40480078886a283de2082e7358bdc58134a1472e2672baedbc5ed919eee",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.536272+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

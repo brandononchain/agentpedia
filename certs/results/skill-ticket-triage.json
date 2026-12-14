@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/customer-support/ticket-triage",
+      "durationMs": 1,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1601\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/triage_tickets.py",
+        "assets/tickets.txt"
+      ],
+      "cwd": "skills/customer-support/ticket-triage",
+      "durationMs": 41,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "triage-sample",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "tickets=3\nT1=bug\nT2=wait\nT3=reply\ndrafts_reply=no\napproves_refund=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:e7839e6566ed5192280b123a2c372c249441f73ee830e76c5dc032e07dacb4ec",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-ticket-triage",
+  "manifestDigest": "sha256:7a3aadd0b23cb2e184828296174240a823476874c840591a606eac3fbcc95605",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.569199+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

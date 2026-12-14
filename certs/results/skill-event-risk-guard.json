@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/trading/event-risk-guard",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=2887\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/blackout_table.py",
+        "--before",
+        "30",
+        "--after",
+        "15",
+        "assets/sample.csv"
+      ],
+      "cwd": "skills/trading/event-risk-guard",
+      "durationMs": 39,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "blackout-table",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "name\trelease_utc\tblackout_start\tblackout_end\timpact\tsymbols\twatched\nCPI\t2026-11-13T13:30:00Z\t2026-11-13T13:00:00Z\t2026-11-13T13:45:00Z\thigh\tUSD\tyes\nFOMC\t2026-11-18T19:00:00Z\t2026-11-18T18:30:00Z\t2026-11-18T19:15:00Z\thigh\tUSD\tyes\nNFP\t2026-12-04T13:30:00Z\t2026-12-04T13:00:00Z\t2026-12-04T13:45:00Z\thigh\tUSD\tyes\nEIA crude inventories\t2026-11-18T15:30:00Z\t2026-11-18T15:00:00Z\t2026-11-18T15:45:00Z\thigh\tcrude\tyes\nConsumer confidence\t2026-11-13T15:00:00Z\t2026-11-13T14:30:00Z\t2026-11-13T15:15:00Z\tlow\tUSD\tno\nrows=5\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:0a649c378e2d9564d7e79ad0fe1e093bbd5e7358a960c44ac126a5601b39031f",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-event-risk-guard",
+  "manifestDigest": "sha256:d22a15fca0cc527c807ab5847e9eac4a825ac841750c813cf535b7fc08c15776",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.153307+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208"
+}

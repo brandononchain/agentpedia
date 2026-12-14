@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/media-content/chapter-marker-list",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=2285\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/chapter_check.py",
+        "assets/sample.csv"
+      ],
+      "cwd": "skills/media-content/chapter-marker-list",
+      "durationMs": 37,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "chapter-check",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "chapters=4\nfirst_is_zero=yes\nascending=yes\nmin_length_seconds=10\nshort_chapters=0\nlast_length=not-checked\nruntime=not-supplied\nstamp_form=ms\nready=no\ndescription_lines:\n00:00 Cold open\n00:18 What the linter scores\n00:42 How a warning is counted\n01:05 What the shelf will not invent\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:019c10406729f0d61b26c496a8c65b2f7f812a5185a5436f451bb60bdef56b27",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-chapter-marker-list",
+  "manifestDigest": "sha256:d4faf2698a75e644efa7f328bc7898169b0d120fcc1b70ae9c86d738eb3698a7",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:31.653716+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208"
+}

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/docs-writing/api-doc-stub",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1708\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_api_stub.py",
+        "assets/endpoint.txt"
+      ],
+      "cwd": "skills/docs-writing/api-doc-stub",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "stub-ready",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "fields=5\nmissing=0\nmethod=GET\npath=/v1/exports\nready=yes\ncalls_api=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:ade2a50ac634ee255cc5574f1dc6a086810e55f214440e0dc37b300b8875a06c",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-api-doc-stub",
+  "manifestDigest": "sha256:cd27654c0afcfec5e3ccfa10ff7d622eb3c434caf2d452c971ffc913bc7c18e1",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:31.460073+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

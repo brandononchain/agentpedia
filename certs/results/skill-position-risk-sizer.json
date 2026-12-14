@@ -31,7 +31,7 @@
         "1"
       ],
       "cwd": "skills/trading/position-risk-sizer",
-      "durationMs": 18,
+      "durationMs": 33,
       "exitCode": 0,
       "expectExit": 0,
       "id": "size-one-percent",
@@ -43,13 +43,20 @@
     }
   ],
   "contentDigest": "sha256:8face4d85b20e513f3635ff1d25f20bd894bf87683db5629917a4ad3a4ff5eda",
-  "harnessDigest": "sha256:3192ade254f570840ec6b9dd9751e051cc13a2393f91b8ba26679f1015debce4",
-  "harnessVersion": "1",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
   "id": "skill-position-risk-sizer",
-  "manifestDigest": "sha256:81c17f10dac5f99409925d261d486e881b5669ae1acdabb50898543b6edeb369",
+  "manifestDigest": "sha256:0813dd07c590df26ebe939f85131949c1007e9313fdbcad736cd4d5457c65c7a",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-11-21T04:50:05.102164+00:00",
+  "ranAt": "2026-12-14T03:25:32.788936+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
   "schema": "agentpedia.check-result.v1",
   "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208"
 }

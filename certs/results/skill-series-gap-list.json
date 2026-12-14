@@ -1,0 +1,59 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/data-analysis/series-gap-list",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=1810\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/list_gaps.py",
+        "--column",
+        "ts",
+        "--interval",
+        "1d",
+        "assets/sample.csv"
+      ],
+      "cwd": "skills/data-analysis/series-gap-list",
+      "durationMs": 40,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "list-gaps",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "column=ts\ninterval=1d\nrows=3\nunparsed=0\ndate_only_rejected=0\nduplicates=0\nstart=2026-11-10\nend=2026-11-13\npresent=3\nexpected=4\nmissing=1\ngaps_shown=1\ngaps_omitted=0\ngap=2026-11-12\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:b03b084cb5da4e529f938ed5a7e41f6d86129dcc5632661187862ee66da8909c",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-series-gap-list",
+  "manifestDigest": "sha256:1ea5b5cc4bf1f7e5f3a8441e50ac44cbb6ac1d994f9111dd9235b1694314d5e8",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.073804+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "c5fc3993ad73d51fd274b59aaf05a37d2f49e45d"
+}

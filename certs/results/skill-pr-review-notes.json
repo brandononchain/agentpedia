@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/dev-tools/pr-review-notes",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=4\nSKILL.md=present\nbytes=1768\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/group_findings.py",
+        "assets/findings.txt"
+      ],
+      "cwd": "skills/dev-tools/pr-review-notes",
+      "durationMs": 37,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "group-findings",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "findings=3\nblocking=2\nnits=1\nready_to_merge=no\napproves=no\nmerges=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:2ecff4f461669c10353d8f10a17ed5fe7499e0671c49e19d7097bd24d289ab16",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-pr-review-notes",
+  "manifestDigest": "sha256:2ae2d70a64739d57bce7a82143f7ed8475f3e8948ab7e72c7c7f269b77c10c00",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.837071+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

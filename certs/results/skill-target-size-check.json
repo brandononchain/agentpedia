@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/design-frontend/target-size-check",
+      "durationMs": 1,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=2210\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_target.py",
+        "--self-test"
+      ],
+      "cwd": "skills/design-frontend/target-size-check",
+      "durationMs": 37,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "self-test",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "self-test=ok\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:3e4485212fad98ec9969087f26f6f9d953411a69588de54db6b181d45c7f6505",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-target-size-check",
+  "manifestDigest": "sha256:f5b1bae46921f6722b1e428635c8a16b00f7d352ddb86f08deeaa64fee0d12a4",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.512160+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "628f57c7644be7ef0d49bbca896c128550baf692"
+}

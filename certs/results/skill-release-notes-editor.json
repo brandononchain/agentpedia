@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/docs-writing/release-notes-editor",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1621\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/group_release_notes.py",
+        "assets/changes.txt"
+      ],
+      "cwd": "skills/docs-writing/release-notes-editor",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "group-changes",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "changes=3\nbreaking=1\nfeat=1\nfix=1\nhas_breaking=yes\npublishes=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:dbf92b6d38dda8f2da2f28b9513d69e568ee069ef092d1dc414259a5aaeda436",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-release-notes-editor",
+  "manifestDigest": "sha256:dd5ae55ee757d56ded00aadd4c8d24bfd817a2deebc2f37b12e0fb10b16f4a07",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.931337+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

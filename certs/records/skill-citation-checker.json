@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:00d3e426bb04644f72a4713273e2fb433111011ecadcbfd2ed60e0fcf83db13c",
+  "contentDigest": "sha256:aedc137342aae2eeb65f75602412d369e3cfbc590054eba697d16d6e30f11483",
   "id": "skill-citation-checker",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "citation-checker"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

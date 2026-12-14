@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/sales-gtm/discovery-call-notes",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1756\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_discovery.py",
+        "assets/call.txt"
+      ],
+      "cwd": "skills/sales-gtm/discovery-call-notes",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "discovery-ready",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "fields=5\nmissing=0\nhas_competitor=yes\nready=yes\nwrites_crm=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:0de8ea32b95a566d1e091542e80a1d259f557fc96a97caea1e25cdc90fbcd71c",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-discovery-call-notes",
+  "manifestDigest": "sha256:597c7fc51efada7c99a7002296f54340b643c127efbd98e31d1ff1bc4fb2310e",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.050539+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

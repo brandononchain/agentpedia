@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/legal-contracts/vendor-check",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=2627\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_vendor.py",
+        "assets/vendor.txt"
+      ],
+      "cwd": "skills/legal-contracts/vendor-check",
+      "durationMs": 35,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "vendor-ready",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "fields=6\nmissing=0\nready=yes\nlegal_advice=no\nsigns_contract=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:c1c080268b637fc202a7b288a2228f614e68f2c8082098b96e0d786aa929a678",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-vendor-check",
+  "manifestDigest": "sha256:18cb260039b0ed0b316ec4b57b3d8f5d74dcb61ad5685bd50775240f141ed63a",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.615633+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

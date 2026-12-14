@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/product/write-spec",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=2067\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_spec.py",
+        "assets/spec.txt"
+      ],
+      "cwd": "skills/product/write-spec",
+      "durationMs": 44,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "spec-ready",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "fields=4\nmissing=0\nready=yes\nships_code=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:a6d53b14e343ca040a64f65d3ada852671f886a95668140d5e230ddc7bfb4e51",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-write-spec",
+  "manifestDigest": "sha256:10b0190b1f49e895093880ab79ac07b462f3d963b8e47422b572347b46c7e823",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:33.826572+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

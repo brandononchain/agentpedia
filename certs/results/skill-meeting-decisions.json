@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/productivity/meeting-decisions",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1710\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/extract_decisions.py",
+        "assets/notes.txt"
+      ],
+      "cwd": "skills/productivity/meeting-decisions",
+      "durationMs": 36,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "extract-notes",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "rows=3\ndecisions=2\nactions=1\nmissing_due=0\nsends_invites=no\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:8e18d02a1d571614d106cf216a69ce0c6d06d3a7d445114509893ab4db06ae51",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-meeting-decisions",
+  "manifestDigest": "sha256:d2bc2ddf34050b10d41ff36cd9475d4f32cd363efc51dc947a566f62477c2f67",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.486398+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246"
+}

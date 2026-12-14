@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:842db408fdeb50ed46afc2d4f2eb990ca4bb27c3631debb57b121d8916a0010a",
+  "contentDigest": "sha256:2ecff4f461669c10353d8f10a17ed5fe7499e0671c49e19d7097bd24d289ab16",
   "id": "skill-pr-review-notes",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "pr-review-notes"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

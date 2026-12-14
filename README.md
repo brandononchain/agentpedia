@@ -6,8 +6,8 @@
 [![shelves](https://img.shields.io/badge/shelves-24-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/)
 [![lint](https://img.shields.io/badge/lint-all_100,_0_errors-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/lint)
 [![audit](https://img.shields.io/badge/audit-276_A-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/security)
-[![listed](https://img.shields.io/badge/listed-274-efe6d2?style=flat-square&labelColor=10110e)](https://agentpedia.sh/certification)
-[![verified](https://img.shields.io/badge/verified-2-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/certification)
+[![listed](https://img.shields.io/badge/listed-226-efe6d2?style=flat-square&labelColor=10110e)](https://agentpedia.sh/certification)
+[![verified](https://img.shields.io/badge/verified-50-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/certification)
 [![certified](https://img.shields.io/badge/certified-0-10110e?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/certification)
 [![on hold](https://img.shields.io/badge/on_hold-0-c9c0ae?style=flat-square&labelColor=10110e)](https://agentpedia.sh/security)
 [![latest drop](https://img.shields.io/badge/latest_drop-2026--12--12-10110e?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/changelog)
@@ -29,8 +29,8 @@ Agentpedia (agentpedia.sh) is the open, audited encyclopedia of AI agent skills 
 | Shelves | 24 |
 | Lint | 100 on all 255 skills, 0 errors, 0 warnings |
 | Audit | 276 A, 0 B, 0 C, 0 D, 0 F |
-| Listed | 274 |
-| Verified | 2 |
+| Listed | 226 |
+| Verified | 50 |
 | Certified | 0 |
 | On hold | 0 |
 | Latest drop | 2026-12-12 |

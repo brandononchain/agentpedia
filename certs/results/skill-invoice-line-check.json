@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/finance-ops/invoice-line-check",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=1464\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/check_invoice.py",
+        "assets/sample.csv"
+      ],
+      "cwd": "skills/finance-ops/invoice-line-check",
+      "durationMs": 32,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "check-invoice",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "rows=2\ntotal=550.00\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:0207743160be9d4cdd2a4f8f1b9c284b8147affa510bbd59eaa3c64d453c8d3d",
+  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessVersion": "2",
+  "id": "skill-invoice-line-check",
+  "manifestDigest": "sha256:7c3f14f4ec357017468cfe47fba6966231876d6d1a54f6b67966df249cd49161",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:25:32.392085+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208"
+}
