@@ -24,7 +24,7 @@
         "assets/findings.txt"
       ],
       "cwd": "skills/dev-tools/pr-review-notes",
-      "durationMs": 37,
+      "durationMs": 39,
       "exitCode": 0,
       "expectExit": 0,
       "id": "group-findings",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:2ecff4f461669c10353d8f10a17ed5fe7499e0671c49e19d7097bd24d289ab16",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-pr-review-notes",
   "manifestDigest": "sha256:2ae2d70a64739d57bce7a82143f7ed8475f3e8948ab7e72c7c7f269b77c10c00",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:32.837071+00:00",
+  "ranAt": "2026-12-14T03:40:25.793406+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

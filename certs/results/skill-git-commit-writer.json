@@ -24,7 +24,7 @@
         "assets/message.txt"
       ],
       "cwd": "skills/dev-tools/git-commit-writer",
-      "durationMs": 36,
+      "durationMs": 39,
       "exitCode": 0,
       "expectExit": 0,
       "id": "validate-draft",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:e54213d7bfe0842ce7e753b18885202cc324c3c6e49bade7fb276c5608355375",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-git-commit-writer",
   "manifestDigest": "sha256:78515a954b23db44e7795d857c7225509fbff7e5ad4b0efa8b014355b4eeb026",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:32.258302+00:00",
+  "ranAt": "2026-12-14T03:40:25.181143+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

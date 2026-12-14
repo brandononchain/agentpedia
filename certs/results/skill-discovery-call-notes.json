@@ -24,7 +24,7 @@
         "assets/call.txt"
       ],
       "cwd": "skills/sales-gtm/discovery-call-notes",
-      "durationMs": 36,
+      "durationMs": 35,
       "exitCode": 0,
       "expectExit": 0,
       "id": "discovery-ready",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:0de8ea32b95a566d1e091542e80a1d259f557fc96a97caea1e25cdc90fbcd71c",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-discovery-call-notes",
   "manifestDigest": "sha256:597c7fc51efada7c99a7002296f54340b643c127efbd98e31d1ff1bc4fb2310e",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:32.050539+00:00",
+  "ranAt": "2026-12-14T03:40:24.969202+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

@@ -24,7 +24,7 @@
         "assets/vendor.txt"
       ],
       "cwd": "skills/legal-contracts/vendor-check",
-      "durationMs": 35,
+      "durationMs": 38,
       "exitCode": 0,
       "expectExit": 0,
       "id": "vendor-ready",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:c1c080268b637fc202a7b288a2228f614e68f2c8082098b96e0d786aa929a678",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-vendor-check",
   "manifestDigest": "sha256:18cb260039b0ed0b316ec4b57b3d8f5d74dcb61ad5685bd50775240f141ed63a",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:33.615633+00:00",
+  "ranAt": "2026-12-14T03:40:26.625602+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

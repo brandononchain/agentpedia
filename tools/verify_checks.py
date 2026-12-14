@@ -135,7 +135,12 @@ def prepare_sandbox(entry: Path) -> tuple[Path, Path]:
     home = Path(tempfile.mkdtemp(prefix="agentpedia-home-"))
     sandbox_root = Path(tempfile.mkdtemp(prefix="agentpedia-sandbox-"))
     dest = sandbox_root / "entry"
-    shutil.copytree(entry, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    # scratch/ is local scaffold output (skill-author checks). Never copy it in.
+    shutil.copytree(
+        entry,
+        dest,
+        ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "scratch"),
+    )
     return dest, home
 
 
@@ -189,7 +194,11 @@ def install_probe(entry: Path, kind: str, root: Path, check_id: str) -> dict:
     started = time.monotonic()
     with tempfile.TemporaryDirectory(prefix="agentpedia-install-") as tmp:
         dest = Path(tmp) / "entry"
-        shutil.copytree(entry, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+        shutil.copytree(
+            entry,
+            dest,
+            ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "scratch"),
+        )
         files = [path for path in dest.rglob("*") if path.is_file()]
         manifest = dest / expect
         present = manifest.is_file() and manifest.stat().st_size > 0

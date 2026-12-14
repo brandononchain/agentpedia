@@ -24,7 +24,7 @@
         "assets/questions.txt"
       ],
       "cwd": "skills/education/k12-check-for-understanding",
-      "durationMs": 35,
+      "durationMs": 38,
       "exitCode": 0,
       "expectExit": 0,
       "id": "cfu-levels",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:d1aaf043459602f2ac7ee9e7fd338e18d0e83b931ac9f38b63eb4ef0c97e6de1",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-k12-check-for-understanding",
   "manifestDigest": "sha256:b484b94bbdef6f827dca4335a184baf31bdd43fc28d45f941c79c9f0469649db",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:32.438648+00:00",
+  "ranAt": "2026-12-14T03:40:25.384262+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

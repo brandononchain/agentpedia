@@ -24,7 +24,7 @@
         "assets/workflow.yml"
       ],
       "cwd": "skills/devops-cloud/workflow-permission-read",
-      "durationMs": 46,
+      "durationMs": 43,
       "exitCode": 0,
       "expectExit": 0,
       "id": "read-permissions",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:e28fa3ef9dc0a1cc0f50146d43ddd4386f00a84e8bbc76fd5e3603e2048802c4",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-workflow-permission-read",
   "manifestDigest": "sha256:65e744f9a530f59d09cb7941137d98dd2643f5d230d0f14ed6a8ceb5b0cabcc1",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:33.772509+00:00",
+  "ranAt": "2026-12-14T03:40:26.786945+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

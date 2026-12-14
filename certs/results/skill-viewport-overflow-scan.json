@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:5c8f381cab91c097c56a84ed9373af3e1fa3b03cd1701ef08ad7e7e8ee78eb70",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-viewport-overflow-scan",
   "manifestDigest": "sha256:4a1fb8dbfa97af3ac37e4dd21c6e2ae073d6db0ed6e8f6a9b3927335dbf60f3b",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:33.667258+00:00",
+  "ranAt": "2026-12-14T03:40:26.679293+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

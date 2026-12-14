@@ -38,13 +38,13 @@
     }
   ],
   "contentDigest": "sha256:b6ad2849fee41b3e51671cdf830ed0352e1ff7b9dfa7e249d2cacc0cdb634e4a",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-subtitle-cue-sheet",
   "manifestDigest": "sha256:531975477660b70f800816292902dd9a641abe823975237ae959f122429972ed",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:33.414579+00:00",
+  "ranAt": "2026-12-14T03:40:26.419862+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,

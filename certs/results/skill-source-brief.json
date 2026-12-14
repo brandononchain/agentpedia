@@ -24,7 +24,7 @@
         "assets/sources.txt"
       ],
       "cwd": "skills/web-research/source-brief",
-      "durationMs": 39,
+      "durationMs": 37,
       "exitCode": 0,
       "expectExit": 0,
       "id": "brief-sample",
@@ -36,13 +36,13 @@
     }
   ],
   "contentDigest": "sha256:e2c2f84a1cd8b4ce640ffd37b0decb556c65d4b84efbf8fd1211cf62989d4b39",
-  "harnessDigest": "sha256:1d1361f1001eb9a95929d0f78fc64c1d0e23bed55b110dd4837c32150266d850",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
   "harnessVersion": "2",
   "id": "skill-source-brief",
   "manifestDigest": "sha256:6b444cc0e949990cfed606d73d4fe5b2712582d0ee4a7c9063e3d65ecfb45381",
   "ok": true,
   "producer": "agentpedia-verify-checks",
-  "ranAt": "2026-12-14T03:25:33.221844+00:00",
+  "ranAt": "2026-12-14T03:40:26.205757+00:00",
   "sandbox": {
     "hostWritable": false,
     "memoryMb": 256,
