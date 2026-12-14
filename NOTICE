@@ -371,3 +371,19 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md
 - ai-seo, Copyright (c) 2025 Corey Haines, MIT
   Source: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/ai-seo/SKILL.md
+- metrics-dashboard, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-discovery/skills/metrics-dashboard/SKILL.md
+- test-scenarios, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/test-scenarios/SKILL.md
+- retro, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/retro/SKILL.md
+- user-personas, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/user-personas/SKILL.md
+- swift-mcp-server-generator, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/1db13942ffcb54ad2ebe87ce36d0683a898050e1/skills/swift-mcp-server-generator/SKILL.md
+- earnings-trade-analyzer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/314ee8b3d4a604d0440cb7c068f694ed18471706/skills/earnings-trade-analyzer/SKILL.md
+- daily-briefing, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/sales/skills/daily-briefing/SKILL.md
+- gtm-partnership-architecture, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/1db13942ffcb54ad2ebe87ce36d0683a898050e1/skills/gtm-partnership-architecture/SKILL.md

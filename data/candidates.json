@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3665,
-    "imported": 170,
-    "rejected": 57,
+    "queued": 3648,
+    "imported": 178,
+    "rejected": 66,
     "discovered": 6693
   },
   "candidates": [
@@ -2685,8 +2685,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 177.72,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/swift-mcp-server-generator"
     },
     {
       "name": "tldr-prompt",
@@ -3945,8 +3945,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 167.67,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/daily-briefing"
     },
     {
       "name": "brand-review",
@@ -12585,8 +12585,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-partnership-architecture"
     },
     {
       "name": "gtm-positioning-strategy",
@@ -17481,8 +17481,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "reactome-database",
@@ -17493,8 +17493,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "string-database",
@@ -17505,8 +17505,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "ucsc-conservation-and-tfbs",
@@ -17517,8 +17517,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "unibind-database",
@@ -17529,8 +17529,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "uniprot-database",
@@ -17541,8 +17541,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "uv",
@@ -17553,8 +17553,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 151.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn smell.name.unclear: name 'uv' does not describe what the skill does"
     },
     {
       "name": "tamarind",
@@ -18765,8 +18765,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "ab-test-analysis",
@@ -18789,8 +18789,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lab-database or instrument skill, not a lesson a catalog reader would install"
     },
     {
       "name": "aeon",
@@ -19965,8 +19965,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/metrics-dashboard"
     },
     {
       "name": "modal",
@@ -20769,8 +20769,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/retro"
     },
     {
       "name": "rowan",
@@ -21141,8 +21141,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/test-scenarios"
     },
     {
       "name": "tiledbvcf",
@@ -21261,8 +21261,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/user-personas"
     },
     {
       "name": "user-segmentation",
@@ -22821,8 +22821,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.65,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/earnings-trade-analyzer"
     },
     {
       "name": "scenario-analyzer",
