@@ -2,45 +2,49 @@ import Link from "next/link";
 import { catalog } from "@/lib/catalog";
 import { REPO_URL, SITE_NAME, SITE_TAGLINE } from "@/lib/site";
 
+const LINKS: { href: string; label: string }[] = [
+  { href: "/#domains", label: "Domains" },
+  { href: "/agents", label: "Agents" },
+  { href: "/submit", label: "Submit" },
+  { href: "/brain", label: "Brain API" },
+  { href: "/security", label: "Security" },
+  { href: "/lint", label: "How we lint" },
+  { href: REPO_URL, label: "GitHub" },
+  { href: `${REPO_URL}/blob/main/LICENSE`, label: "License" },
+];
+
 export function SiteFooter() {
+  const year = new Date().getFullYear();
+
   return (
     <footer className="site-foot">
       <div className="site-foot-inner">
-        <div>
-          <p className="foot-name">{SITE_NAME}</p>
-          <p className="quiet foot-note">
-            {SITE_TAGLINE}. Maintained by{" "}
-            <a href={catalog.owner.site}>{catalog.owner.name}</a>.
-          </p>
-        </div>
-        <div>
-          <p>In this volume</p>
-          <ul>
-            <li><Link href="/az">Alphabetical index</Link></li>
-            <li><Link href="/glossary">Glossary</Link></li>
-            <li><Link href="/agents">Agents</Link></li>
-            <li><Link href="/changelog">Recent changes</Link></li>
-            <li><Link href="/lint">How we lint</Link></li>
-            <li><Link href="/security">Security</Link></li>
-            <li><Link href="/certification">Certification</Link></li>
-            <li><Link href="/brain">Brain</Link></li>
-            <li><Link href="/submit">Submit an entry</Link></li>
-            <li><Link href="/wanted">Wanted</Link></li>
-            <li><Link href="/authors">Authors</Link></li>
-            <li><Link href="/compare/skills-sh">Agentpedia vs skills.sh</Link></li>
+        <p className="foot-brand">
+          <span className="foot-name">{SITE_NAME}</span>
+          <span className="foot-tagline quiet">{SITE_TAGLINE}</span>
+        </p>
+        <nav className="foot-nav" aria-label="Footer">
+          <ul className="foot-links">
+            {LINKS.map((link) => {
+              const external = link.href.startsWith("http");
+              return (
+                <li key={link.href}>
+                  {external ? (
+                    <a href={link.href} rel="noopener noreferrer">
+                      {link.label}
+                    </a>
+                  ) : (
+                    <Link href={link.href}>{link.label}</Link>
+                  )}
+                </li>
+              );
+            })}
           </ul>
-        </div>
-        <div>
-          <p>Sources</p>
-          <ul>
-            <li><a href={REPO_URL}>GitHub</a></li>
-            <li><Link href="/llms.txt">llms.txt</Link></li>
-            <li><a href={catalog.owner.site}>brandononchain.com</a></li>
-            <li><a href={catalog.specUrl}>Agent Skills specification</a></li>
-            <li><a href={catalog.aaifUrl}>Agentic AI Foundation</a></li>
-            <li><a href={catalog.studyUrl}>UC Irvine study</a></li>
-          </ul>
-        </div>
+        </nav>
+        <p className="foot-legal quiet">
+          © {year} {catalog.owner.name}. Apache-2.0.{" "}
+          <a href={`${REPO_URL}/blob/main/NOTICE`}>NOTICE</a>
+        </p>
       </div>
     </footer>
   );
