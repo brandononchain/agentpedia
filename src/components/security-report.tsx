@@ -1,5 +1,6 @@
 import type { AuditView } from "@/lib/catalog";
 import { auditStatusLabel } from "@/lib/audit";
+import { DataTable } from "@/components/data-table";
 
 function Gauge({ score, grade }: { score: number; grade: string }) {
   const radius = 36;
@@ -51,32 +52,24 @@ export function SecurityReport({ audit }: { audit: AuditView | null | undefined 
       {audit.findings.length === 0 ? (
         <p>No findings.</p>
       ) : (
-        <div className="table-scroll" tabIndex={0}>
-          <table>
-            <thead>
-              <tr>
-                <th>Rule</th>
-                <th>Severity</th>
-                <th>Where</th>
-                <th>Evidence</th>
-                <th>What to change</th>
-              </tr>
-            </thead>
-            <tbody>
-              {audit.findings.map((finding) => (
-                <tr key={`${finding.ruleId}-${finding.path}-${finding.line}`}>
-                  <td>{finding.ruleId}</td>
-                  <td>{finding.severity}</td>
-                  <td>
-                    {finding.path}:{finding.line}
-                  </td>
-                  <td className="audit-evidence">{finding.evidence}</td>
-                  <td className="audit-evidence">{finding.remediation}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <DataTable
+          caption="Audit findings"
+          columns={[
+            { key: "rule", header: "Rule" },
+            { key: "severity", header: "Severity" },
+            { key: "where", header: "Where" },
+            { key: "evidence", header: "Evidence" },
+            { key: "change", header: "What to change" },
+          ]}
+          rows={audit.findings.map((finding) => ({
+            id: `${finding.ruleId}-${finding.path}-${finding.line}`,
+            rule: finding.ruleId,
+            severity: finding.severity,
+            where: `${finding.path}:${finding.line}`,
+            evidence: <span className="audit-evidence">{finding.evidence}</span>,
+            change: <span className="audit-evidence">{finding.remediation}</span>,
+          }))}
+        />
       )}
       <dl className="audit-meta">
         <dt>Audited commit</dt>

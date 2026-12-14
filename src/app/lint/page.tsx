@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleFrame } from "@/components/article-frame";
 import { Contents } from "@/components/contents";
+import { DataTable } from "@/components/data-table";
 import { catalog } from "@/lib/catalog";
 import { SITE_NAME, siteMeta } from "@/lib/site";
 import { slugify, type TocItem } from "@/lib/wiki";
@@ -29,8 +30,9 @@ export default function LintPage() {
         { href: "/", label: "Home" },
         { label: "How we lint" },
       ]}
+      toc={toc}
     >
-      <Contents items={toc} />
+      <Contents items={toc} mobileOnly />
       <div className="wiki-prose">
         <p>
           Agent Skills are folders with a <code>SKILL.md</code> file. The format is an open specification, now a project
@@ -60,29 +62,20 @@ export default function LintPage() {
         {catalog.rules.map((group) => (
           <section key={group.group}>
             <h2 id={slugify(group.group)}>{group.group}</h2>
-            <div className="table-scroll">
-              <table className="data-table">
-                <caption className="sr-only">{group.group} rules</caption>
-                <thead>
-                  <tr>
-                    <th scope="col">Rule</th>
-                    <th scope="col">Severity</th>
-                    <th scope="col">What it checks</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {group.rules.map((rule) => (
-                    <tr key={rule.id}>
-                      <th scope="row" style={{ fontFamily: "var(--font-mono)", fontWeight: 400, fontSize: "0.82rem" }}>
-                        {rule.id}
-                      </th>
-                      <td>{rule.severity}</td>
-                      <td>{rule.summary}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <DataTable
+              caption={`${group.group} rules`}
+              columns={[
+                { key: "rule", header: "Rule" },
+                { key: "severity", header: "Severity" },
+                { key: "summary", header: "What it checks" },
+              ]}
+              rows={group.rules.map((rule) => ({
+                id: rule.id,
+                rule: <code>{rule.id}</code>,
+                severity: rule.severity,
+                summary: rule.summary,
+              }))}
+            />
           </section>
         ))}
       </div>

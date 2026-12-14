@@ -15,7 +15,7 @@ import { articleTimes, metaDescription } from "@/lib/seo";
 import { absoluteUrl, siteMeta } from "@/lib/site";
 import { bookDocumentTitle } from "@/lib/structured";
 import { formatDropDate, stripTitle } from "@/lib/format";
-import { otherAgents } from "@/lib/wiki";
+import { extractToc, otherAgents } from "@/lib/wiki";
 
 type Params = { name: string };
 
@@ -51,6 +51,14 @@ export default async function AgentPage({ params }: { params: Promise<Params> })
   const others = otherAgents(agent);
   const entry = agentBook(agent);
   const chapters = bookChapters(entry);
+  const bodyToc = extractToc(body);
+  const extras = [
+    { id: "security-report", text: "Security report", depth: 2 as const },
+    { id: "member-skills", text: "Member skills", depth: 2 as const },
+    { id: "sample-prompts", text: "Sample prompts", depth: 2 as const },
+    { id: "see-also", text: "See also", depth: 2 as const },
+  ].filter((item) => !bodyToc.some((entry) => entry.id === item.id || entry.text.toLowerCase() === item.text.toLowerCase()));
+  const toc = [...bodyToc, ...extras];
 
   return (
     <ArticleFrame
@@ -60,6 +68,7 @@ export default async function AgentPage({ params }: { params: Promise<Params> })
       lede={agent.description}
       path={`/agents/${agent.name}`}
       crumbs={bookCrumbs(entry)}
+      toc={toc}
       structuredData={[
         bookJsonLd(entry, chapters),
         {

@@ -16,7 +16,7 @@ import { articleTimes, metaDescription } from "@/lib/seo";
 import { absoluteUrl, siteMeta } from "@/lib/site";
 import { bookDocumentTitle } from "@/lib/structured";
 import { formatBytes, formatDropDate, stripTitle } from "@/lib/format";
-import { agentForSkill, relatedSkills, shelfNeighbors } from "@/lib/wiki";
+import { agentForSkill, extractToc, relatedSkills, shelfNeighbors } from "@/lib/wiki";
 
 type Params = { name: string };
 
@@ -57,6 +57,14 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
   const body = stripTitle(skill.body);
   const entry = skillBook(skill);
   const chapters = bookChapters(entry);
+  const bodyToc = extractToc(body);
+  const extras = [
+    { id: "lint-report", text: "Lint report", depth: 2 as const },
+    { id: "security-report", text: "Security report", depth: 2 as const },
+    ...(related.length > 0 ? [{ id: "see-also", text: "See also", depth: 2 as const }] : []),
+    { id: "entry-references", text: "Source files", depth: 2 as const },
+  ].filter((item) => !bodyToc.some((entry) => entry.id === item.id));
+  const toc = [...bodyToc, ...extras];
 
   return (
     <ArticleFrame
@@ -66,6 +74,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
       lede={skill.description}
       path={`/skills/${skill.name}`}
       crumbs={bookCrumbs(entry)}
+      toc={toc}
       structuredData={[
         bookJsonLd(entry, chapters),
         {
@@ -232,7 +241,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
         </section>
       ) : null}
 
-      <section className="refs" id="references">
+      <section className="refs" id="entry-references">
         <h2 className="section-title">References</h2>
         <ul>
           <li>

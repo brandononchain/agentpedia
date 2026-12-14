@@ -355,6 +355,9 @@ main {
 .head-tools { grid-area: tools; }
 
 .wordmark {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   font-family: var(--font-serif);
   font-size: 1.45rem;
   font-weight: 600;
@@ -1213,7 +1216,13 @@ main {
   align-items: stretch;
 }
 
-@media (min-width: 960px) {
+@media (min-width: 768px) {
+  .modules {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
   .modules {
     grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr);
     gap: var(--space-5);
@@ -1281,65 +1290,71 @@ main {
   animation: page-in var(--duration-base) var(--ease-out) both;
 }
 
-@media (min-width: 1100px) {
-  .wiki-frame {
-    grid-template-columns: 13.25rem minmax(0, 1fr);
-    gap: 2.25rem;
-    align-items: start;
-  }
-}
-
-/* Mobile/tablet: hide the side rail. Primary nav lives in the header Menu. */
-.wiki-rail {
-  display: none;
-}
-
-.rail-group {
-  display: grid;
-  gap: var(--space-1);
-  margin-bottom: var(--space-4);
+.wiki-main {
   min-width: 0;
   max-width: 100%;
 }
 
-.rail-label {
-  margin-bottom: var(--space-1);
+.page-toc {
+  display: none;
+}
+
+.page-toc-label {
+  margin: 0 0 var(--space-2);
   color: var(--muted-ink);
-  white-space: nowrap;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
-.rail-link,
-.wiki-rail a {
-  color: var(--accent-ink);
+.page-toc-list {
+  display: grid;
+  gap: var(--space-1);
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
-.wiki-rail a[aria-current="page"] {
-  color: var(--ink);
-  text-decoration: none;
-  border-bottom: 1px solid var(--ink);
-  background: color-mix(in srgb, var(--ink) 6%, transparent);
-}
-
-.wiki-rail a,
-.rail-button {
-  display: inline-flex;
+.page-toc-list a {
+  display: flex;
   align-items: center;
-  gap: 0.35rem;
   min-height: 44px;
+  padding: var(--space-1) var(--space-2);
   border-radius: var(--r-xs);
+  color: var(--muted-ink);
+  text-decoration: none;
+  line-height: 1.35;
+  overflow-wrap: break-word;
   transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
 }
 
-.wiki-rail a:hover {
+.page-toc-list a:hover {
+  color: var(--accent-ink);
   background: color-mix(in srgb, var(--accent-ink) 8%, transparent);
 }
 
+.page-toc-list a[aria-current="location"] {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--ink) 6%, transparent);
+  box-shadow: inset 2px 0 0 var(--accent-ink);
+}
+
+.page-toc-list .is-depth-3 a {
+  padding-left: var(--space-5);
+  font-size: 0.92rem;
+}
+
 @media (min-width: 1100px) {
-  .wiki-rail {
+  .wiki-frame.has-toc {
+    grid-template-columns: 12rem minmax(0, 1fr);
+    gap: var(--space-8);
+    align-items: start;
+  }
+  .page-toc {
     display: block;
     position: sticky;
-    top: 8.25rem;
-    max-height: calc(100vh - 9rem);
+    top: 7.5rem;
+    max-height: calc(100vh - 8.5rem);
     overflow: auto;
     overflow-x: clip;
     padding-bottom: var(--space-2);
@@ -1352,6 +1367,13 @@ main {
   gap: 0.35rem;
   margin-bottom: 0.8rem;
   font-size: 0.92rem;
+}
+
+.crumbs a,
+.crumbs [aria-current="page"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .crumbs a {
@@ -1415,7 +1437,6 @@ main {
   border-radius: var(--r-md);
   padding: var(--space-4) var(--space-4) var(--space-5);
   background: var(--surface);
-  box-shadow: var(--shadow-rest);
 }
 
 .plate-kicker,
@@ -1503,13 +1524,26 @@ main {
 }
 
 .contents {
-  max-width: min(24rem, 100%);
+  max-width: min(28rem, 100%);
   margin: 0 0 var(--space-6);
-  border: 1px solid var(--rule);
-  border-radius: var(--r-md);
-  padding: var(--space-4) var(--space-4) var(--space-4);
-  background: var(--surface);
-  box-shadow: var(--shadow-rest);
+  padding: 0 0 var(--space-4);
+  border-bottom: 1px solid var(--rule);
+}
+
+.contents.is-mobile-only {
+  display: block;
+}
+
+@media (min-width: 1100px) {
+  .contents.is-mobile-only {
+    display: none;
+  }
+}
+
+.contents a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
 }
 
 .contents ol {
@@ -1593,8 +1627,7 @@ main {
 }
 
 .wiki-prose pre,
-.snippet,
-.table-scroll {
+.snippet {
   display: block;
   min-width: 0;
   max-width: 100%;
@@ -1625,8 +1658,14 @@ main {
 .audit-head {
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem;
+  gap: var(--space-4);
   align-items: center;
+  margin: var(--space-4) 0;
+}
+
+.audit-head > div {
+  min-width: 0;
+  flex: 1 1 12rem;
 }
 
 .audit-evidence {
@@ -1636,13 +1675,31 @@ main {
 
 .audit-meta {
   display: grid;
-  grid-template-columns: minmax(0, 9rem) minmax(0, 1fr);
-  gap: 0.35rem 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.15rem 0;
+  margin: var(--space-5) 0;
+}
+
+.audit-meta dt {
+  margin-top: var(--space-3);
+  color: var(--muted-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
 }
 
 .audit-meta dd {
   min-width: 0;
   overflow-wrap: anywhere;
+}
+
+@media (min-width: 560px) {
+  .audit-meta {
+    grid-template-columns: minmax(0, 9rem) minmax(0, 1fr);
+    gap: 0.35rem 0.75rem;
+  }
+  .audit-meta dt {
+    margin-top: 0;
+  }
 }
 
 .audit-filters {
@@ -1663,11 +1720,12 @@ main {
   flex: 0 0 auto;
 }
 
+.data-table-wrap,
 .table-scroll {
-  background: transparent;
-  padding: 0;
-  font-size: inherit;
-  line-height: inherit;
+  min-width: 0;
+  max-width: 100%;
+  margin: var(--space-5) 0;
+  overflow-x: clip;
 }
 
 .wiki-prose pre code,
@@ -1683,11 +1741,13 @@ main {
 .wiki-prose table,
 .table-scroll table,
 .data-table {
-  width: max-content;
-  min-width: 100%;
+  width: 100%;
+  max-width: 100%;
   border-collapse: collapse;
+  table-layout: auto;
   font-family: var(--font-sans);
-  font-size: 0.92rem;
+  font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .wiki-prose th,
@@ -1695,9 +1755,95 @@ main {
 .data-table th,
 .data-table td {
   border-bottom: 1px solid var(--rule);
-  padding: 0.45rem 0.6rem 0.45rem 0;
+  padding: var(--space-3) var(--space-3);
   text-align: left;
   vertical-align: top;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.wiki-prose th,
+.data-table th {
+  font-weight: 600;
+  color: var(--muted-ink);
+  letter-spacing: 0.01em;
+}
+
+.wiki-prose td.is-num,
+.wiki-prose th.is-num,
+.data-table td.is-num,
+.data-table th.is-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.wiki-prose tr:last-child td,
+.data-table tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Markdown tables that truly need overflow stay contained with a fade hint. */
+@media (max-width: 720px) {
+  .table-scroll.is-scrollable {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    mask-image: linear-gradient(to right, #000 0%, #000 calc(100% - 1.5rem), transparent 100%);
+  }
+  .table-scroll.is-scrollable:focus-within,
+  .table-scroll.is-scrollable:hover {
+    mask-image: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .data-table-wrap {
+    overflow: visible;
+  }
+  .data-table-wrap .data-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .data-table-wrap .data-table,
+  .data-table-wrap .data-table tbody,
+  .data-table-wrap .data-table tr,
+  .data-table-wrap .data-table td {
+    display: block;
+    width: 100%;
+  }
+  .data-table-wrap .data-table tr {
+    margin: 0 0 var(--space-3);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .data-table-wrap .data-table tr:last-child {
+    margin-bottom: 0;
+  }
+  .data-table-wrap .data-table td {
+    display: grid;
+    grid-template-columns: minmax(6.5rem, 34%) minmax(0, 1fr);
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-2) 0;
+    border-bottom: 0;
+  }
+  .data-table-wrap .data-table td::before {
+    content: attr(data-label);
+    color: var(--muted-ink);
+    font-weight: 600;
+    font-size: 0.9rem;
+  }
+  .data-table-wrap .data-table td.is-num {
+    text-align: left;
+    white-space: normal;
+  }
 }
 
 .see-also,

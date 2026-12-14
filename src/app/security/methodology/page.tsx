@@ -2,8 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleFrame } from "@/components/article-frame";
 import { Contents } from "@/components/contents";
+import { DataTable } from "@/components/data-table";
 import { catalog } from "@/lib/catalog";
 import { SITE_NAME, siteMeta } from "@/lib/site";
+import type { TocItem } from "@/lib/wiki";
+
+const METHODOLOGY_TOC: TocItem[] = [
+  { id: "checks", text: "Checks", depth: 2 },
+  { id: "score", text: "Score", depth: 2 },
+  { id: "tiers", text: "Tiers", depth: 2 },
+  { id: "later", text: "Later phases", depth: 2 },
+  { id: "sources", text: "Sources", depth: 2 },
+];
 
 export const metadata: Metadata = siteMeta("/security/methodology", {
   title: "Audit methodology",
@@ -38,16 +48,9 @@ export default function MethodologyPage() {
         { href: "/security", label: "Security" },
         { label: "Methodology" },
       ]}
+      toc={METHODOLOGY_TOC}
     >
-      <Contents
-        items={[
-          { id: "checks", text: "Checks", depth: 2 },
-          { id: "score", text: "Score", depth: 2 },
-          { id: "tiers", text: "Tiers", depth: 2 },
-          { id: "later", text: "Later phases", depth: 2 },
-          { id: "sources", text: "Sources", depth: 2 },
-        ]}
-      />
+      <Contents items={METHODOLOGY_TOC} mobileOnly />
       <div className="wiki-prose">
         <section id="checks">
           <h2>Checks</h2>
@@ -58,26 +61,20 @@ export default function MethodologyPage() {
             are escaped so the page cannot render them.
           </p>
           {audit ? (
-            <div className="table-scroll" tabIndex={0}>
-              <table>
-                <thead>
-                  <tr>
-                    <th>Rule</th>
-                    <th>Severity</th>
-                    <th>What it looks for</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {audit.rules.map((rule) => (
-                    <tr key={rule.id}>
-                      <td>{rule.id}</td>
-                      <td>{rule.severity}</td>
-                      <td>{rule.summary}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
+            <DataTable
+              caption="Audit rules"
+              columns={[
+                { key: "rule", header: "Rule" },
+                { key: "severity", header: "Severity" },
+                { key: "summary", header: "What it looks for" },
+              ]}
+              rows={audit.rules.map((rule) => ({
+                id: rule.id,
+                rule: rule.id,
+                severity: rule.severity,
+                summary: rule.summary,
+              }))}
+            />
           ) : (
             <p>Rebuild the catalog to list the rules.</p>
           )}
