@@ -1,0 +1,22 @@
+{
+  "label": "Security Ops",
+  "blurb": "Threat notes, incident timelines, and control evidence indexes from text the user supplies. It is not a penetration test, and it does not produce an exploit.",
+  "number": 37,
+  "subshelves": [
+    {
+      "slug": "threats",
+      "label": "Threats",
+      "description": "A threat note from a stated system boundary."
+    },
+    {
+      "slug": "incidents",
+      "label": "Incidents",
+      "description": "A timeline from events the user already logged."
+    },
+    {
+      "slug": "controls",
+      "label": "Controls",
+      "description": "Evidence indexes for controls the user named."
+    }
+  ]
+}

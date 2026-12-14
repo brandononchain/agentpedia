@@ -1,0 +1,22 @@
+{
+  "label": "Lab Methods",
+  "blurb": "Protocol notes, measurement logs, and experiment writeups for a bench or field study.",
+  "number": 25,
+  "subshelves": [
+    {
+      "slug": "protocols",
+      "label": "Protocols",
+      "description": "A step list a person can run on the bench."
+    },
+    {
+      "slug": "measurement",
+      "label": "Measurement",
+      "description": "What was measured, with units and uncertainty."
+    },
+    {
+      "slug": "notebooks",
+      "label": "Notebooks",
+      "description": "A dated lab note from facts already in hand."
+    }
+  ]
+}

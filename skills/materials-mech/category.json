@@ -1,0 +1,22 @@
+{
+  "label": "Materials & Mechanics",
+  "blurb": "Material choices, load paths, and mechanical checks before a part is cut or ordered.",
+  "number": 26,
+  "subshelves": [
+    {
+      "slug": "materials",
+      "label": "Materials",
+      "description": "Why a material fits the load and environment."
+    },
+    {
+      "slug": "statics",
+      "label": "Statics",
+      "description": "Forces and moments on a stated geometry."
+    },
+    {
+      "slug": "tolerances",
+      "label": "Tolerances",
+      "description": "Fits and stack-ups from a drawing."
+    }
+  ]
+}

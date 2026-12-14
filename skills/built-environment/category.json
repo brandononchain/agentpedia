@@ -1,0 +1,22 @@
+{
+  "label": "Built Environment",
+  "blurb": "Site notes, inspection checklists, and facilities work that stays on paper until a human acts.",
+  "number": 29,
+  "subshelves": [
+    {
+      "slug": "inspections",
+      "label": "Inspections",
+      "description": "A walkthrough checklist from a stated site."
+    },
+    {
+      "slug": "maintenance",
+      "label": "Maintenance",
+      "description": "A work order draft from stated symptoms."
+    },
+    {
+      "slug": "space-plans",
+      "label": "Space Plans",
+      "description": "How a room or floor is used."
+    }
+  ]
+}

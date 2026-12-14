@@ -1,0 +1,22 @@
+{
+  "label": "Writing",
+  "blurb": "Outlines, drafts, and edits from material the user supplies. It does not invent sources, quotes, or facts that were not given.",
+  "number": 41,
+  "subshelves": [
+    {
+      "slug": "outlines",
+      "label": "Outlines",
+      "description": "An outline from a stated thesis and audience."
+    },
+    {
+      "slug": "drafts",
+      "label": "Drafts",
+      "description": "A draft from notes the user already has."
+    },
+    {
+      "slug": "edits",
+      "label": "Edits",
+      "description": "An edit pass that keeps the author's claims."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "label": "Visual Design",
+  "blurb": "Layout, type, and brand systems for screens and print beyond frontend implementation.",
+  "number": 30,
+  "subshelves": [
+    {
+      "slug": "layout",
+      "label": "Layout",
+      "description": "Composition notes for a page or frame."
+    },
+    {
+      "slug": "type",
+      "label": "Type",
+      "description": "Type choices tied to a stated brand."
+    },
+    {
+      "slug": "systems",
+      "label": "Systems",
+      "description": "Tokens and components for a design system."
+    }
+  ]
+}

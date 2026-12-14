@@ -1,0 +1,22 @@
+{
+  "label": "Curriculum",
+  "blurb": "Course outlines, unit plans, and learning goals for a program of study.",
+  "number": 32,
+  "subshelves": [
+    {
+      "slug": "outlines",
+      "label": "Outlines",
+      "description": "A course outline with stated goals."
+    },
+    {
+      "slug": "units",
+      "label": "Units",
+      "description": "A unit plan with sequence and checks."
+    },
+    {
+      "slug": "rubrics",
+      "label": "Rubrics",
+      "description": "How work will be scored."
+    }
+  ]
+}
