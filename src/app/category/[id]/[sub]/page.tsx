@@ -89,8 +89,10 @@ export default async function SubshelfPage({ params }: { params: Promise<Params>
       path={`/category/${category.id}/${subshelf.slug}`}
       crumbs={[
         { href: "/", label: "Home" },
-        { href: "/#shelves", label: "Shelves" },
-        { href: `/category/${category.id}`, label: `${category.number} ${category.label}` },
+        ...(category.domain && category.domainLabel
+          ? [{ href: `/domain/${category.domain}`, label: category.domainLabel }]
+          : [{ href: "/#domains", label: "Domains" }]),
+        { href: `/category/${category.id}`, label: category.label },
         { label: subshelf.label },
       ]}
       structuredData={[

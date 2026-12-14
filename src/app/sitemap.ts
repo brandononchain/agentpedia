@@ -48,6 +48,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ? catalogModified
         : latestDate(page.files, fallback),
   }));
+  const domains = (catalog.domains ?? [])
+    .filter((domain) => domain.skills + domain.agents > 0)
+    .map((domain) => ({
+      url: absoluteUrl(`/domain/${domain.slug}`),
+      lastModified: latestDate(["data/taxonomy.json", "src/app/domain"], fallback),
+    }));
   const categories = catalog.categories
     .filter((category) => category.count + category.agentCount > 0)
     .map((category) => ({
@@ -85,7 +91,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       `${document.payload.issuedAt}T00:00:00Z`,
     ),
   }));
-  return [...staticRoutes, ...categories, ...subshelves, ...skills, ...agents, ...certs].filter(
+  return [...staticRoutes, ...domains, ...categories, ...subshelves, ...skills, ...agents, ...certs].filter(
     (entry) => !isChapterOrReadPath(entry.url),
   );
 }

@@ -5,7 +5,8 @@ import { SITE_IDENTITY, SITE_NOT } from "@/lib/structured";
 
 export const HOME_TITLE = `${SITE_NAME} — ${SITE_TAGLINE}`;
 
-export const HOME_DEFINITION = `${SITE_IDENTITY} ${SITE_NOT} A skill is a SKILL.md file with a lint score and a static security audit. An agent bundles those skills for one job. Shelves group the skills by the work they do.`;
+export const HOME_DEFINITION =
+  "An open, audited encyclopedia of agent skills and the agents that bundle them.";
 
 export function homeDescription() {
   return "Agentpedia (agentpedia.sh) is the open, audited encyclopedia of AI agent skills (SKILL.md) and agents. It is not the Microsoft Agent wiki or AgentPedia.so.";
@@ -36,11 +37,15 @@ export type FaqItem = { q: string; a: string };
 export const HOME_FAQ: FaqItem[] = [
   {
     q: "What is Agentpedia?",
-    a: `${SITE_IDENTITY} ${SITE_NOT} A skill is a SKILL.md file with a lint score and a static security audit. An agent bundles those skills for one job.`,
+    a: `${SITE_IDENTITY} A skill is a SKILL.md file with a lint score and a static security audit. An agent bundles those skills for one job. Domains group shelves; shelves group skills by the work they do.`,
   },
   {
     q: "Is Agentpedia the Microsoft Agent wiki or AgentPedia.so?",
     a: `No. ${SITE_IDENTITY} ${SITE_NOT}`,
+  },
+  {
+    q: "What is a domain, a shelf, and a sub-shelf?",
+    a: "A domain is a broad field of work. A shelf is a topic inside that domain. A sub-shelf is a section inside a shelf. Breadcrumbs read Domain → Shelf → Skill.",
   },
   {
     q: "What does a lint score of 100 mean?",

@@ -8,7 +8,7 @@ import { SITE_NAME } from "@/lib/site";
 
 const LINKS = [
   { href: "/az", label: "Index" },
-  { href: "/#shelves", label: "Shelves" },
+  { href: "/#domains", label: "Domains" },
   { href: "/agents", label: "Agents" },
   { href: "/changelog", label: "Recent changes" },
   { href: "/lint", label: "How we lint" },
@@ -23,6 +23,7 @@ export function SiteHeader() {
   const [open, setOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLElement>(null);
+  const hideHeadSearch = pathname === "/";
 
   useEffect(() => {
     setOpen(false);
@@ -60,13 +61,14 @@ export function SiteHeader() {
       {open ? (
         <button type="button" className="nav-backdrop" aria-label="Close menu" onClick={() => setOpen(false)} />
       ) : null}
-      <div className="site-head-inner">
+      <div className={hideHeadSearch ? "site-head-inner is-portal-home" : "site-head-inner"}>
         <Link href="/" className="wordmark">
           {SITE_NAME}
         </Link>
         <nav id="site-menu" ref={menuRef} className={open ? "site-nav is-open" : "site-nav"} aria-label="Primary">
           {LINKS.map((link) => {
-            const active = link.href !== "/#shelves" && (pathname === link.href || pathname.startsWith(`${link.href}/`));
+            const active =
+              link.href !== "/#domains" && (pathname === link.href || pathname.startsWith(`${link.href}/`));
             return (
               <Link key={link.href} href={link.href} aria-current={active ? "page" : undefined}>
                 {link.label}
@@ -74,13 +76,15 @@ export function SiteHeader() {
             );
           })}
         </nav>
-        <form className="head-search" action="/browse" role="search">
-          <label htmlFor="head-q" className="sr-only">
-            Search the encyclopedia
-          </label>
-          <input id="head-q" name="q" placeholder="Search" />
-          <button type="submit">Search</button>
-        </form>
+        {hideHeadSearch ? null : (
+          <form className="head-search" action="/browse" role="search">
+            <label htmlFor="head-q" className="sr-only">
+              Search the encyclopedia
+            </label>
+            <input id="head-q" name="q" placeholder="Search" />
+            <button type="submit">Search</button>
+          </form>
+        )}
         <div className="head-tools">
           <ThemeToggle />
           <button

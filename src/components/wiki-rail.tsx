@@ -26,7 +26,7 @@ export function WikiRail({
         <Link href="/lint">How we lint</Link>
         <Link href="/certification">Certification</Link>
         <Link href="/brain">Brain</Link>
-        <Link href="/certify">Submit</Link>
+        <Link href="/submit">Submit</Link>
         <button
           type="button"
           className="rail-button"

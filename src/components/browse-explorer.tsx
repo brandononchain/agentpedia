@@ -91,56 +91,71 @@ export function BrowseExplorer({
       ) : null}
 
       <div className="search-layout">
-        <aside>
-          {domains.length ? (
-            <>
-              <h2 className="section-title">Domains</h2>
+        <aside className="browse-filters">
+          <details className="browse-filters-panel">
+            <summary className="browse-filters-summary">
+              Filters
+              {(domain || category) && (
+                <span className="quiet">
+                  {[activeDomain?.label, activeCategory?.label].filter(Boolean).join(" · ")}
+                </span>
+              )}
+            </summary>
+            <div className="browse-filters-body">
+              {domains.length ? (
+                <>
+                  <h2 className="section-title">Domains</h2>
+                  <ul className="filters">
+                    <li>
+                      <FilterButton
+                        active={!domain}
+                        onClick={() => {
+                          setParam("domain", "");
+                        }}
+                      >
+                        All domains
+                      </FilterButton>
+                    </li>
+                    {domains.map((item) => (
+                      <li key={item.slug}>
+                        <FilterButton
+                          active={domain === item.slug}
+                          onClick={() => {
+                            const next = new URLSearchParams(params.toString());
+                            if (domain === item.slug) next.delete("domain");
+                            else next.set("domain", item.slug);
+                            next.delete("category");
+                            const query = next.toString();
+                            router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
+                          }}
+                        >
+                          {item.label}
+                        </FilterButton>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : null}
+              <h2 className="section-title">Shelves</h2>
               <ul className="filters">
                 <li>
-                  <FilterButton
-                    active={!domain}
-                    onClick={() => {
-                      setParam("domain", "");
-                    }}
-                  >
-                    All domains
+                  <FilterButton active={!category} onClick={() => setParam("category", "")}>
+                    All <span className="quiet">{skills.length}</span>
                   </FilterButton>
                 </li>
-                {domains.map((item) => (
-                  <li key={item.slug}>
+                {visibleCategories.map((item) => (
+                  <li key={item.id}>
                     <FilterButton
-                      active={domain === item.slug}
-                      onClick={() => {
-                        const next = new URLSearchParams(params.toString());
-                        if (domain === item.slug) next.delete("domain");
-                        else next.set("domain", item.slug);
-                        next.delete("category");
-                        const query = next.toString();
-                        router.replace(query ? `${pathname}?${query}` : pathname, { scroll: false });
-                      }}
+                      active={category === item.id}
+                      onClick={() => setParam("category", category === item.id ? "" : item.id)}
                     >
-                      {item.label}
+                      {item.label} <span className="quiet">{item.count}</span>
                     </FilterButton>
                   </li>
                 ))}
               </ul>
-            </>
-          ) : null}
-          <h2 className="section-title">Shelves</h2>
-          <ul className="filters">
-            <li>
-              <FilterButton active={!category} onClick={() => setParam("category", "")}>
-                All <span className="quiet">{skills.length}</span>
-              </FilterButton>
-            </li>
-            {visibleCategories.map((item) => (
-              <li key={item.id}>
-                <FilterButton active={category === item.id} onClick={() => setParam("category", category === item.id ? "" : item.id)}>
-                  {item.label} <span className="quiet">{item.count}</span>
-                </FilterButton>
-              </li>
-            ))}
-          </ul>
+            </div>
+          </details>
         </aside>
         <div className="wiki-reading">
           <div className="search-fields">
@@ -167,18 +182,20 @@ export function BrowseExplorer({
             />
           </div>
 
-          <div className="tag-list">
-            {tags.map(([name]) => (
-              <button
-                key={name}
-                type="button"
-                className="tag-chip"
-                onClick={() => setParam("tag", tag === name ? "" : name)}
-                aria-pressed={tag === name}
-              >
-                {name}
-              </button>
-            ))}
+          <div className="chip-scroll" role="group" aria-label="Tags">
+            <div className="tag-list">
+              {tags.map(([name]) => (
+                <button
+                  key={name}
+                  type="button"
+                  className="tag-chip"
+                  onClick={() => setParam("tag", tag === name ? "" : name)}
+                  aria-pressed={tag === name}
+                >
+                  {name}
+                </button>
+              ))}
+            </div>
           </div>
 
           <div className="result-meta">

@@ -83,11 +83,17 @@ export default async function AgentPage({ params }: { params: Promise<Params> })
           <dl>
             <dt>Call number</dt>
             <dd>{agent.callNumber}</dd>
+            {agent.domain && agent.domainLabel ? (
+              <>
+                <dt>Domain</dt>
+                <dd>
+                  <Link href={`/domain/${agent.domain}`}>{agent.domainLabel}</Link>
+                </dd>
+              </>
+            ) : null}
             <dt>Shelf</dt>
             <dd>
-              <Link href={`/category/${agent.category}`}>
-                {agent.shelfNumber} {agent.categoryLabel}
-              </Link>
+              <Link href={`/category/${agent.category}`}>{agent.categoryLabel}</Link>
             </dd>
             <dt>Sub-shelf</dt>
             <dd>

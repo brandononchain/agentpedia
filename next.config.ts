@@ -19,6 +19,7 @@ const nextConfig: NextConfig = {
       { source: "/recent-changes", destination: "/changelog", permanent: false },
       { source: "/drops", destination: "/changelog", permanent: false },
       { source: "/shelves/:id", destination: "/category/:id", permanent: false },
+      { source: "/domains/:slug", destination: "/domain/:slug", permanent: false },
     ];
   },
 };
