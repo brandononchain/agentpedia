@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:64e7c5dc47813b8e078bda432251e351cebf101e9e1f7b7f3512aac6396a6dda",
+  "id": "skill-comp-sheet-from-sales",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "comp-sheet-from-sales"
+  },
+  "tier": "listed"
+}

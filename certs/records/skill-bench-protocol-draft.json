@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6b9e6679bf275f679cc72e9e022d5c49ca0ad491bf33f81f218fc2d591009a53",
+  "id": "skill-bench-protocol-draft",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "bench-protocol-draft"
+  },
+  "tier": "listed"
+}

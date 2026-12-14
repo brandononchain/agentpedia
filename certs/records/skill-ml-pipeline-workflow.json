@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:841b49386d65fd0fe7e906c8560286b63f7873fcdb679e0fb6edaf4fab22cd1f",
+  "id": "skill-ml-pipeline-workflow",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "ml-pipeline-workflow"
+  },
+  "tier": "listed"
+}

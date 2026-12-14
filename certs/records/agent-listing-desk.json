@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d5d0de8cf7553ea2bf797df38edad4da9223ef29e963fbfe465a3500e878af55",
+  "id": "agent-listing-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "listing-desk"
+  },
+  "tier": "listed"
+}

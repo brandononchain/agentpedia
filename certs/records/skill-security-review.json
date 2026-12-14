@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:9561d5e251c6955ddbd683300fa8a4e99449de32ae065e15d1d73e3565768bec",
+  "id": "skill-security-review",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "security-review"
+  },
+  "tier": "listed"
+}

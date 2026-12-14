@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:5e33231fb6454ef97a54bee8ca3859edf6bdd0b82afad439b9ef271d09d027f5",
+  "id": "agent-methods-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "methods-desk"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:13b95a1cfd3ccd979e8b87c4c5684cf765bcc77247b56be9da17bb6faccd61ee",
+  "id": "skill-inventory-snapshot-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "inventory-snapshot-note"
+  },
+  "tier": "listed"
+}

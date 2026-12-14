@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:848c9a1746ea262d0d4e7e0f6f820012c26c6f2953629676e78b40357966c0c5",
+  "id": "skill-training-run-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "training-run-note"
+  },
+  "tier": "listed"
+}

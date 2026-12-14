@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7578e01a3cf7436c03b98d4de91de17b08235418b3bb66fa830bf5c63b53d6b4",
+  "id": "skill-ai-seo",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "ai-seo"
+  },
+  "tier": "listed"
+}

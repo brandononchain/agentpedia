@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:02fde0af65338a185fdb55a82e1acca3ea1d82062f1aa9d56b0aae4c52b1fd23",
+  "id": "skill-writing-plans",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "writing-plans"
+  },
+  "tier": "listed"
+}

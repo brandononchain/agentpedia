@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:65ed0d6b2b84a58efc2ff67084a904d361e0876ba13bf9f9173665306a74863c",
+  "id": "agent-prose-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "prose-desk"
+  },
+  "tier": "listed"
+}

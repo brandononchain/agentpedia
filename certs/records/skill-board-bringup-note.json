@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:eafb244bd8629b1d41b1fce4437f2272a5baf000cf407594311854b1a6740347",
+  "id": "skill-board-bringup-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "board-bringup-note"
+  },
+  "tier": "listed"
+}

@@ -3,9 +3,21 @@ import Link from "next/link";
 import { ArticleFrame } from "@/components/article-frame";
 import { Contents } from "@/components/contents";
 import { CopyButton } from "@/components/copy-button";
+import { DataTable } from "@/components/data-table";
 import { catalog } from "@/lib/catalog";
 import { PLAN_COPY } from "@/lib/brain/plans";
 import { SITE_NAME, SITE_ORIGIN, siteMeta } from "@/lib/site";
+
+const BRAIN_TOC = [
+  { id: "call", text: "Call it", depth: 2 as const },
+  { id: "trust", text: "How ranking works", depth: 2 as const },
+  { id: "context", text: "Context packs", depth: 2 as const },
+  { id: "datasets", text: "Datasets", depth: 2 as const },
+  { id: "plans", text: "Plans", depth: 2 as const },
+  { id: "install", text: "Install", depth: 2 as const },
+  { id: "sdks", text: "Client SDKs", depth: 2 as const },
+  { id: "verify", text: "Verify a certificate", depth: 2 as const },
+];
 
 export const metadata: Metadata = siteMeta("/brain", {
   title: "Brain",
@@ -123,19 +135,9 @@ export default function BrainPage() {
         { href: "/", label: "Home" },
         { label: "Brain" },
       ]}
+      toc={BRAIN_TOC}
     >
-      <Contents
-        items={[
-          { id: "call", text: "Call it", depth: 2 },
-          { id: "trust", text: "How ranking works", depth: 2 },
-          { id: "context", text: "Context packs", depth: 2 },
-          { id: "datasets", text: "Datasets", depth: 2 },
-          { id: "plans", text: "Plans", depth: 2 },
-          { id: "install", text: "Install", depth: 2 },
-          { id: "sdks", text: "Client SDKs", depth: 2 },
-          { id: "verify", text: "Verify a certificate", depth: 2 },
-        ]}
-      />
+      <Contents items={BRAIN_TOC} mobileOnly />
       <div className="wiki-prose">
         <section id="call">
           <h2>Call it</h2>
@@ -195,72 +197,58 @@ export default function BrainPage() {
           <p>
             Skill text is free. The paid plans meter calls and, later, the trust work around an entry. Stripe is not wired up yet. A paid audit does not buy a better grade. The grade comes from the static audit.
           </p>
-          <div className="table-scroll" tabIndex={0}>
-            <table>
-              <thead>
-                <tr>
-                  <th>Plan</th>
-                  <th>Price</th>
-                  <th>Included</th>
-                  <th>Status</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Free</td>
-                  <td>{PLAN_COPY.free.price}</td>
-                  <td>{PLAN_COPY.free.calls}</td>
-                  <td>Available with an API key</td>
-                </tr>
-                <tr>
-                  <td>Builder</td>
-                  <td>{PLAN_COPY.builder.price}</td>
-                  <td>{PLAN_COPY.builder.calls}</td>
-                  <td>{PLAN_COPY.builder.note}</td>
-                </tr>
-                <tr>
-                  <td>Team</td>
-                  <td>{PLAN_COPY.team.price}</td>
-                  <td>{PLAN_COPY.team.calls}</td>
-                  <td>{PLAN_COPY.team.note}</td>
-                </tr>
-                <tr>
-                  <td>Enterprise</td>
-                  <td>{PLAN_COPY.enterprise.price}</td>
-                  <td>{PLAN_COPY.enterprise.calls}</td>
-                  <td>{PLAN_COPY.enterprise.note}</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-          <div className="table-scroll" tabIndex={0}>
-            <table>
-              <thead>
-                <tr>
-                  <th>Builder audit</th>
-                  <th>Price</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Verified, per entry</td>
-                  <td>$149</td>
-                </tr>
-                <tr>
-                  <td>Certified skill</td>
-                  <td>$1,500</td>
-                </tr>
-                <tr>
-                  <td>Certified agent</td>
-                  <td>$3,500</td>
-                </tr>
-                <tr>
-                  <td>Monitoring, per entry per month</td>
-                  <td>$29</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <DataTable
+            caption="Brain plans"
+            columns={[
+              { key: "plan", header: "Plan" },
+              { key: "price", header: "Price", align: "num" },
+              { key: "included", header: "Included" },
+              { key: "status", header: "Status" },
+            ]}
+            rows={[
+              {
+                id: "free",
+                plan: "Free",
+                price: PLAN_COPY.free.price,
+                included: PLAN_COPY.free.calls,
+                status: "Available with an API key",
+              },
+              {
+                id: "builder",
+                plan: "Builder",
+                price: PLAN_COPY.builder.price,
+                included: PLAN_COPY.builder.calls,
+                status: PLAN_COPY.builder.note,
+              },
+              {
+                id: "team",
+                plan: "Team",
+                price: PLAN_COPY.team.price,
+                included: PLAN_COPY.team.calls,
+                status: PLAN_COPY.team.note,
+              },
+              {
+                id: "enterprise",
+                plan: "Enterprise",
+                price: PLAN_COPY.enterprise.price,
+                included: PLAN_COPY.enterprise.calls,
+                status: PLAN_COPY.enterprise.note,
+              },
+            ]}
+          />
+          <DataTable
+            caption="Builder audit pricing"
+            columns={[
+              { key: "item", header: "Builder audit" },
+              { key: "price", header: "Price", align: "num" },
+            ]}
+            rows={[
+              { id: "verified", item: "Verified, per entry", price: "$149" },
+              { id: "cert-skill", item: "Certified skill", price: "$1,500" },
+              { id: "cert-agent", item: "Certified agent", price: "$3,500" },
+              { id: "monitor", item: "Monitoring, per entry per month", price: "$29" },
+            ]}
+          />
           <p>
             Paid plans are coming soon. Write to <a href={catalog.owner.site}>{catalog.owner.name}</a> if you want one. Anonymous search keeps working without a card.
           </p>

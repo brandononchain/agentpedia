@@ -1,9 +1,9 @@
 import type { TocItem } from "@/lib/wiki";
 
-export function Contents({ items }: { items: TocItem[] }) {
+export function Contents({ items, mobileOnly = false }: { items: TocItem[]; mobileOnly?: boolean }) {
   if (items.length === 0) return null;
   return (
-    <nav className="contents" aria-label="Contents">
+    <nav className={mobileOnly ? "contents is-mobile-only" : "contents"} aria-label="Contents">
       <h2>Contents</h2>
       <ol>
         {items.map((item) => (

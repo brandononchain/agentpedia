@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f735919a71abf6c88b632b67bf6d8ec3f0477c56b9de1abb62677cfca4ec0d4f",
+  "id": "skill-threat-model-analyst",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "threat-model-analyst"
+  },
+  "tier": "listed"
+}

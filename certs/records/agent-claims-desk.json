@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6489611f7cd1ef7f373df0ca25560306182e12ed59abb21bc78ba57f0316eb1b",
+  "id": "agent-claims-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "claims-desk"
+  },
+  "tier": "listed"
+}

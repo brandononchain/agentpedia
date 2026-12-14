@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:82419b5805b5fa405ff7552c23aefc96c85cdc785c51e6cb91531ac6e8e52de5",
+  "id": "agent-board-lab",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "board-lab"
+  },
+  "tier": "listed"
+}

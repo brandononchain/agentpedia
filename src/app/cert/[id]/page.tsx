@@ -44,6 +44,15 @@ export default async function CertificatePage({ params }: { params: Promise<Para
   const html = embedHtml(document);
   const entryHref = payload.subject.kind === "skill" ? `/skills/${payload.subject.name}` : `/agents/${payload.subject.name}`;
   const short = payload.sourceCommit.slice(0, 12);
+  const certToc = [
+    { id: "what-was-checked", text: "What was checked", depth: 2 as const },
+    { id: "security-report", text: "Security report", depth: 2 as const },
+    { id: "review", text: "Review", depth: 2 as const },
+    { id: "revalidation", text: "Revalidation", depth: 2 as const },
+    { id: "embed", text: "Embed", depth: 2 as const },
+    { id: "verify", text: "Verify", depth: 2 as const },
+    { id: "limits", text: "Limits", depth: 2 as const },
+  ];
 
   return (
     <ArticleFrame
@@ -55,6 +64,7 @@ export default async function CertificatePage({ params }: { params: Promise<Para
         { href: "/certification", label: "Certification" },
         { label: payload.id },
       ]}
+      toc={certToc}
       structuredData={[
         {
           "@context": "https://schema.org",
@@ -104,17 +114,7 @@ export default async function CertificatePage({ params }: { params: Promise<Para
         </aside>
       }
     >
-      <Contents
-        items={[
-          { id: "what-was-checked", text: "What was checked", depth: 2 },
-          { id: "security-report", text: "Security report", depth: 2 },
-          { id: "review", text: "Review", depth: 2 },
-          { id: "revalidation", text: "Revalidation", depth: 2 },
-          { id: "embed", text: "Embed", depth: 2 },
-          { id: "verify", text: "Verify", depth: 2 },
-          { id: "limits", text: "Limits", depth: 2 },
-        ]}
-      />
+      <Contents items={certToc} mobileOnly />
       <div className="wiki-prose">
         <section id="what-was-checked">
           <h2>What was checked</h2>

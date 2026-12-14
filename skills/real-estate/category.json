@@ -1,0 +1,22 @@
+{
+  "label": "Real Estate",
+  "blurb": "Listing drafts, showing notes, and lease checklists from facts the user supplies. It does not list a property, bind a lease, or move money.",
+  "number": 34,
+  "subshelves": [
+    {
+      "slug": "listings",
+      "label": "Listings",
+      "description": "Listing copy from stated property facts."
+    },
+    {
+      "slug": "showings",
+      "label": "Showings",
+      "description": "A showing plan from availability the user named."
+    },
+    {
+      "slug": "leases",
+      "label": "Leases",
+      "description": "A lease checklist from clauses the user pasted."
+    }
+  ]
+}

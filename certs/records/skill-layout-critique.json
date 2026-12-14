@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1296c5c20c6a320160f6ecce28e6a0ae32f67436ea3995aaed030b493799c2e0",
+  "id": "skill-layout-critique",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "layout-critique"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b825b4fd5ed084a7a21eb367b8f2ad82aea1d09febcd7d8b8bda683b01df1c15",
+  "id": "skill-content-creation",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "content-creation"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e9e09c148258465721ac5d08984e0e9185c7f379f7f139396958228b4cac3eac",
+  "id": "skill-syllabus",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "syllabus"
+  },
+  "tier": "listed"
+}

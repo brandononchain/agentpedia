@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:12ea03b549defa5c83b6c288ac17b09d23069c81edbda5e7b6f78cf376e6fa72",
+  "id": "skill-measurement-log-layout",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "measurement-log-layout"
+  },
+  "tier": "listed"
+}

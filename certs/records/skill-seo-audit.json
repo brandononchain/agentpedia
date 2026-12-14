@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f5460d588d602bebf67ace129de04e9fb3d0f1fd935fe6f450e22533869901b0",
+  "id": "skill-seo-audit",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "seo-audit"
+  },
+  "tier": "listed"
+}
