@@ -6,10 +6,10 @@ export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 export function GET(request: Request) {
-  return withBrain(request, { cache: "name" }, () => {
+  return withBrain(request, { cache: "name" }, async () => {
     const parsed = parseSearchParams(new URL(request.url));
     if (!parsed.ok) return parsed.response;
-    const results = searchEntries({
+    const results = await searchEntries({
       query: parsed.query,
       kind: parsed.kind,
       shelf: parsed.shelf,

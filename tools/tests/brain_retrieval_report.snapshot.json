@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-14T03:34:27.663Z",
+  "cases": 46,
+  "before": {
+    "mode": "bm25",
+    "recallAt5": 1,
+    "mrr": 0.9692028985507247,
+    "hits": 46,
+    "total": 46
+  },
+  "after": {
+    "mode": "hybrid",
+    "recallAt5": 1,
+    "mrr": 0.9782608695652174,
+    "hits": 46,
+    "total": 46
+  }
+}
