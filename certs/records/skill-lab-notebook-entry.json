@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c67edef11a82dbd230b38a48bfc7893394717981c3b60e9534e0715cef8ffcf7",
+  "id": "skill-lab-notebook-entry",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "lab-notebook-entry"
+  },
+  "tier": "listed"
+}

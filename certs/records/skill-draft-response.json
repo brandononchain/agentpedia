@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e98ed766c655b6085530155aec7bca5691a149b64ebd5c65a9d52722dab23f27",
+  "id": "skill-draft-response",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "draft-response"
+  },
+  "tier": "listed"
+}

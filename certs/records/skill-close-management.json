@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b4f8234f101646add66e40ec515b475447d8161f57a32ecfd60c63a7d4bb3666",
+  "id": "skill-close-management",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "close-management"
+  },
+  "tier": "listed"
+}

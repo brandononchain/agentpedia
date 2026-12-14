@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a7f357d2200d40f86304c6736d92925b0042b47d3883c497f05669aa5a3d2c53",
+  "id": "skill-type-pairing-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "type-pairing-note"
+  },
+  "tier": "listed"
+}

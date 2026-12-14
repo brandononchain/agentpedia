@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d50422543957d372b6b71cf41011d2b218da410758b25973f5162db249bc979c",
+  "id": "agent-robotics-bringup",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "robotics-bringup"
+  },
+  "tier": "listed"
+}

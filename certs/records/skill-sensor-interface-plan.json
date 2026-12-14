@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ed041c4053a9dc17643c067d1855fd3542a2df0c4f2ab0fd22d4d9b8e20a4a0f",
+  "id": "skill-sensor-interface-plan",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "sensor-interface-plan"
+  },
+  "tier": "listed"
+}

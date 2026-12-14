@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:cb14f8ce5832aeec28164d5a2aa628427213b805d74f49bbc91d9974b2ba7dc5",
+  "id": "skill-difficulty-curve-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "difficulty-curve-note"
+  },
+  "tier": "listed"
+}

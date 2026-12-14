@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6a61585f68dc101d3c04f1fcf967755e57b2e17952d02b18ced6665a387db06b",
+  "id": "skill-web-design-reviewer",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "web-design-reviewer"
+  },
+  "tier": "listed"
+}

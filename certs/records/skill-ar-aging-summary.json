@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:dfc2597f69c041473348b5315df10e10e09ee839ec49ca1d2ab15f1a77b37f7a",
+  "id": "skill-ar-aging-summary",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "ar-aging-summary"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:73d19bdaf50879b4218948e7b41de133d272a62de90cded291bbe69fe9538d9a",
+  "id": "skill-denial-reason-log",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "denial-reason-log"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:dbf10c862f22553531647a22fb7842dcee7ead49170d473a35c99f2f3884e8aa",
+  "id": "skill-load-path-sketch",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "load-path-sketch"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2f573c450be63a402b70d9b60d69c69c724e4017cf64174f0865dd4fa461abe4",
+  "id": "skill-token-system-outline",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "token-system-outline"
+  },
+  "tier": "listed"
+}

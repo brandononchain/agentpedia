@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:991b68d8e069f7568616d73bb0dcaf0401d26fcf8b4792136d6036ebd3c761f2",
+  "id": "skill-documentation-and-adrs",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "documentation-and-adrs"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:81e38e850be8ff52c279258a1fad81678ed15e42563613c617eb18549a1e11b8",
+  "id": "skill-control-evidence-index",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "control-evidence-index"
+  },
+  "tier": "listed"
+}

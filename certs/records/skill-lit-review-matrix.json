@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:27d47941173b74f3a97db3cdaf933163ef7511441eccd4b03f0d66c1ffe402cd",
+  "id": "skill-lit-review-matrix",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "lit-review-matrix"
+  },
+  "tier": "listed"
+}

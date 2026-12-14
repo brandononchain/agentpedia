@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2a34044235dbc7bcb9b06a1bd61a141911e154ab0ce065d42eebe6f62c4559cb",
+  "id": "skill-programmatic-seo",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "programmatic-seo"
+  },
+  "tier": "listed"
+}

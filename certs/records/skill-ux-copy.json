@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:22cf111a0bc7bbcf92d3415b7c06e79e308c1dfb02ed89da475fd3f0eddef063",
+  "id": "skill-ux-copy",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "ux-copy"
+  },
+  "tier": "listed"
+}

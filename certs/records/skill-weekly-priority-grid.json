@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7ddff42bdd5674bae4e4f57f005850ce4101f474b4c1e1bfe8bd2162d8bdd375",
+  "id": "skill-weekly-priority-grid",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "weekly-priority-grid"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:988519856c8518e59548d0c4c2b6b95054a8c829e7afd4a071d2cdd9c7dead27",
+  "id": "skill-showing-day-plan",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "showing-day-plan"
+  },
+  "tier": "listed"
+}

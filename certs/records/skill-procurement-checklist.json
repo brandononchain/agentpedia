@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a6c8cf5aa73c2b9d1da9db0616ef09eb984c2a82e241a45bc7bbd6ff010d57a6",
+  "id": "skill-procurement-checklist",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "procurement-checklist"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1713a84103e1e30f1c0c3015bb507fa378ef23b0272d1908475c5ae559e8b11f",
+  "id": "skill-plan-payroll",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "plan-payroll"
+  },
+  "tier": "listed"
+}

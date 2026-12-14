@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:355e319d4f083d32f6ab70feeadea7b130fdbba474a35d54baaf47bdc0e832d7",
+  "id": "skill-eligibility-note-from-plan",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "eligibility-note-from-plan"
+  },
+  "tier": "listed"
+}

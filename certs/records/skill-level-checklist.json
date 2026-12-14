@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c24546ef6cf673eaedbfc753125223c63d426486dc964db3c6b09bb6ccff978a",
+  "id": "skill-level-checklist",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "level-checklist"
+  },
+  "tier": "listed"
+}

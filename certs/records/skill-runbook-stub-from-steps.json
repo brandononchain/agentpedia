@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ad8f4a5082aa3532b97307ac22d5fa8822912f39f152700ded6dc85aeaa1ed71",
+  "id": "skill-runbook-stub-from-steps",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "runbook-stub-from-steps"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:112b367efbbb7dcf6a673e328f94f5e462458590e9273d70b094910250e319ba",
+  "id": "skill-pin-mux-map",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "pin-mux-map"
+  },
+  "tier": "listed"
+}

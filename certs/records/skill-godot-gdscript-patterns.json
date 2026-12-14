@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7f657bcbb069d6866509e6ecd57d1024ad84d52e8d7a0e5666790825095d9b9b",
+  "id": "skill-godot-gdscript-patterns",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "godot-gdscript-patterns"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:87eaa789d430dda30955fe9c267eee4563f0051277b395f51e46bf3398c68ef3",
+  "id": "agent-curriculum-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "curriculum-desk"
+  },
+  "tier": "listed"
+}

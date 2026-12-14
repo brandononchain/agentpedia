@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c6d33dfa3ddb49ebb3da9f33b2ff0d222eb95b034060a5a3544e9d551a08b106",
+  "id": "agent-visual-system-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "visual-system-desk"
+  },
+  "tier": "listed"
+}
