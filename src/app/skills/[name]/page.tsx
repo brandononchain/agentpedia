@@ -187,8 +187,7 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
       }
     >
       <AdaptedFrom entry={entry} />
-      <BookToc entry={entry} chapters={chapters} />
-      <p className="quiet">The sections below are this book on one page.</p>
+      <BookToc entry={entry} chapters={chapters} mobileOnly />
       <div id="book-body">
         <MarkdownBody source={body} selfHref={`/skills/${skill.name}`} />
       </div>
