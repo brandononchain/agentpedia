@@ -1244,54 +1244,21 @@ main {
   }
 }
 
+/* Mobile/tablet: hide the side rail. Primary nav lives in the header Menu. */
 .wiki-rail {
-  display: grid;
-  gap: var(--space-3);
-  min-width: 0;
-  max-width: 100%;
-  overflow-x: clip;
-  padding-bottom: var(--space-3);
-  border-bottom: 1px solid var(--rule);
-}
-
-.rail-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-1) var(--space-3);
-  align-items: baseline;
-  min-width: 0;
-  max-width: 100%;
-}
-
-.rail-panel {
-  min-width: 0;
-  max-width: 100%;
-}
-
-.rail-panel-summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3);
-  min-height: 44px;
-  cursor: pointer;
-  list-style: none;
-}
-
-.rail-panel-summary::-webkit-details-marker {
   display: none;
 }
 
-.rail-shelves-list {
-  margin-top: var(--space-2);
-  max-height: 14rem;
-  overflow-x: clip;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  padding-right: var(--space-1);
+.rail-group {
+  display: grid;
+  gap: var(--space-1);
+  margin-bottom: var(--space-4);
+  min-width: 0;
+  max-width: 100%;
 }
 
 .rail-label {
+  margin-bottom: var(--space-1);
   color: var(--muted-ink);
   white-space: nowrap;
 }
@@ -1329,35 +1296,8 @@ main {
     top: 8.25rem;
     max-height: calc(100vh - 9rem);
     overflow: auto;
-    border-bottom: 0;
+    overflow-x: clip;
     padding-bottom: var(--space-2);
-  }
-  .rail-group {
-    display: grid;
-    gap: var(--space-1);
-    margin-bottom: var(--space-4);
-  }
-  .rail-label {
-    margin-bottom: var(--space-1);
-  }
-  .rail-panel {
-    display: block;
-  }
-  .rail-panel-summary {
-    pointer-events: none;
-    min-height: 0;
-    margin-bottom: var(--space-2);
-  }
-  .rail-panel .rail-group,
-  .rail-shelves-list {
-    display: grid;
-    max-height: none;
-    overflow: visible;
-    margin-top: 0;
-  }
-  .rail-panel:not([open]) .rail-group,
-  .rail-panel:not([open]) .rail-shelves-list {
-    display: grid;
   }
 }
 
@@ -2458,6 +2398,27 @@ select.select-field {
   color: var(--ink);
   border-color: var(--ink);
   background: color-mix(in srgb, var(--ink) 8%, var(--surface));
+}
+
+.tier-mark {
+  display: inline;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted-ink);
+  font: inherit;
+  font-size: 0.9em;
+  line-height: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.tier-mark:hover {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
 }
 
 @media (min-width: 960px) {

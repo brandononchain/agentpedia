@@ -5,7 +5,7 @@ export function TierMark({ id, tier, grade }: { id: string; tier: string; grade?
   const base = tierLabel(tier);
   const label = grade ? `${base} · audit ${grade}` : base;
   return (
-    <Link className="tier-chip" href={`/cert/${id}`}>
+    <Link className="tier-mark" href={`/cert/${id}`}>
       {label}
     </Link>
   );
