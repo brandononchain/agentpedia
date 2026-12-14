@@ -1,18 +1,50 @@
 {
-  "generatedAt": "2026-12-14T03:34:27.663Z",
-  "cases": 46,
-  "before": {
-    "mode": "bm25",
-    "recallAt5": 1,
-    "mrr": 0.9692028985507247,
-    "hits": 46,
-    "total": 46
-  },
-  "after": {
-    "mode": "hybrid",
-    "recallAt5": 1,
-    "mrr": 0.9782608695652174,
-    "hits": 46,
-    "total": 46
-  }
+  "generatedAt": "2026-12-14T03:41:36.333Z",
+  "indexVersion": "6abb5ec4589795df3d05bb68b287d33affd2ec2c",
+  "sets": [
+    {
+      "label": "easy",
+      "cases": 46,
+      "before": {
+        "mode": "bm25",
+        "recallAt1": 0.9565217391304348,
+        "recallAt5": 1,
+        "mrr": 0.9746376811594203,
+        "hitsAt1": 44,
+        "hitsAt5": 46,
+        "total": 46
+      },
+      "after": {
+        "mode": "hybrid",
+        "recallAt1": 0.9565217391304348,
+        "recallAt5": 1,
+        "mrr": 0.9782608695652174,
+        "hitsAt1": 44,
+        "hitsAt5": 46,
+        "total": 46
+      }
+    },
+    {
+      "label": "hard-held-out",
+      "cases": 80,
+      "before": {
+        "mode": "bm25",
+        "recallAt1": 0.575,
+        "recallAt5": 0.8125,
+        "mrr": 0.678125,
+        "hitsAt1": 46,
+        "hitsAt5": 65,
+        "total": 80
+      },
+      "after": {
+        "mode": "hybrid",
+        "recallAt1": 0.6625,
+        "recallAt5": 0.8375,
+        "mrr": 0.7447916666666667,
+        "hitsAt1": 53,
+        "hitsAt5": 67,
+        "total": 80
+      }
+    }
+  ]
 }
