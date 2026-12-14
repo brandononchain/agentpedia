@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7f719eeb27b7f81cc5f7527144b6c09444cf1fd16d86408bbc0ac4ae04199708",
+  "id": "skill-hypothesis-operationalize",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "hypothesis-operationalize"
+  },
+  "tier": "listed"
+}

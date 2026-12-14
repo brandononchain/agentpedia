@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:02e6798dbabe478715be8c52caeecb75a7dc1651692331482f7da8779df4a2c1",
+  "id": "skill-listing-copy-from-facts",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "listing-copy-from-facts"
+  },
+  "tier": "listed"
+}

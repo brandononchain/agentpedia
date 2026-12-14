@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:503b635912b51f4c1b373c1ee8c23dd113459960c496885745ba64cd8122a3b0",
+  "id": "skill-edit-pass-clarity",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "edit-pass-clarity"
+  },
+  "tier": "listed"
+}

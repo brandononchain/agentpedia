@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:5ed453ebafb9a43d88c02626efda1ae17a173fec9013da3623bef7b39b0694df",
+  "id": "skill-course-outline-draft",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "course-outline-draft"
+  },
+  "tier": "listed"
+}

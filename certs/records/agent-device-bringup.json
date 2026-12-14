@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bed868b1fba485172ff40fcae3c8d9865adc59c2b7128ca15bae1243da9b7366",
+  "id": "agent-device-bringup",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "device-bringup"
+  },
+  "tier": "listed"
+}

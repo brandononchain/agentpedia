@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:4eb3eef321de207652498edb7d53d56207f09c12056afda1e94a41360e672ee6",
+  "id": "skill-unit-plan-sequence",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "unit-plan-sequence"
+  },
+  "tier": "listed"
+}

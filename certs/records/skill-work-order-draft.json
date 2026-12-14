@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f54d5da150e4f2ad9ffb4f659fb65d826300a1b70acf6ff92810975deebccc23",
+  "id": "skill-work-order-draft",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "work-order-draft"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7dfe8f67ca6baa1203d4ccf48363db7ffc0771dcd474d6eb64fe542e044b2e13",
+  "id": "skill-incident-response",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "incident-response"
+  },
+  "tier": "listed"
+}

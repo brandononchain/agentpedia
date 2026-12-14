@@ -13,6 +13,13 @@ export const metadata: Metadata = siteMeta("/submit", {
   keywords: ["submit a skill", "agent skills", SITE_NAME],
 });
 
+const SUBMIT_TOC = [
+  { id: "person", text: "By hand", depth: 2 as const },
+  { id: "agent", text: "With your agent", depth: 2 as const },
+  { id: "checks", text: "What is checked", depth: 2 as const },
+  { id: "hold", text: "On hold and warning", depth: 2 as const },
+];
+
 export default function SubmitPage() {
   return (
     <ArticleFrame
@@ -24,15 +31,9 @@ export default function SubmitPage() {
         { label: "Submit" },
       ]}
       structuredData={[howToLd(SITE_ORIGIN)]}
+      toc={SUBMIT_TOC}
     >
-      <Contents
-        items={[
-          { id: "person", text: "By hand", depth: 2 },
-          { id: "agent", text: "With your agent", depth: 2 },
-          { id: "checks", text: "What is checked", depth: 2 },
-          { id: "hold", text: "On hold and warning", depth: 2 },
-        ]}
-      />
+      <Contents items={SUBMIT_TOC} mobileOnly />
       <div className="wiki-prose">
         <section id="person">
           <h2>By hand</h2>

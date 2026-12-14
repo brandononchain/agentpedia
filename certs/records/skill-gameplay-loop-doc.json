@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:9db27688a863c3eb33c6bcca3347f3ce9eb90cb9411b8e12aea6a4ca087bd96b",
+  "id": "skill-gameplay-loop-doc",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "gameplay-loop-doc"
+  },
+  "tier": "listed"
+}

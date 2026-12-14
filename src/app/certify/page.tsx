@@ -10,6 +10,12 @@ export const metadata: Metadata = siteMeta("/certify", {
   keywords: ["certification", "submit a skill", SITE_NAME],
 });
 
+const CERTIFY_TOC = [
+  { id: "pull-request", text: "Pull request", depth: 2 as const },
+  { id: "checks", text: "Optional checks", depth: 2 as const },
+  { id: "what-you-get", text: "What you get", depth: 2 as const },
+];
+
 export default function CertifyPage() {
   return (
     <ArticleFrame
@@ -21,14 +27,9 @@ export default function CertifyPage() {
         { href: "/certification", label: "Certification" },
         { label: "Submit" },
       ]}
+      toc={CERTIFY_TOC}
     >
-      <Contents
-        items={[
-          { id: "pull-request", text: "Pull request", depth: 2 },
-          { id: "checks", text: "Optional checks", depth: 2 },
-          { id: "what-you-get", text: "What you get", depth: 2 },
-        ]}
-      />
+      <Contents items={CERTIFY_TOC} mobileOnly />
       <div className="wiki-prose">
         <section id="pull-request">
           <h2>Pull request</h2>

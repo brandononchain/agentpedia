@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:63435dd9b1b0e8667ff638e65e18acd4d5671f9f2962489fc752c5f513c45c8f",
+  "id": "skill-bom-review-from-lines",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "bom-review-from-lines"
+  },
+  "tier": "listed"
+}

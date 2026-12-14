@@ -1,0 +1,22 @@
+{
+  "label": "Electronics",
+  "blurb": "Schematic reviews, bring-up notes, and signal checks for boards and harnesses.",
+  "number": 27,
+  "subshelves": [
+    {
+      "slug": "schematics",
+      "label": "Schematics",
+      "description": "A review of nets, parts, and power paths."
+    },
+    {
+      "slug": "bring-up",
+      "label": "Bring-Up",
+      "description": "First-power checks before firmware work."
+    },
+    {
+      "slug": "signals",
+      "label": "Signals",
+      "description": "Timing and integrity notes from a capture."
+    }
+  ]
+}

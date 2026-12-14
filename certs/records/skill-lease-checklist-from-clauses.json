@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:51a8a6ee696b5a51c67754fa46089aa5d9d02712a2adbcd43978503b844c3320",
+  "id": "skill-lease-checklist-from-clauses",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "lease-checklist-from-clauses"
+  },
+  "tier": "listed"
+}

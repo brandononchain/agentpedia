@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c415f9c33d0e4977b9c5a1b4cba0ca27c154237a1a74b9b489957820c5815c4b",
+  "id": "skill-engine-project-checklist",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "engine-project-checklist"
+  },
+  "tier": "listed"
+}

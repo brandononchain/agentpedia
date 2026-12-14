@@ -14,6 +14,17 @@ export const metadata: Metadata = siteMeta("/certification", {
   keywords: ["Listed", "Verified", "Certified", "agent skills", SITE_NAME],
 });
 
+const CERTIFICATION_TOC = [
+  { id: "tiers", text: "Tiers", depth: 2 as const },
+  { id: "listed", text: "Listed", depth: 2 as const },
+  { id: "verified", text: "Verified", depth: 2 as const },
+  { id: "certified", text: "Certified", depth: 2 as const },
+  { id: "status", text: "Status", depth: 2 as const },
+  { id: "signing", text: "Signing", depth: 2 as const },
+  { id: "counts", text: "This build", depth: 2 as const },
+  { id: "faq", text: "Questions", depth: 2 as const },
+];
+
 export default function CertificationPage() {
   const { stats } = certificates;
   const example = certificates.certificates.find((item) => item.payload.id === "skill-csv-profile");
@@ -26,19 +37,9 @@ export default function CertificationPage() {
         { href: "/", label: "Home" },
         { label: "Certification" },
       ]}
+      toc={CERTIFICATION_TOC}
     >
-      <Contents
-        items={[
-          { id: "tiers", text: "Tiers", depth: 2 },
-          { id: "listed", text: "Listed", depth: 2 },
-          { id: "verified", text: "Verified", depth: 2 },
-          { id: "certified", text: "Certified", depth: 2 },
-          { id: "status", text: "Status", depth: 2 },
-          { id: "signing", text: "Signing", depth: 2 },
-          { id: "counts", text: "This build", depth: 2 },
-          { id: "faq", text: "Questions", depth: 2 },
-        ]}
-      />
+      <Contents items={CERTIFICATION_TOC} mobileOnly />
       <div className="wiki-prose">
         <section id="tiers">
           <h2>Tiers</h2>

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:20288cc1c3c10213f3dfe79dac7593fe8189305e9cb41ee08b176e9ffb744c91",
+  "id": "skill-sla-breach-queue-sort",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "sla-breach-queue-sort"
+  },
+  "tier": "listed"
+}

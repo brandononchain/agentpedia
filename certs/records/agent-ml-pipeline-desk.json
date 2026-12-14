@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:275e98041d35b36bb0117675af5f985cc789ee9f682fded4e5ef52d49e8a9210",
+  "id": "agent-ml-pipeline-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "ml-pipeline-desk"
+  },
+  "tier": "listed"
+}

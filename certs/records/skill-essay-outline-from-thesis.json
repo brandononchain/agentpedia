@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:54d382e96106def338ce7d9dd794c970d9dc4b3026ced60729492d8666f191e1",
+  "id": "skill-essay-outline-from-thesis",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "essay-outline-from-thesis"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0e57df38a1115d34341eee6fbdc7c9f0c1c99e165a47bf400ec621391a05ae4f",
+  "id": "skill-feature-plan-from-columns",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "feature-plan-from-columns"
+  },
+  "tier": "listed"
+}

@@ -313,3 +313,61 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/arpitg1304/robotics-agent-skills/blob/ab403ef170a4d03e6aae318200ede1025cbf1d35/skills/ros2/SKILL.md
 - pylabrobot, Copyright (c) 2025 K-Dense Inc., MIT
   Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/06ce43d059369d7e1d7c3dad9f9df57c120f9368/skills/pylabrobot/SKILL.md
+- seo-audit, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/marketing/skills/seo-audit/SKILL.md
+- content-creation, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/marketing/skills/content-creation/SKILL.md
+- copywriting, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/copywriting/SKILL.md
+- programmatic-seo, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/programmatic-seo/SKILL.md
+- keyword-research, Copyright (c) 2026 Ben Senescu, MIT
+  Source: https://github.com/every-app/open-seo/blob/e00d5d6a1d06842a056f7cb75c858d6cc7c7c6e9/.agents/skills/keyword-research/SKILL.md
+- web-design-reviewer, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/230ca89f0670b8a598e2f7509236498704e4830c/skills/web-design-reviewer/SKILL.md
+- accessibility-review, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/design/skills/accessibility-review/SKILL.md
+- design-critique, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/design/skills/design-critique/SKILL.md
+- ux-copy, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/design/skills/ux-copy/SKILL.md
+- security-audit, Copyright (c) 2025-2026 Cloudflare, Inc., MIT
+  Source: https://github.com/cloudflare/security-audit-skill/blob/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6/skills/security-audit/SKILL.md
+- security-review, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/230ca89f0670b8a598e2f7509236498704e4830c/skills/security-review/SKILL.md
+- threat-model-analyst, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/230ca89f0670b8a598e2f7509236498704e4830c/skills/threat-model-analyst/SKILL.md
+- incident-response, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/engineering/skills/incident-response/SKILL.md
+- postmortem-writing, Copyright (c) 2024 Seth Hobson, MIT
+  Source: https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/incident-response/skills/postmortem-writing/SKILL.md
+- close-management, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/finance/skills/close-management/SKILL.md
+- plan-payroll, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/small-business/skills/plan-payroll/SKILL.md
+- draft-response, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/customer-support/skills/draft-response/SKILL.md
+- kb-article, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/customer-support/skills/kb-article/SKILL.md
+- game-engine, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/230ca89f0670b8a598e2f7509236498704e4830c/skills/game-engine/SKILL.md
+- godot-gdscript-patterns, Copyright (c) 2024 Seth Hobson, MIT
+  Source: https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/game-development/skills/godot-gdscript-patterns/SKILL.md
+- writing-plans, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-plans/SKILL.md
+- writing-for-agents, Copyright (c) 2026 Matt Pocock, MIT
+  Source: https://github.com/mattpocock/skills/blob/dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf/skills/productivity/writing-for-agents/SKILL.md
+- research-synthesis, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/design/skills/research-synthesis/SKILL.md
+- customer-research, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/customer-support/skills/customer-research/SKILL.md
+- documentation-and-adrs, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs/SKILL.md
+- update, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/ac1fedc80c3113d3e2dee55b7c5a17ff887d0c25/productivity/skills/update/SKILL.md
+- syllabus, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/research/syllabus/skills/syllabus/SKILL.md
+- ml-pipeline-workflow, Copyright (c) 2024 Seth Hobson, MIT
+  Source: https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md
+- ai-seo, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/ai-seo/SKILL.md

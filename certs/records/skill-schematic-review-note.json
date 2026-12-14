@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:114cd434160feaa0f457f67a6aa0655998856d771f696ef7c97c966544689e72",
+  "id": "skill-schematic-review-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "schematic-review-note"
+  },
+  "tier": "listed"
+}

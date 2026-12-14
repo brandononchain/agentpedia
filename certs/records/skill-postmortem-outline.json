@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d676ae75f08621fc89d3ec7cc5b39c132288217653778fc36ab69f9982198bc6",
+  "id": "skill-postmortem-outline",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "postmortem-outline"
+  },
+  "tier": "listed"
+}

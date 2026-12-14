@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6a02a1edd1ead5633a0d3bba16bfde3f1868fa7df65a25f85cf92106dd5a4c12",
+  "id": "skill-design-critique",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "design-critique"
+  },
+  "tier": "listed"
+}

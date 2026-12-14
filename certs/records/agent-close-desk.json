@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:5ba56bd53193a0968beb4e513e24ff824aa595ec2a34c54cf88deecb2decbd12",
+  "id": "agent-close-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "close-desk"
+  },
+  "tier": "listed"
+}

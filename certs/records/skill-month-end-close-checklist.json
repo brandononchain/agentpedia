@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:df5327709163ea0489972173b003acac44d6f24dec424f70b933ad1e0767e79a",
+  "id": "skill-month-end-close-checklist",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "month-end-close-checklist"
+  },
+  "tier": "listed"
+}

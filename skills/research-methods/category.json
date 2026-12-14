@@ -1,0 +1,22 @@
+{
+  "label": "Research Methods",
+  "blurb": "Study plans, lit-review matrices, and protocol notes from questions and sources the user supplies. Uncited claims stay out.",
+  "number": 42,
+  "subshelves": [
+    {
+      "slug": "study-plans",
+      "label": "Study Plans",
+      "description": "A study plan from a stated question and constraints."
+    },
+    {
+      "slug": "lit-reviews",
+      "label": "Lit Reviews",
+      "description": "A matrix from papers the user already has."
+    },
+    {
+      "slug": "protocols",
+      "label": "Protocols",
+      "description": "A method protocol from stated steps and measures."
+    }
+  ]
+}
