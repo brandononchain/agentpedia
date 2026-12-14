@@ -533,56 +533,101 @@ main {
 
 .site-foot {
   margin-top: var(--space-16);
-  border-top: 3px double var(--ink);
+  border-top: 1px solid var(--rule);
 }
 
 .site-foot-inner {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--space-8) var(--space-6);
+  gap: var(--space-5);
   padding: var(--space-8) 0 var(--space-10);
+  min-width: 0;
 }
 
-@media (min-width: 720px) {
-  .site-foot-inner {
-    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr);
-  }
-}
-
-.site-foot a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 var(--space-1);
-  border-radius: var(--r-xs);
-  color: var(--accent-ink);
-  transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
-}
-
-.site-foot a:hover {
-  background: color-mix(in srgb, var(--accent-ink) 8%, transparent);
-}
-
-.site-foot-inner > div > p:not(.foot-name):not(.foot-note) {
-  margin-bottom: var(--space-1);
-  font-weight: 700;
-  letter-spacing: -0.01em;
-}
-
-.site-foot li {
+.foot-brand {
+  display: grid;
+  gap: var(--space-1);
   margin: 0;
-}
-
-.site-foot p,
-.site-foot li {
-  font-size: 0.95rem;
-  line-height: 1.55;
+  min-width: 0;
 }
 
 .foot-name {
   font-family: var(--font-serif);
-  font-size: 1.4rem;
+  font-size: 1.25rem;
+  font-weight: 600;
   letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.foot-tagline {
+  max-width: 36ch;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.foot-nav {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.foot-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.foot-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--space-2);
+  border-radius: var(--r-xs);
+  color: var(--accent-ink);
+  font-size: 0.95rem;
+  line-height: 1.4;
+  text-decoration: none;
+  transition: color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+}
+
+.foot-links a:hover {
+  background: color-mix(in srgb, var(--accent-ink) 8%, transparent);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.foot-legal {
+  margin: 0;
+  max-width: 48rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.foot-legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding-inline: var(--space-1);
+  border-radius: var(--r-xs);
+  color: var(--accent-ink);
+  text-underline-offset: 0.16em;
+}
+
+@media (min-width: 720px) {
+  .site-foot-inner {
+    gap: var(--space-4);
+  }
+  .foot-brand {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: baseline;
+    gap: var(--space-3);
+  }
+  .foot-tagline {
+    max-width: none;
+  }
 }
 
 .portal {
@@ -2334,10 +2379,6 @@ select.select-field {
   margin-top: var(--space-4);
 }
 
-.foot-note {
-  margin-top: 0.35rem;
-  max-width: 36rem;
-}
 
 .field::placeholder {
   color: var(--muted-ink);
