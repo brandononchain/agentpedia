@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleFrame } from "@/components/article-frame";
+import { DataTable } from "@/components/data-table";
 import { ThemeSelect } from "@/components/theme-select";
 import { catalog } from "@/lib/catalog";
 import { auditStatusLabel } from "@/lib/audit";
@@ -143,32 +144,24 @@ export default async function SecurityPage({
         {filtered.length === 0 ? (
           <p>No entries match these filters.</p>
         ) : (
-          <div className="table-scroll" tabIndex={0}>
-            <table>
-              <thead>
-                <tr>
-                  <th>Entry</th>
-                  <th>Shelf</th>
-                  <th>Grade</th>
-                  <th>Score</th>
-                  <th>Status</th>
-                </tr>
-              </thead>
-              <tbody>
-                {filtered.map((row) => (
-                  <tr key={row.key}>
-                    <td>
-                      <Link href={row.href}>{row.title}</Link>
-                    </td>
-                    <td>{row.shelf}</td>
-                    <td>{row.grade}</td>
-                    <td>{row.score}</td>
-                    <td>{row.label}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <DataTable
+            caption="Security audit leaderboard"
+            columns={[
+              { key: "entry", header: "Entry" },
+              { key: "shelf", header: "Shelf" },
+              { key: "grade", header: "Grade" },
+              { key: "score", header: "Score", align: "num" },
+              { key: "status", header: "Status" },
+            ]}
+            rows={filtered.map((row) => ({
+              id: row.key,
+              entry: <Link href={row.href}>{row.title}</Link>,
+              shelf: row.shelf,
+              grade: row.grade,
+              score: row.score,
+              status: row.label,
+            }))}
+          />
         )}
       </div>
     </ArticleFrame>

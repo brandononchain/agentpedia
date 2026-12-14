@@ -106,6 +106,7 @@ const TERMS = [
 ];
 
 export default function GlossaryPage() {
+  const toc = TERMS.map((term) => ({ id: term.id, text: term.term, depth: 2 as const }));
   return (
     <ArticleFrame
       title="Glossary"
@@ -116,8 +117,9 @@ export default function GlossaryPage() {
         { label: "Glossary" },
       ]}
       structuredData={[definedTermSetLd(SITE_ORIGIN)]}
+      toc={toc}
     >
-      <Contents items={TERMS.map((term) => ({ id: term.id, text: term.term, depth: 2 as const }))} />
+      <Contents items={toc} mobileOnly />
       <dl className="glossary">
         {TERMS.map((term) => (
           <div key={term.id}>

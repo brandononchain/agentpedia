@@ -52,24 +52,35 @@ export function AdaptedFrom({ entry }: { entry: BookEntry }) {
   );
 }
 
-export function BookToc({ entry, chapters }: { entry: BookEntry; chapters: Chapter[] }) {
+export function BookToc({
+  entry,
+  chapters,
+  mobileOnly = false,
+}: {
+  entry: BookEntry;
+  chapters: Chapter[];
+  /** Hide the chapter list on desktop when a page TOC rail is present. */
+  mobileOnly?: boolean;
+}) {
   const base = bookBase(entry);
   return (
-    <nav className="book-toc" aria-label="Table of contents">
-      <h2 className="section-title">Contents</h2>
-      <ol>
-        {chapters.map((chapter) => (
-          <li key={chapter.slug}>
-            <Link href={`${base}/ch/${chapter.slug}`}>
-              <span className="quiet">{chapter.number}.</span> {chapter.title}
-            </Link>
-          </li>
-        ))}
-      </ol>
-      <p>
+    <div className="book-toc-block">
+      <nav className={mobileOnly ? "book-toc is-mobile-only" : "book-toc"} aria-label="Table of contents">
+        <h2 className="section-title">Contents</h2>
+        <ol>
+          {chapters.map((chapter) => (
+            <li key={chapter.slug}>
+              <Link href={`${base}/ch/${chapter.slug}`}>
+                <span className="quiet">{chapter.number}.</span> {chapter.title}
+              </Link>
+            </li>
+          ))}
+        </ol>
+      </nav>
+      <p className="book-read-link">
         <Link href={`${base}/read`}>Read as one page</Link>
       </p>
-    </nav>
+    </div>
   );
 }
 

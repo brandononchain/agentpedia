@@ -2,6 +2,7 @@ import type { Components } from "react-markdown";
 import type { ReactNode } from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
+import { TableScroll } from "@/components/table-scroll";
 import { headingId, linkCatalogTerms } from "@/lib/wiki";
 
 function plainText(node: ReactNode): string {
@@ -31,9 +32,9 @@ export function MarkdownBody({ source, selfHref }: { source: string; selfHref?: 
     h3: ({ children }) => <h3 id={headingId(plainText(children), seen)}>{children}</h3>,
     pre: ({ children }) => <pre tabIndex={0}>{children}</pre>,
     table: ({ children }) => (
-      <div className="table-scroll" tabIndex={0}>
+      <TableScroll>
         <table>{children}</table>
-      </div>
+      </TableScroll>
     ),
   };
 
