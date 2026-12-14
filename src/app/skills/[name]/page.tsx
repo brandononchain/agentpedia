@@ -105,11 +105,17 @@ export default async function SkillPage({ params }: { params: Promise<Params> })
           <dl>
             <dt>Call number</dt>
             <dd>{skill.callNumber}</dd>
+            {skill.domain && skill.domainLabel ? (
+              <>
+                <dt>Domain</dt>
+                <dd>
+                  <Link href={`/domain/${skill.domain}`}>{skill.domainLabel}</Link>
+                </dd>
+              </>
+            ) : null}
             <dt>Shelf</dt>
             <dd>
-              <Link href={`/category/${skill.category}`}>
-                {skill.shelfNumber} {skill.categoryLabel}
-              </Link>
+              <Link href={`/category/${skill.category}`}>{skill.categoryLabel}</Link>
             </dd>
             <dt>Sub-shelf</dt>
             <dd>

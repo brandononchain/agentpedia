@@ -8,7 +8,7 @@ import { catalog } from "@/lib/catalog";
 import { metaDescription } from "@/lib/seo";
 import { absoluteUrl, siteMeta } from "@/lib/site";
 import { collectionPageLd } from "@/lib/structured";
-import { alphabet, firstSentence, groupByLetter } from "@/lib/wiki";
+import { firstSentence } from "@/lib/wiki";
 
 type Params = { id: string };
 
@@ -27,12 +27,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title: category.label,
     description: metaDescription(
       occupied
-        ? `Shelf ${category.number}. ${category.blurb} ${category.count} ${category.count === 1 ? "skill" : "skills"}.`
-        : `Shelf ${category.number}. ${category.blurb} This shelf is being written.`,
+        ? `${category.blurb} ${category.count} ${category.count === 1 ? "skill" : "skills"}.`
+        : `${category.blurb} This shelf is being written.`,
     ),
     keywords: [category.label, "agent skills", "shelf"],
     image: `/category/${category.id}/opengraph-image`,
-    imageAlt: `Shelf ${category.number}, ${category.label}. ${occupied ? `${category.count} skills.` : "Being written."}`,
+    imageAlt: `${category.label} shelf. ${occupied ? `${category.count} skills.` : "Being written."}`,
     noindex: !occupied,
   });
 }
@@ -43,28 +43,32 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
   if (!category) notFound();
 
   const skills = catalog.skills.filter((skill) => skill.category === category.id);
-  const groups = groupByLetter(skills, (skill) => skill.title);
-  const present = new Set(groups.map(([letter]) => letter));
+  const agents = catalog.agents.filter((agent) => agent.category === category.id);
+  const occupied = category.count + category.agentCount > 0;
+
+  const crumbs = [
+    { href: "/", label: "Home" },
+    ...(category.domain && category.domainLabel
+      ? [{ href: `/domain/${category.domain}`, label: category.domainLabel }]
+      : [{ href: "/#domains", label: "Domains" }]),
+    { label: category.label },
+  ];
 
   return (
     <ArticleFrame
       current={`/category/${category.id}`}
-      mark={`Shelf ${category.number}`}
+      mark={category.domainLabel ? `Shelf · ${category.domainLabel}` : "Shelf"}
       title={category.label}
       lede={
         <>
           {category.blurb}{" "}
-          {category.count + category.agentCount === 0
-            ? "This shelf is being written."
-            : `${category.count} ${category.count === 1 ? "skill" : "skills"}, listed by title.`}
+          {occupied
+            ? `${category.count} ${category.count === 1 ? "skill" : "skills"}, grouped by sub-shelf.`
+            : "This shelf is being written."}
         </>
       }
       path={`/category/${category.id}`}
-      crumbs={[
-        { href: "/", label: "Home" },
-        { href: "/#shelves", label: "Shelves" },
-        { label: category.label },
-      ]}
+      crumbs={crumbs}
       structuredData={[
         collectionPageLd({
           name: category.label,
@@ -77,62 +81,50 @@ export default async function CategoryPage({ params }: { params: Promise<Params>
         }),
       ]}
     >
-      <ul className="subshelf-list">
-        {category.subshelves.map((subshelf) => {
-          const count = subshelf.skills + subshelf.agents;
-          const callNumber = `${category.number}.${subshelf.number}`;
-          return (
-            <li key={subshelf.slug}>
-              <Link href={`/category/${category.id}/${subshelf.slug}`}>
-                <span className="quiet">{callNumber}</span>
-                <span>
-                  {subshelf.label}
-                  <span className="quiet"> — {count === 0 ? "Being written" : subshelf.description}</span>
-                </span>
-              </Link>
-            </li>
-          );
-        })}
-      </ul>
-      {skills.length === 0 ? (
+      {skills.length === 0 && agents.length === 0 ? (
         <p className="empty-note">This shelf is being written. Its sub-shelves are reserved.</p>
       ) : (
-        <>
-          <nav className="letter-jump" aria-label="Letters">
-            {alphabet().map((letter) =>
-              present.has(letter) ? (
-                <a key={letter} href={`#letter-${letter}`}>
-                  {letter}
-                </a>
-              ) : (
-                <span key={letter}>{letter}</span>
-              ),
-            )}
-          </nav>
-          {groups.map(([letter, items]) => (
-            <section key={letter} className="letter-block" id={`letter-${letter}`}>
-              <h2>{letter}</h2>
-              <ul className="letter-list">
-                {items.map((skill) => (
-                  <li key={skill.name}>
-                    <Link href={`/skills/${skill.name}`}>{skill.title}</Link>
-                    {certificateFor("skill", skill.name) ? (
-                      <>
-                        <span className="quiet"> · </span>
-                        <TierMark
-                          id={certificateFor("skill", skill.name)!.payload.id}
-                          tier={certificateFor("skill", skill.name)!.payload.displayTier}
-                          grade={skill.audit?.grade}
-                        />
-                      </>
-                    ) : null}
-                    <span className="quiet"> — {firstSentence(skill.description)}</span>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
-        </>
+        <div className="shelf-sections">
+          {category.subshelves.map((subshelf) => {
+            const sectionSkills = skills.filter((skill) => skill.subshelf === subshelf.slug);
+            const sectionAgents = agents.filter((agent) => agent.subshelf === subshelf.slug);
+            if (sectionSkills.length + sectionAgents.length === 0) return null;
+            return (
+              <section key={subshelf.slug} className="shelf-section" id={subshelf.slug}>
+                <div className="shelf-section-head">
+                  <h2 className="shelf-section-title">
+                    <Link href={`/category/${category.id}/${subshelf.slug}`}>{subshelf.label}</Link>
+                  </h2>
+                  <p className="quiet">{subshelf.description}</p>
+                </div>
+                <ul className="letter-list">
+                  {sectionSkills.map((skill) => (
+                    <li key={skill.name}>
+                      <Link href={`/skills/${skill.name}`}>{skill.title}</Link>
+                      {certificateFor("skill", skill.name) ? (
+                        <>
+                          <span className="quiet"> · </span>
+                          <TierMark
+                            id={certificateFor("skill", skill.name)!.payload.id}
+                            tier={certificateFor("skill", skill.name)!.payload.displayTier}
+                            grade={skill.audit?.grade}
+                          />
+                        </>
+                      ) : null}
+                      <span className="quiet"> — {firstSentence(skill.description)}</span>
+                    </li>
+                  ))}
+                  {sectionAgents.map((agent) => (
+                    <li key={agent.name}>
+                      <Link href={`/agents/${agent.name}`}>{agent.name}</Link>
+                      <span className="quiet"> · Agent — {firstSentence(agent.description)}</span>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
       )}
     </ArticleFrame>
   );

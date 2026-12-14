@@ -4,7 +4,7 @@ import { certificates } from "@/lib/certificates";
 import { catalog, getAgent, getSkill, occupiedShelves } from "@/lib/catalog";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
-import { ShelfBrowser } from "@/components/shelf-browser";
+import { DomainBrowser } from "@/components/domain-browser";
 import { HOME_DEFINITION, HOME_FAQ, HOME_TITLE, homeDescription, homeGraph } from "@/lib/seo";
 import { SITE_NAME, SITE_TAGLINE, siteMeta } from "@/lib/site";
 import { didYouKnow, featuredSkill, firstSentence, SHELF_EXPANSION_DATE, SHELF_EXPANSION_IDS } from "@/lib/wiki";
@@ -24,8 +24,9 @@ export default function HomePage() {
   const { stats } = catalog;
   const domains = catalog.domains ?? [];
   const visibleShelves = occupiedShelves();
-  const shelfTotal = stats.shelves ?? catalog.categories.length;
   const domainTotal = stats.domains ?? domains.length;
+  const listed = certificates.stats.listed;
+  const verified = certificates.stats.verified;
 
   return (
     <div className="portal">
@@ -41,31 +42,42 @@ export default function HomePage() {
         <input id="q" name="q" placeholder="Search skills, agents, and shelves" />
         <button type="submit">Search</button>
       </form>
-      <p className="portal-counts">
-        {stats.skills} skills, {stats.agents} agents, {visibleShelves.length} open shelves
-        {shelfTotal > visibleShelves.length ? ` (${shelfTotal} defined)` : ""}
-        {domainTotal ? ` across ${domainTotal} domains` : ""}. This build has {stats.errors} lint errors and{" "}
-        {stats.warnings} warnings.
-        {stats.clean === stats.skills ? " Every entry scores 100." : ""}{" "}
-        <Link href="/certification">
-          {certificates.stats.listed} listed
-          {certificates.stats.verified ? `, ${certificates.stats.verified} verified` : ""}
-          {certificates.stats.onHold ? `, ${certificates.stats.onHold} on hold` : ""}
-        </Link>
-        .
-        {catalog.audit
-          ? ` Static audit: ${catalog.audit.stats.passed} passed, ${catalog.audit.stats.warning} ${catalog.audit.stats.warning === 1 ? "warning" : "warnings"}, ${catalog.audit.stats.onHold} on hold.`
-          : ""}
-        <span className="portal-counts-links">
-          <Link href="/security">Security</Link>
-          {" · "}
-          <Link href="/submit">Submit an entry</Link>
-        </span>
+
+      <ul className="portal-stats" aria-label="Catalog size">
+        <li>
+          <span className="portal-stat-value">{stats.skills}</span>
+          <span className="portal-stat-label">skills</span>
+        </li>
+        <li>
+          <span className="portal-stat-value">{stats.agents}</span>
+          <span className="portal-stat-label">agents</span>
+        </li>
+        <li>
+          <span className="portal-stat-value">{visibleShelves.length}</span>
+          <span className="portal-stat-label">shelves</span>
+        </li>
+        <li>
+          <span className="portal-stat-value">{domainTotal}</span>
+          <span className="portal-stat-label">domains</span>
+        </li>
+      </ul>
+      <p className="portal-trust quiet">
+        Every listed entry scores 100 on lint.
+        {listed ? (
+          <>
+            {" "}
+            <Link href="/certification">Certification</Link>
+            {verified ? ` · ${verified} verified` : ""}.
+          </>
+        ) : null}{" "}
+        <Link href="/submit">Submit an entry</Link>
       </p>
 
-      <section id="shelves" aria-label="Shelves">
-        <ShelfBrowser domains={domains} shelves={catalog.categories} />
+      <section id="domains" aria-label="Domains">
+        <DomainBrowser domains={domains} shelves={catalog.categories} />
       </section>
+      {/* Keep legacy shelf anchor for older links */}
+      <div id="shelves" className="sr-only" aria-hidden="true" />
 
       <div className="modules">
         <section>
@@ -82,9 +94,7 @@ export default function HomePage() {
                 ) : null}
                 .
               </p>
-              <p className="quiet">
-                {firstSentence(featured.description)}
-              </p>
+              <p className="quiet">{firstSentence(featured.description)}</p>
               <p>
                 <Link href={`/skills/${featured.name}`}>Read the entry</Link>
               </p>

@@ -27,6 +27,8 @@ export type BookEntry = {
   shelfNumber: number;
   category: string;
   categoryLabel: string;
+  domain?: string;
+  domainLabel?: string;
   subshelf: string;
   subshelfLabel: string;
   audit: AuditView | null;
@@ -65,6 +67,8 @@ export function skillBook(skill: Skill): BookEntry {
     shelfNumber: skill.shelfNumber,
     category: skill.category,
     categoryLabel: skill.categoryLabel,
+    domain: skill.domain,
+    domainLabel: skill.domainLabel,
     subshelf: skill.subshelf,
     subshelfLabel: skill.subshelfLabel,
     audit: skill.audit ?? null,
@@ -86,6 +90,8 @@ export function agentBook(agent: Agent): BookEntry {
     shelfNumber: agent.shelfNumber,
     category: agent.category,
     categoryLabel: agent.categoryLabel,
+    domain: agent.domain,
+    domainLabel: agent.domainLabel,
     subshelf: agent.subshelf,
     subshelfLabel: agent.subshelfLabel,
     audit: agent.audit ?? null,
@@ -98,16 +104,14 @@ export function bookBase(entry: BookEntry) {
 }
 
 export function bookCrumbs(entry: BookEntry, tail?: { label: string }): Crumb[] {
-  const crumbs: Crumb[] = [
-    { href: "/", label: "Home" },
-    { href: "/#shelves", label: "Shelves" },
-    { href: `/category/${entry.category}`, label: `${entry.shelfNumber} ${entry.categoryLabel}` },
-    {
-      href: `/category/${entry.category}/${entry.subshelf}`,
-      label: `${entry.callNumber} ${entry.subshelfLabel}`,
-    },
+  const crumbs: Crumb[] = [{ href: "/", label: "Home" }];
+  if (entry.domain && entry.domainLabel) {
+    crumbs.push({ href: `/domain/${entry.domain}`, label: entry.domainLabel });
+  }
+  crumbs.push(
+    { href: `/category/${entry.category}`, label: entry.categoryLabel },
     { href: tail ? bookBase(entry) : undefined, label: entry.title },
-  ];
+  );
   if (tail) crumbs.push({ label: tail.label });
   return crumbs;
 }

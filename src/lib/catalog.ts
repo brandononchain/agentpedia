@@ -251,6 +251,10 @@ export function shelvesForDomain(domainSlug: string) {
   return catalog.categories.filter((category) => category.domain === domainSlug);
 }
 
+export function getDomain(slug: string) {
+  return (catalog.domains ?? []).find((domain) => domain.slug === slug);
+}
+
 export function getSkill(name: string) {
   return catalog.skills.find((skill) => skill.name === name);
 }
