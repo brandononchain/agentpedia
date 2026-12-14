@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:961a13766de024a1af46a3e871e6e4757689573b8374871a982bf5f29efcc31e",
+  "id": "skill-gtm-motions",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-motions"
+  },
+  "tier": "listed"
+}

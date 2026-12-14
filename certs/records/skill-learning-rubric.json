@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:462f95cf961aeaafcba2017709e590a622d55323f6e37859c6a8ec46efa8e0ab",
+  "id": "skill-learning-rubric",
+  "issuedAt": "2026-12-11",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "87673d8b181e18d136fadc4ff3d5e103897c4a6e",
+  "subject": {
+    "kind": "skill",
+    "name": "learning-rubric"
+  },
+  "tier": "listed"
+}
