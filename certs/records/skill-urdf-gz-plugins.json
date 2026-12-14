@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:56e90e0bf5fd2160ca815319ecf99794560ed52d7627ec4fdcc569ca0f050cb9",
+  "id": "skill-urdf-gz-plugins",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "urdf-gz-plugins"
+  },
+  "tier": "listed"
+}

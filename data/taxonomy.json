@@ -1,0 +1,981 @@
+{
+  "version": 1,
+  "description": "Hierarchical Agentpedia taxonomy: domain > shelf > sub-shelf. Adding a shelf is a data entry here; skills live under skills/<shelf-slug>/.",
+  "domains": [
+    {
+      "slug": "software-agents",
+      "label": "Software & Agents",
+      "description": "Authoring, operating, and shipping software with agents: skills, evals, tooling, cloud, security, data pipelines, research, docs, and frontend craft.",
+      "number": 1,
+      "shelves": [
+        "skill-authoring",
+        "agent-ops",
+        "dev-tools",
+        "devops-cloud",
+        "security-compliance",
+        "data-engineering",
+        "web-research",
+        "docs-writing",
+        "design-frontend"
+      ]
+    },
+    {
+      "slug": "business",
+      "label": "Business",
+      "description": "Markets, money, contracts, go-to-market, support, product, and people work that agents can prepare without moving funds or signing.",
+      "number": 2,
+      "shelves": [
+        "trading",
+        "crypto-onchain",
+        "finance-ops",
+        "legal-contracts",
+        "sales-gtm",
+        "marketing",
+        "customer-support",
+        "product",
+        "people",
+        "data-analysis"
+      ]
+    },
+    {
+      "slug": "science-engineering",
+      "label": "Science & Engineering",
+      "description": "Scientific method, lab notes, measurement, and engineering analysis beyond application software.",
+      "number": 3,
+      "shelves": [
+        "lab-methods",
+        "materials-mech",
+        "electronics"
+      ]
+    },
+    {
+      "slug": "physical-world",
+      "label": "Physical World & Robotics",
+      "description": "Robots, sensors, actuators, and the physical systems agents help design, simulate, and operate safely.",
+      "number": 4,
+      "shelves": [
+        "robotics",
+        "agriculture",
+        "built-environment"
+      ]
+    },
+    {
+      "slug": "creative",
+      "label": "Creative",
+      "description": "Scripts, captions, cuts, art direction, and other media craft.",
+      "number": 5,
+      "shelves": [
+        "media-content",
+        "visual-design"
+      ]
+    },
+    {
+      "slug": "life-health",
+      "label": "Life & Health",
+      "description": "Personal planning, home, travel, devices, and day-to-day health notes that stay advisory.",
+      "number": 6,
+      "shelves": [
+        "personal-life",
+        "productivity",
+        "clinical-notes"
+      ]
+    },
+    {
+      "slug": "education",
+      "label": "Education",
+      "description": "Lessons, practice, and assessment for learners and teachers.",
+      "number": 7,
+      "shelves": [
+        "education",
+        "curriculum"
+      ]
+    }
+  ],
+  "shelves": [
+    {
+      "slug": "skill-authoring",
+      "label": "Skill Authoring",
+      "blurb": "Write a skill, review one, and bundle skills into an agent.",
+      "number": 1,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "writing",
+          "label": "Writing",
+          "description": "Drafts a skill from a job the user describes."
+        },
+        {
+          "slug": "review",
+          "label": "Review",
+          "description": "Reads a skill for gaps before it is published."
+        },
+        {
+          "slug": "bundles",
+          "label": "Bundles",
+          "description": "Groups skills into an agent for one job."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "agent-ops",
+      "label": "Agent Ops & Evals",
+      "blurb": "Plans an evaluation, reads a trace when another agent misbehaves, lays benchmark numbers into a table, and reviews an MCP connector before install. It tests other agents. It does not raise a score the run did not produce, and it does not declare a model the winner from a single example.",
+      "number": 2,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "evaluation",
+          "label": "Evaluation",
+          "description": "Plans cases and lays measured scores into a table."
+        },
+        {
+          "slug": "traces",
+          "label": "Traces",
+          "description": "Reads a trace when another agent misbehaves."
+        },
+        {
+          "slug": "connectors",
+          "label": "Connectors",
+          "description": "Reviews an MCP connector before install."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "dev-tools",
+      "label": "Dev Tools",
+      "blurb": "Commit messages, a Conventional Commits check, a SemVer bump, changelogs, review notes, CODEOWNERS matches, tests, agent guides, and the risk in a diff.",
+      "number": 3,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "git",
+          "label": "Git",
+          "description": "Commit messages, a Conventional Commits check, a SemVer bump, and changelogs from the branch."
+        },
+        {
+          "slug": "review",
+          "label": "Review",
+          "description": "Notes on a diff, the risk inside it, and the last CODEOWNERS match for a path."
+        },
+        {
+          "slug": "tests",
+          "label": "Tests",
+          "description": "Finds cases the current tests do not cover."
+        },
+        {
+          "slug": "incidents",
+          "label": "Incidents",
+          "description": "Turns a timeline into a note someone can follow."
+        },
+        {
+          "slug": "migrations",
+          "label": "Migrations",
+          "description": "Checks a migration before it runs."
+        },
+        {
+          "slug": "dependencies",
+          "label": "Dependencies",
+          "description": "Reads a lockfile change for what it pulls in."
+        },
+        {
+          "slug": "guides",
+          "label": "Guides",
+          "description": "Writes the agent guide a repository should carry."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "devops-cloud",
+      "label": "DevOps & Cloud",
+      "blurb": "Deploy plans, CI logs, change windows, GitHub Actions refs and token scopes, and the user and health check written in a Dockerfile. Nothing here deploys, rolls back, or opens a cloud console.",
+      "number": 4,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "deploys",
+          "label": "Deploys",
+          "description": "Readiness notes, change windows, and the last USER and HEALTHCHECK in a Dockerfile. Nothing here deploys."
+        },
+        {
+          "slug": "ci",
+          "label": "CI",
+          "description": "The first failing log line, the ref on each uses value, and the GITHUB_TOKEN permissions a workflow file sets."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "security-compliance",
+      "label": "Security & Compliance",
+      "blurb": "A shelf for reading a change before it ships: secrets in text the user supplies, untrusted instructions hidden in a prompt or a tool result, and the evidence a control asks for. Dependency-audit notes already live on Dev Tools; this shelf files that output when a control needs it. Nothing here is a penetration test or a certification.",
+      "number": 5,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "secrets",
+          "label": "Secrets",
+          "description": "Reports kinds and line numbers. It does not store the secret."
+        },
+        {
+          "slug": "prompts",
+          "label": "Prompts",
+          "description": "Stops when untrusted text tries to change the job."
+        },
+        {
+          "slug": "evidence",
+          "label": "Evidence",
+          "description": "Indexes documents a control asks for. A gap stays a gap."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "data-engineering",
+      "label": "Data Engineering",
+      "blurb": "Maps columns, plans an incremental load, checks freshness from an export, reads a query for how much it scans, and plans a schema change as expand-then-contract or as a type-2 snapshot. A plain-language reading of SQL still lives on Data & Analysis. This shelf is the pipeline around the query.",
+      "number": 6,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "contracts",
+          "label": "Contracts",
+          "description": "Maps source columns onto a warehouse table, and plans how an incremental load merges."
+        },
+        {
+          "slug": "schema",
+          "label": "Schema",
+          "description": "Plans a change as expand then contract, or as a type-2 snapshot."
+        },
+        {
+          "slug": "warehouses",
+          "label": "Warehouses",
+          "description": "Reads how much a query scans, and checks freshness from an export."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "data-analysis",
+      "label": "Data & Analysis",
+      "blurb": "CSV profiles, numeric summaries, time-series gaps, funnel counts, plain-language SQL, metric specs, and experiment logs.",
+      "number": 7,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "profiles",
+          "label": "Profiles",
+          "description": "Describes a CSV, summarizes one numeric column, and lists gaps in a regular series."
+        },
+        {
+          "slug": "metrics",
+          "label": "Metrics",
+          "description": "Writes a metric spec and counts an ordered funnel from rows the user supplies."
+        },
+        {
+          "slug": "queries",
+          "label": "Queries",
+          "description": "Explains SQL in plain language."
+        },
+        {
+          "slug": "experiments",
+          "label": "Experiments",
+          "description": "Logs an experiment from the numbers on hand."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "web-research",
+      "label": "Web Research",
+      "blurb": "Source-backed briefs, citation checks, and competitor snapshots.",
+      "number": 8,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "briefs",
+          "label": "Briefs",
+          "description": "A source-backed brief. Uncited claims stay out."
+        },
+        {
+          "slug": "citations",
+          "label": "Citations",
+          "description": "Checks that a citation points at the source."
+        },
+        {
+          "slug": "competitors",
+          "label": "Competitors",
+          "description": "A snapshot from pages the user supplies."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "docs-writing",
+      "label": "Docs & Writing",
+      "blurb": "READMEs, decision records, API docs, and release notes.",
+      "number": 9,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "repository",
+          "label": "Repository",
+          "description": "READMEs and API stubs from the code in front of you."
+        },
+        {
+          "slug": "decisions",
+          "label": "Decisions",
+          "description": "An architecture decision record from the choice just made."
+        },
+        {
+          "slug": "releases",
+          "label": "Releases",
+          "description": "Release notes from the changes the user lists."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "design-frontend",
+      "label": "Design & Frontend",
+      "blurb": "Reviews an interface the user describes, checks it against the four accessibility principles, and turns a pasted frame into a component spec with the tokens they named. It does not invent a brand, and it does not claim a contrast ratio it did not calculate from colors the user supplied.",
+      "number": 10,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "review",
+          "label": "Review",
+          "description": "Notes on an interface the user describes."
+        },
+        {
+          "slug": "accessibility",
+          "label": "Accessibility",
+          "description": "Checks the four principles against supplied colors and names."
+        },
+        {
+          "slug": "specs",
+          "label": "Specs",
+          "description": "Turns a pasted frame into a component spec."
+        }
+      ],
+      "domain": "software-agents"
+    },
+    {
+      "slug": "trading",
+      "label": "Trading & Markets",
+      "blurb": "Trade journals, position size, session briefs, plans, and event blackouts.",
+      "number": 11,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "risk",
+          "label": "Risk",
+          "description": "Size, event blackouts, and the rules a plan must pass."
+        },
+        {
+          "slug": "execution",
+          "label": "Execution",
+          "description": "The session plan. This shelf does not send an order."
+        },
+        {
+          "slug": "research",
+          "label": "Research",
+          "description": "A briefing from quotes and headlines already in hand."
+        },
+        {
+          "slug": "journaling",
+          "label": "Journaling",
+          "description": "A written record of a closed trade."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "crypto-onchain",
+      "label": "Crypto & Onchain",
+      "blurb": "Watches balances the user pastes, researches a token from sources they supply, and reads a contract for who can move it. Every skill is read-only. None of them moves funds or signs a transaction, and a reading is not an audit.",
+      "number": 12,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "research",
+          "label": "Research",
+          "description": "A token note from sources the user supplies."
+        },
+        {
+          "slug": "contracts",
+          "label": "Contracts",
+          "description": "Who can move a contract. A reading is not an audit."
+        },
+        {
+          "slug": "wallets",
+          "label": "Wallets",
+          "description": "Balances the user pastes. Nothing here signs or sends."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "finance-ops",
+      "label": "Finance & Ops",
+      "blurb": "Checks an invoice against its lines, totals a spend export, and builds a forecast only from actuals the user provides. A figure that is not in the file stays blank. This is bookkeeping support, not tax, audit, or investment advice.",
+      "number": 13,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "invoices",
+          "label": "Invoices",
+          "description": "Checks a bill against its lines."
+        },
+        {
+          "slug": "spend",
+          "label": "Spend",
+          "description": "Totals a spend export the user provides."
+        },
+        {
+          "slug": "forecasts",
+          "label": "Forecasts",
+          "description": "Projects only from actuals. A missing figure stays blank."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "legal-contracts",
+      "label": "Legal & Contracts",
+      "blurb": "Reads a clause, an NDA, or a redline the user pastes and writes down what the words say in plain language. Every page on this shelf says the same limit: this is not legal advice, and it is not a substitute for a lawyer.",
+      "number": 14,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "clauses",
+          "label": "Clauses",
+          "description": "Plain language for a clause the user pastes. Not legal advice."
+        },
+        {
+          "slug": "ndas",
+          "label": "NDA",
+          "description": "A checklist for an NDA the user supplies."
+        },
+        {
+          "slug": "redlines",
+          "label": "Redlines",
+          "description": "What a redline changes, in the words on the page."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "sales-gtm",
+      "label": "Sales & GTM",
+      "blurb": "Discovery notes, outbound sequences, and objection maps.",
+      "number": 15,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "discovery",
+          "label": "Discovery",
+          "description": "Notes from a call the user describes."
+        },
+        {
+          "slug": "outbound",
+          "label": "Outbound",
+          "description": "A sequence from the offer and the reader they name."
+        },
+        {
+          "slug": "objections",
+          "label": "Objections",
+          "description": "A map of the objections the user has actually heard."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "marketing",
+      "label": "Marketing & X",
+      "blurb": "Threads, launch posts, calendars, and pricing-page copy.",
+      "number": 16,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "social",
+          "label": "Social",
+          "description": "Threads and replies. It does not post."
+        },
+        {
+          "slug": "launches",
+          "label": "Launches",
+          "description": "A set of launch posts from the facts supplied."
+        },
+        {
+          "slug": "pricing",
+          "label": "Pricing",
+          "description": "Pricing-page copy from the offer the user states."
+        },
+        {
+          "slug": "calendars",
+          "label": "Calendars",
+          "description": "A content calendar from the dates and themes on hand."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "customer-support",
+      "label": "Customer Support",
+      "blurb": "Sorts a pasted ticket queue, drafts a reply from the facts in the ticket, and updates a knowledge-base article when the same answer keeps coming back. It does not promise a refund, a feature, or a policy the user did not supply.",
+      "number": 17,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "triage",
+          "label": "Triage",
+          "description": "Sorts a ticket queue the user pastes."
+        },
+        {
+          "slug": "replies",
+          "label": "Replies",
+          "description": "A draft from the facts in the ticket. No promise they did not make."
+        },
+        {
+          "slug": "knowledge",
+          "label": "Knowledge",
+          "description": "Updates an article when the same answer keeps returning."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "media-content",
+      "label": "Media & Content",
+      "blurb": "Outlines a video script, briefs a thumbnail, cuts a transcript into notes and clips, checks chapter timestamps, builds a subtitle cue sheet, and keeps a paper edit inside a runtime. It uses only the material the user provides. It does not invent a view count, a quote, a timestamp, or a guest.",
+      "number": 18,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "scripts",
+          "label": "Scripts",
+          "description": "Outlines and paper edits inside the runtime the user sets."
+        },
+        {
+          "slug": "captions",
+          "label": "Captions",
+          "description": "Chapter marks and subtitle cues from the cut on hand."
+        },
+        {
+          "slug": "cuts",
+          "label": "Cuts",
+          "description": "A cutdown list from material the user provides."
+        },
+        {
+          "slug": "art",
+          "label": "Art",
+          "description": "A thumbnail brief. It does not invent a view count."
+        }
+      ],
+      "domain": "creative"
+    },
+    {
+      "slug": "productivity",
+      "label": "Productivity",
+      "blurb": "A day plan, a decision log, and a way through the inbox.",
+      "number": 19,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "planning",
+          "label": "Planning",
+          "description": "A day plan from the constraints the user states."
+        },
+        {
+          "slug": "inbox",
+          "label": "Inbox",
+          "description": "A way through the messages they pasted."
+        },
+        {
+          "slug": "meetings",
+          "label": "Meetings",
+          "description": "Decisions from notes the user kept."
+        }
+      ],
+      "domain": "life-health"
+    },
+    {
+      "slug": "personal-life",
+      "label": "Personal & Life",
+      "blurb": "Plans a trip from constraints the user states, summarizes a health log they kept, and lays out a week of home admin. It also projects subscription renewals from a charge export, checks an away-from-home coverage note, and lists what must move to a new device. Health content is informational only. It does not diagnose, prescribe, or say what a symptom means. It does not book travel, move money, or store a password.",
+      "number": 20,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "travel",
+          "label": "Travel",
+          "description": "A trip from constraints. It does not book."
+        },
+        {
+          "slug": "health",
+          "label": "Health",
+          "description": "A summary of a log the user kept. Not a diagnosis."
+        },
+        {
+          "slug": "home",
+          "label": "Home",
+          "description": "The week at home, and who covers it while you are away."
+        },
+        {
+          "slug": "devices",
+          "label": "Devices",
+          "description": "What has to move to a new device. No passwords stored."
+        },
+        {
+          "slug": "renewals",
+          "label": "Renewals",
+          "description": "Subscription dates projected from a charge export."
+        }
+      ],
+      "domain": "life-health"
+    },
+    {
+      "slug": "education",
+      "label": "Education",
+      "blurb": "Lesson plans, practice sets, and checks of what a learner can already do.",
+      "number": 21,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "lessons",
+          "label": "Lessons",
+          "description": "A lesson from the objective and the time the user sets."
+        },
+        {
+          "slug": "practice",
+          "label": "Practice",
+          "description": "Drills from material the user already has."
+        },
+        {
+          "slug": "assessment",
+          "label": "Assessment",
+          "description": "A check of what was learned. It does not assign a grade the work did not earn."
+        }
+      ],
+      "domain": "education"
+    },
+    {
+      "slug": "product",
+      "label": "Product",
+      "blurb": "Discovery notes, specs, and roadmaps for a product the user is shaping.",
+      "number": 22,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "discovery",
+          "label": "Discovery",
+          "description": "What users asked for, in their words."
+        },
+        {
+          "slug": "specs",
+          "label": "Specs",
+          "description": "A spec from the decision already made."
+        },
+        {
+          "slug": "roadmaps",
+          "label": "Roadmaps",
+          "description": "A sequence of work. Dates stay blank unless the user supplied them."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "people",
+      "label": "People & Hiring",
+      "blurb": "Role notes, interview plans, and feedback from a conversation the user had.",
+      "number": 23,
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "roles",
+          "label": "Roles",
+          "description": "A role description from the work that actually needs doing."
+        },
+        {
+          "slug": "interviews",
+          "label": "Interviews",
+          "description": "Questions for a conversation. It does not score a person who was not in the room."
+        },
+        {
+          "slug": "feedback",
+          "label": "Feedback",
+          "description": "Notes from a review the user is willing to say out loud."
+        }
+      ],
+      "domain": "business"
+    },
+    {
+      "slug": "robotics",
+      "label": "Robotics",
+      "blurb": "ROS 2 packages, motion and perception, simulation, controls, hardware bring-up, safety, and robot learning \u2014 without moving a live robot unless a human says so.",
+      "number": 24,
+      "domain": "physical-world",
+      "aliases": [
+        "robots",
+        "ros"
+      ],
+      "subshelves": [
+        {
+          "slug": "ros2",
+          "label": "ROS 2",
+          "description": "Packages, launches, frames, and workspace layout for ROS 2."
+        },
+        {
+          "slug": "motion-planning",
+          "label": "Motion Planning & Manipulation",
+          "description": "Planning scenes, grasps, and collision geometry before a move."
+        },
+        {
+          "slug": "perception-slam",
+          "label": "Perception & SLAM",
+          "description": "Cameras, lidar, maps, and localization quality checks."
+        },
+        {
+          "slug": "simulation",
+          "label": "Simulation",
+          "description": "Gazebo, Isaac, and MuJoCo worlds and smoke tests."
+        },
+        {
+          "slug": "controls",
+          "label": "Controls",
+          "description": "Controllers, gains, and rate notes from a stated plant."
+        },
+        {
+          "slug": "hardware-embedded",
+          "label": "Hardware & Embedded",
+          "description": "URDF, boards, bring-up, and lab automation that stays gated."
+        },
+        {
+          "slug": "robot-safety",
+          "label": "Robot Safety",
+          "description": "Stops, envelopes, and safety reviews before motion."
+        },
+        {
+          "slug": "robot-learning",
+          "label": "Robot Learning",
+          "description": "Datasets, imitation, and sim-to-real notes."
+        }
+      ]
+    },
+    {
+      "slug": "lab-methods",
+      "label": "Lab Methods",
+      "blurb": "Protocol notes, measurement logs, and experiment writeups for a bench or field study.",
+      "number": 25,
+      "domain": "science-engineering",
+      "aliases": [
+        "laboratory"
+      ],
+      "subshelves": [
+        {
+          "slug": "protocols",
+          "label": "Protocols",
+          "description": "A step list a person can run on the bench."
+        },
+        {
+          "slug": "measurement",
+          "label": "Measurement",
+          "description": "What was measured, with units and uncertainty."
+        },
+        {
+          "slug": "notebooks",
+          "label": "Notebooks",
+          "description": "A dated lab note from facts already in hand."
+        }
+      ]
+    },
+    {
+      "slug": "materials-mech",
+      "label": "Materials & Mechanics",
+      "blurb": "Material choices, load paths, and mechanical checks before a part is cut or ordered.",
+      "number": 26,
+      "domain": "science-engineering",
+      "aliases": [
+        "mechanics"
+      ],
+      "subshelves": [
+        {
+          "slug": "materials",
+          "label": "Materials",
+          "description": "Why a material fits the load and environment."
+        },
+        {
+          "slug": "statics",
+          "label": "Statics",
+          "description": "Forces and moments on a stated geometry."
+        },
+        {
+          "slug": "tolerances",
+          "label": "Tolerances",
+          "description": "Fits and stack-ups from a drawing."
+        }
+      ]
+    },
+    {
+      "slug": "electronics",
+      "label": "Electronics",
+      "blurb": "Schematic reviews, bring-up notes, and signal checks for boards and harnesses.",
+      "number": 27,
+      "domain": "science-engineering",
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "schematics",
+          "label": "Schematics",
+          "description": "A review of nets, parts, and power paths."
+        },
+        {
+          "slug": "bring-up",
+          "label": "Bring-Up",
+          "description": "First-power checks before firmware work."
+        },
+        {
+          "slug": "signals",
+          "label": "Signals",
+          "description": "Timing and integrity notes from a capture."
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "label": "Agriculture",
+      "blurb": "Field plans, crop notes, and equipment checklists for farms and gardens.",
+      "number": 28,
+      "domain": "physical-world",
+      "aliases": [
+        "farming"
+      ],
+      "subshelves": [
+        {
+          "slug": "field-plans",
+          "label": "Field Plans",
+          "description": "What to plant or treat, and when."
+        },
+        {
+          "slug": "equipment",
+          "label": "Equipment",
+          "description": "A pre-use check for a machine or tool."
+        },
+        {
+          "slug": "records",
+          "label": "Records",
+          "description": "A dated field record from stated facts."
+        }
+      ]
+    },
+    {
+      "slug": "built-environment",
+      "label": "Built Environment",
+      "blurb": "Site notes, inspection checklists, and facilities work that stays on paper until a human acts.",
+      "number": 29,
+      "domain": "physical-world",
+      "aliases": [
+        "facilities"
+      ],
+      "subshelves": [
+        {
+          "slug": "inspections",
+          "label": "Inspections",
+          "description": "A walkthrough checklist from a stated site."
+        },
+        {
+          "slug": "maintenance",
+          "label": "Maintenance",
+          "description": "A work order draft from stated symptoms."
+        },
+        {
+          "slug": "space-plans",
+          "label": "Space Plans",
+          "description": "How a room or floor is used."
+        }
+      ]
+    },
+    {
+      "slug": "visual-design",
+      "label": "Visual Design",
+      "blurb": "Layout, type, and brand systems for screens and print beyond frontend implementation.",
+      "number": 30,
+      "domain": "creative",
+      "aliases": [
+        "graphic-design"
+      ],
+      "subshelves": [
+        {
+          "slug": "layout",
+          "label": "Layout",
+          "description": "Composition notes for a page or frame."
+        },
+        {
+          "slug": "type",
+          "label": "Type",
+          "description": "Type choices tied to a stated brand."
+        },
+        {
+          "slug": "systems",
+          "label": "Systems",
+          "description": "Tokens and components for a design system."
+        }
+      ]
+    },
+    {
+      "slug": "clinical-notes",
+      "label": "Clinical Notes",
+      "blurb": "Structured health summaries and care-plan drafts that never diagnose or prescribe.",
+      "number": 31,
+      "domain": "life-health",
+      "aliases": [
+        "health-notes"
+      ],
+      "subshelves": [
+        {
+          "slug": "summaries",
+          "label": "Summaries",
+          "description": "A chronological summary from supplied records."
+        },
+        {
+          "slug": "care-plans",
+          "label": "Care Plans",
+          "description": "A draft plan the clinician still owns."
+        },
+        {
+          "slug": "forms",
+          "label": "Forms",
+          "description": "Filled forms from facts the user already stated."
+        }
+      ]
+    },
+    {
+      "slug": "curriculum",
+      "label": "Curriculum",
+      "blurb": "Course outlines, unit plans, and learning goals for a program of study.",
+      "number": 32,
+      "domain": "education",
+      "aliases": [],
+      "subshelves": [
+        {
+          "slug": "outlines",
+          "label": "Outlines",
+          "description": "A course outline with stated goals."
+        },
+        {
+          "slug": "units",
+          "label": "Units",
+          "description": "A unit plan with sequence and checks."
+        },
+        {
+          "slug": "rubrics",
+          "label": "Rubrics",
+          "description": "How work will be scored."
+        }
+      ]
+    }
+  ]
+}

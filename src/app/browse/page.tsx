@@ -41,11 +41,17 @@ export default function BrowsePage() {
           ...skill,
           tier: tierLabel(certificateFor("skill", skill.name)?.payload.displayTier ?? ""),
         }))}
-        categories={catalog.categories.map((category) => ({
-          id: category.id,
-          label: category.label,
-          count: category.count,
-        }))}
+        categories={catalog.categories
+          .filter((category) => category.count + category.agentCount > 0)
+          .map((category) => ({
+            id: category.id,
+            label: category.label,
+            count: category.count,
+            domain: category.domain,
+          }))}
+        domains={(catalog.domains ?? [])
+          .filter((domain) => domain.skills + domain.agents > 0)
+          .map((domain) => ({ slug: domain.slug, label: domain.label }))}
       />
     </Suspense>
     </>

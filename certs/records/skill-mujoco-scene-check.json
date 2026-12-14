@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2829f9d6457ed098c2b585e30829e537c15e6438b2bacfec3efd47750d7b15d2",
+  "id": "skill-mujoco-scene-check",
+  "issuedAt": "2026-12-12",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "subject": {
+    "kind": "skill",
+    "name": "mujoco-scene-check"
+  },
+  "tier": "listed"
+}

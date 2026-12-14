@@ -16,6 +16,8 @@ export type BrainEntry = {
   tags: string[];
   shelf: string;
   shelfLabel: string;
+  domain?: string;
+  domainLabel?: string;
   subShelf: string;
   subShelfLabel: string;
   callNumber: string;
@@ -43,7 +45,20 @@ export type BrainShelf = {
   label: string;
   number: number;
   blurb: string;
+  domain?: string;
+  domainLabel?: string;
+  aliases?: string[];
   subshelves: { slug: string; label: string; description: string; number: number }[];
+};
+
+export type BrainDomain = {
+  slug: string;
+  label: string;
+  description: string;
+  number: number;
+  shelves: string[];
+  skills: number;
+  agents: number;
 };
 
 /** term -> [docIndex, name, title, description, tags, shelf, body] */
@@ -61,6 +76,7 @@ export type BrainIndex = {
   docCount: number;
   entries: BrainEntry[];
   postings: Record<string, BrainPosting[]>;
+  domains?: BrainDomain[];
   shelves: BrainShelf[];
 };
 

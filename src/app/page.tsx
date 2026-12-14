@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { certificates } from "@/lib/certificates";
-import { catalog, getAgent, getSkill } from "@/lib/catalog";
+import { catalog, getAgent, getSkill, occupiedShelves } from "@/lib/catalog";
 import { FaqList } from "@/components/faq-list";
 import { JsonLd } from "@/components/json-ld";
+import { ShelfBrowser } from "@/components/shelf-browser";
 import { HOME_DEFINITION, HOME_FAQ, HOME_TITLE, homeDescription, homeGraph } from "@/lib/seo";
 import { SITE_NAME, SITE_TAGLINE, siteMeta } from "@/lib/site";
-import { alphabet, didYouKnow, featuredSkill, firstSentence, SHELF_EXPANSION_DATE, SHELF_EXPANSION_IDS } from "@/lib/wiki";
+import { didYouKnow, featuredSkill, firstSentence, SHELF_EXPANSION_DATE, SHELF_EXPANSION_IDS } from "@/lib/wiki";
 import { formatDropDate } from "@/lib/format";
 
 export const metadata: Metadata = siteMeta("/", {
@@ -21,6 +22,10 @@ export default function HomePage() {
   const latest = catalog.drops[0];
   const facts = didYouKnow();
   const { stats } = catalog;
+  const domains = catalog.domains ?? [];
+  const visibleShelves = occupiedShelves();
+  const shelfTotal = stats.shelves ?? catalog.categories.length;
+  const domainTotal = stats.domains ?? domains.length;
 
   return (
     <div className="portal">
@@ -37,8 +42,10 @@ export default function HomePage() {
         <button type="submit">Search</button>
       </form>
       <p className="portal-counts">
-        {stats.skills} skills, {stats.agents} agents, and {stats.categories} shelves. This build has {stats.errors} lint
-        errors and {stats.warnings} warnings.
+        {stats.skills} skills, {stats.agents} agents, {visibleShelves.length} open shelves
+        {shelfTotal > visibleShelves.length ? ` (${shelfTotal} defined)` : ""}
+        {domainTotal ? ` across ${domainTotal} domains` : ""}. This build has {stats.errors} lint errors and{" "}
+        {stats.warnings} warnings.
         {stats.clean === stats.skills ? " Every entry scores 100." : ""}{" "}
         <Link href="/certification">
           {certificates.stats.listed} listed
@@ -57,33 +64,7 @@ export default function HomePage() {
       </p>
 
       <section id="shelves" aria-label="Shelves">
-        <nav className="letter-jump" aria-label="Shelves by letter">
-          {alphabet().map((letter) => {
-            const shelf = catalog.categories.find((category) => category.label.toUpperCase().startsWith(letter));
-            return shelf ? (
-              <a key={letter} href={`#shelf-${shelf.id}`}>
-                {letter}
-              </a>
-            ) : (
-              <span key={letter}>{letter}</span>
-            );
-          })}
-        </nav>
-        <ul className="shelf-grid">
-          {catalog.categories.map((category) => (
-            <li key={category.id} id={`shelf-${category.id}`}>
-              <Link href={`/category/${category.id}`}>
-                <span className="shelf-id">
-                  <span className="shelf-number">{category.number}</span>
-                  <span className="shelf-name">{category.label}</span>
-                </span>
-                <span className="shelf-count">
-                  {category.count + category.agentCount === 0 ? "Being written" : category.count}
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ul>
+        <ShelfBrowser domains={domains} shelves={catalog.categories} />
       </section>
 
       <div className="modules">

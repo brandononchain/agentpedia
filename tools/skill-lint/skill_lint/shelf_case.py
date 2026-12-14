@@ -19,17 +19,22 @@ ACRONYMS = frozenset(
         "ETL",
         "GTM",
         "HTML",
+        "IMU",
         "MCP",
         "NDA",
         "PDF",
+        "PID",
+        "ROS",
+        "SLAM",
         "SQL",
         "UI",
+        "URDF",
         "UX",
         "X",
     }
 )
 # Interior capitals that title case would otherwise flatten.
-SPECIAL = frozenset({"DevOps"})
+SPECIAL = frozenset({"DevOps", "MuJoCo"})
 MINOR = frozenset(
     {
         "a",
@@ -72,6 +77,8 @@ def shelf_label_error(label: str) -> str | None:
     last = len(words) - 1
     for index, word in enumerate(words):
         if word == "&":
+            continue
+        if word.isdigit():
             continue
         if word in ACRONYMS or word in SPECIAL:
             continue

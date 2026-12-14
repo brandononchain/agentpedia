@@ -131,8 +131,26 @@ Agent: Show a short concrete result, then delete this placeholder sentence.
     )
 
 
+def taxonomy_shelves() -> dict[str, dict]:
+    path = ROOT / "data" / "taxonomy.json"
+    if not path.is_file():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return {}
+    found: dict[str, dict] = {}
+    for item in data.get("shelves") or []:
+        if isinstance(item, dict) and item.get("slug"):
+            found[str(item["slug"])] = item
+    return found
+
+
 def next_shelf_number() -> int:
     numbers = []
+    for shelf in taxonomy_shelves().values():
+        if isinstance(shelf.get("number"), int):
+            numbers.append(shelf["number"])
     for meta in (ROOT / "skills").glob("*/category.json"):
         try:
             data = json.loads(meta.read_text(encoding="utf-8"))
@@ -153,6 +171,34 @@ def ensure_category(
 ) -> None:
     if not NAME_RE.fullmatch(subshelf):
         fail("subshelf must be lowercase letters, numbers, and single hyphens")
+    tax = taxonomy_shelves().get(category)
+    if tax:
+        slugs = [
+            str(item.get("slug"))
+            for item in tax.get("subshelves") or []
+            if isinstance(item, dict) and item.get("slug")
+        ]
+        if subshelf not in slugs:
+            listed = ", ".join(slugs) if slugs else "(none)"
+            fail(f"subshelf {subshelf} is not on {category} in data/taxonomy.json. Use one of: {listed}")
+        folder = ROOT / "skills" / category
+        folder.mkdir(parents=True, exist_ok=True)
+        meta = folder / "category.json"
+        if not meta.is_file():
+            meta.write_text(
+                json.dumps(
+                    {
+                        "label": tax["label"],
+                        "blurb": tax["blurb"],
+                        "number": tax["number"],
+                        "subshelves": tax["subshelves"],
+                    },
+                    indent=2,
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+        return
     folder = ROOT / "skills" / category
     folder.mkdir(parents=True, exist_ok=True)
     meta = folder / "category.json"
@@ -169,7 +215,8 @@ def ensure_category(
         return
     if not label or not blurb or not subshelf_label or not subshelf_description:
         fail(
-            f"new category {category} needs --label, --blurb, --subshelf-label, and --subshelf-description"
+            f"new category {category} needs an entry in data/taxonomy.json "
+            "(or --label, --blurb, --subshelf-label, and --subshelf-description)"
         )
     for text, name in ((label, "label"), (subshelf_label, "subshelf label")):
         reason = shelf_label_error(text)

@@ -1,0 +1,47 @@
+{
+  "label": "Robotics",
+  "blurb": "ROS 2 packages, motion and perception, simulation, controls, hardware bring-up, safety, and robot learning \u2014 without moving a live robot unless a human says so.",
+  "number": 24,
+  "subshelves": [
+    {
+      "slug": "ros2",
+      "label": "ROS 2",
+      "description": "Packages, launches, frames, and workspace layout for ROS 2."
+    },
+    {
+      "slug": "motion-planning",
+      "label": "Motion Planning & Manipulation",
+      "description": "Planning scenes, grasps, and collision geometry before a move."
+    },
+    {
+      "slug": "perception-slam",
+      "label": "Perception & SLAM",
+      "description": "Cameras, lidar, maps, and localization quality checks."
+    },
+    {
+      "slug": "simulation",
+      "label": "Simulation",
+      "description": "Gazebo, Isaac, and MuJoCo worlds and smoke tests."
+    },
+    {
+      "slug": "controls",
+      "label": "Controls",
+      "description": "Controllers, gains, and rate notes from a stated plant."
+    },
+    {
+      "slug": "hardware-embedded",
+      "label": "Hardware & Embedded",
+      "description": "URDF, boards, bring-up, and lab automation that stays gated."
+    },
+    {
+      "slug": "robot-safety",
+      "label": "Robot Safety",
+      "description": "Stops, envelopes, and safety reviews before motion."
+    },
+    {
+      "slug": "robot-learning",
+      "label": "Robot Learning",
+      "description": "Datasets, imitation, and sim-to-real notes."
+    }
+  ]
+}

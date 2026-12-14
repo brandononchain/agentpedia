@@ -197,6 +197,18 @@ def texts_differ(left: str, right: str) -> bool:
 
 def load_allowed() -> dict[str, list[str]]:
     allowed: dict[str, list[str]] = {}
+    taxonomy_path = ROOT / "data" / "taxonomy.json"
+    if taxonomy_path.is_file():
+        try:
+            from taxonomy import load_taxonomy, validate_taxonomy
+
+            validated = validate_taxonomy(load_taxonomy(taxonomy_path), ROOT / "skills")
+            for shelf in validated["shelves"]:
+                allowed[shelf["id"]] = [item["slug"] for item in shelf["subshelves"]]
+            if allowed:
+                return allowed
+        except SystemExit:
+            pass
     for meta in (ROOT / "skills").glob("*/category.json"):
         data = json.loads(meta.read_text(encoding="utf-8"))
         allowed[meta.parent.name] = [

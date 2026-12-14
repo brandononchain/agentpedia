@@ -17,6 +17,7 @@ export type SearchInput = {
   query: string;
   kind?: BrainKind | "any";
   shelf?: string;
+  domain?: string;
   minTier?: BrainTier;
   minGrade?: Exclude<BrainGrade, "F">;
   limit?: number;
@@ -77,6 +78,7 @@ export function searchEntries(input: SearchInput, index: BrainIndex = loadBrainI
     if (!entry || scored.relevance <= 0) continue;
     if (kind !== "any" && entry.kind !== kind) continue;
     if (input.shelf && entry.shelf !== input.shelf) continue;
+    if (input.domain && entry.domain !== input.domain) continue;
     const trust = trustFor(entry, today);
     if (!trust) continue;
     if (input.minTier && !tierAtLeast(trust.tier, input.minTier)) continue;

@@ -11,6 +11,7 @@ export type ParsedSearch =
       query: string;
       kind: BrainKind | "any";
       shelf?: string;
+      domain?: string;
       minTier?: BrainTier;
       minGrade?: Exclude<BrainGrade, "F">;
       limit: number;
@@ -38,11 +39,13 @@ export function parseSearchParams(url: URL): ParsedSearch {
     if (limit < 1 || limit > 20) return { ok: false, response: brainError(400, "invalid_request", "limit must be an integer from 1 to 20.") };
   }
   const shelf = url.searchParams.get("shelf")?.trim() || undefined;
+  const domain = url.searchParams.get("domain")?.trim() || undefined;
   return {
     ok: true,
     query,
     kind: kind as BrainKind | "any",
     shelf,
+    domain,
     minTier: (minTier as BrainTier | null) || undefined,
     minGrade: (minGrade as Exclude<BrainGrade, "F"> | null) || undefined,
     limit,
