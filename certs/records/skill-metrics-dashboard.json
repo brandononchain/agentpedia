@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:570bc341cd659a77314e3238fdd533bf8268ef0e18b53fe496d86394e59479d0",
+  "id": "skill-metrics-dashboard",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "0e30f1293b2aa02817bd8a7e6b5614b6d3ffb687",
+  "subject": {
+    "kind": "skill",
+    "name": "metrics-dashboard"
+  },
+  "tier": "listed"
+}
