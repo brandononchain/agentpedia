@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:32fafbb0a0030c8fbf875ce90cf99baeca517b3d4cf5a14469da4e34e6462225",
+  "id": "agent-seo-content",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "seo-content"
+  },
+  "tier": "listed"
+}

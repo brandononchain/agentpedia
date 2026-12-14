@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:9b9084be1da850fb2624304c22a6613a9987eedf9b446e79dee7bb0d447c43e4",
+  "id": "skill-vendor-invoice-exception-log",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "vendor-invoice-exception-log"
+  },
+  "tier": "listed"
+}

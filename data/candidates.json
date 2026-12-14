@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3695,
-    "imported": 141,
-    "rejected": 56,
+    "queued": 3665,
+    "imported": 170,
+    "rejected": 57,
     "discovered": 6693
   },
   "candidates": [
@@ -261,8 +261,8 @@
       "licenseState": "compatible",
       "shelf": "docs-writing",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/docs-writing/documentation-and-adrs"
     },
     {
       "name": "doubt-driven-development",
@@ -573,8 +573,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/writing/writing-plans"
     },
     {
       "name": "writing-skills",
@@ -1365,8 +1365,8 @@
       "licenseState": "compatible",
       "shelf": "design-frontend",
       "score": 178.81,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/visual-design/web-design-reviewer"
     },
     {
       "name": "microsoft-code-reference",
@@ -1413,8 +1413,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 178.67,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/gaming/game-engine"
     },
     {
       "name": "create-agentsmd",
@@ -1473,8 +1473,8 @@
       "licenseState": "compatible",
       "shelf": "design-frontend",
       "score": 178.57,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn smell.description.no-when: description does not say when the skill should be used"
     },
     {
       "name": "postgresql-code-review",
@@ -2037,8 +2037,8 @@
       "licenseState": "compatible",
       "shelf": "security-compliance",
       "score": 178.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-ops/security-audit"
     },
     {
       "name": "git-flow-branch-creator",
@@ -3009,8 +3009,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 176.86,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-ops/security-review"
     },
     {
       "name": "premium-frontend-ui",
@@ -3669,8 +3669,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 168.6,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/content-creation"
     },
     {
       "name": "search",
@@ -3705,8 +3705,8 @@
       "licenseState": "compatible",
       "shelf": "productivity",
       "score": 168.54,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/productivity/update"
     },
     {
       "name": "hugging-science",
@@ -3873,8 +3873,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 167.99,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/seo-audit"
     },
     {
       "name": "m5-onboard",
@@ -3981,8 +3981,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.53,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/accounting/close-management"
     },
     {
       "name": "call-prep",
@@ -4221,8 +4221,8 @@
       "licenseState": "compatible",
       "shelf": "design-frontend",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/design-frontend/accessibility-review"
     },
     {
       "name": "analyze",
@@ -4341,8 +4341,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/research-methods/customer-research"
     },
     {
       "name": "data-context-extractor",
@@ -4389,8 +4389,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/visual-design/design-critique"
     },
     {
       "name": "design-handoff",
@@ -4425,8 +4425,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/customer-support/draft-response"
     },
     {
       "name": "explore-data",
@@ -4449,8 +4449,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-ops/incident-response"
     },
     {
       "name": "instrument-data-to-allotrope",
@@ -4473,8 +4473,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/customer-support/kb-article"
     },
     {
       "name": "nextflow-development",
@@ -4497,8 +4497,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/research-methods/research-synthesis"
     },
     {
       "name": "scientific-problem-selection",
@@ -4629,8 +4629,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/writing/ux-copy"
     },
     {
       "name": "invoice-chase",
@@ -4677,8 +4677,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 166.42,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/accounting/plan-payroll"
     },
     {
       "name": "bond-futures-basis",
@@ -6849,8 +6849,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 156.29,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-ops/postmortem-writing"
     },
     {
       "name": "screen-reader-testing",
@@ -14865,8 +14865,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/programmatic-seo"
     },
     {
       "name": "prompt-optimizer",
@@ -16497,8 +16497,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-ops/threat-model-analyst"
     },
     {
       "name": "tiny-stepping",
@@ -17001,8 +17001,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/writing/writing-for-agents"
     },
     {
       "name": "writing-fragments",
@@ -17601,8 +17601,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/ai-seo"
     },
     {
       "name": "analytics",
@@ -17757,8 +17757,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/copywriting"
     },
     {
       "name": "cro",
@@ -18501,8 +18501,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 147.5,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/keyword-research"
     },
     {
       "name": "keyword-research",
@@ -33105,8 +33105,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/gaming/godot-gdscript-patterns"
     },
     {
       "name": "grafana-dashboards",
@@ -33345,8 +33345,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/data-science-ml/ml-pipeline-workflow"
     },
     {
       "name": "mobile-android-design",
@@ -41145,8 +41145,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 122.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/curriculum/syllabus"
     },
     {
       "name": "tc",

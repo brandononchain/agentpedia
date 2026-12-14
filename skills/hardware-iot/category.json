@@ -1,0 +1,22 @@
+{
+  "label": "Hardware & Devices",
+  "blurb": "Board bring-up notes, firmware checklists, and sensor plans from parts the user names. It does not flash a device or invent a reading.",
+  "number": 39,
+  "subshelves": [
+    {
+      "slug": "boards",
+      "label": "Boards",
+      "description": "Bring-up notes for a named board and power path."
+    },
+    {
+      "slug": "firmware",
+      "label": "Firmware",
+      "description": "A firmware checklist before flash."
+    },
+    {
+      "slug": "sensors",
+      "label": "Sensors",
+      "description": "A sensor plan from stated interfaces."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a634ccfdbd7d796c4c2a374613ebae379fd78a12f157bb0fce753b5b161cc867",
+  "id": "skill-material-choice-note",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "material-choice-note"
+  },
+  "tier": "listed"
+}

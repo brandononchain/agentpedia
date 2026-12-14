@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:958e2576559b87218d42d58dea899b476be6355385da6188cb307ee37064fd6a",
+  "id": "skill-incident-timeline-from-log",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "incident-timeline-from-log"
+  },
+  "tier": "listed"
+}

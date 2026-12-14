@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3efe273e5817e221fb5a886527bad2e0fb9685a1d29dfb7dae448b5dffff8ea2",
+  "id": "skill-invoice-three-way-match",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "invoice-three-way-match"
+  },
+  "tier": "listed"
+}

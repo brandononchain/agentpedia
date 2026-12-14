@@ -1,0 +1,22 @@
+{
+  "label": "Agriculture",
+  "blurb": "Field plans, crop notes, and equipment checklists for farms and gardens.",
+  "number": 28,
+  "subshelves": [
+    {
+      "slug": "field-plans",
+      "label": "Field Plans",
+      "description": "What to plant or treat, and when."
+    },
+    {
+      "slug": "equipment",
+      "label": "Equipment",
+      "description": "A pre-use check for a machine or tool."
+    },
+    {
+      "slug": "records",
+      "label": "Records",
+      "description": "A dated field record from stated facts."
+    }
+  ]
+}

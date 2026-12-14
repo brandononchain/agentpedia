@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:5499e4358fc875e9e1248604f0cf556f4230182473f44d746592b9120abc37bd",
+  "id": "skill-draft-from-notes",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "draft-from-notes"
+  },
+  "tier": "listed"
+}

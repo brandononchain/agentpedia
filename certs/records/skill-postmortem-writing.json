@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:824364ced73deb40cd8765c65968af9450439c00293c078cc5b4b1e573663285",
+  "id": "skill-postmortem-writing",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "postmortem-writing"
+  },
+  "tier": "listed"
+}

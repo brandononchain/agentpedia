@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a8ffbc9a5bc3f9a2183782abbb0752f089b586db9f47b466f6c176ff4ceaade3",
+  "id": "skill-rubric-from-criteria",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "rubric-from-criteria"
+  },
+  "tier": "listed"
+}

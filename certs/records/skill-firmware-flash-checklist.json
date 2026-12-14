@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2c70792c8721576f9f27b646d2bf5cafb8505710ca8a5237dd65db53520a4015",
+  "id": "skill-firmware-flash-checklist",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "firmware-flash-checklist"
+  },
+  "tier": "listed"
+}

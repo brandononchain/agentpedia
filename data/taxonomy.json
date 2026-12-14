@@ -16,7 +16,9 @@
         "data-engineering",
         "web-research",
         "docs-writing",
-        "design-frontend"
+        "design-frontend",
+        "data-science-ml",
+        "security-ops"
       ]
     },
     {
@@ -34,7 +36,10 @@
         "customer-support",
         "product",
         "people",
-        "data-analysis"
+        "data-analysis",
+        "healthcare-ops",
+        "real-estate",
+        "accounting"
       ]
     },
     {
@@ -45,7 +50,8 @@
       "shelves": [
         "lab-methods",
         "materials-mech",
-        "electronics"
+        "electronics",
+        "hardware-iot"
       ]
     },
     {
@@ -56,7 +62,8 @@
       "shelves": [
         "robotics",
         "agriculture",
-        "built-environment"
+        "built-environment",
+        "manufacturing"
       ]
     },
     {
@@ -66,7 +73,9 @@
       "number": 5,
       "shelves": [
         "media-content",
-        "visual-design"
+        "visual-design",
+        "gaming",
+        "writing"
       ]
     },
     {
@@ -87,7 +96,8 @@
       "number": 7,
       "shelves": [
         "education",
-        "curriculum"
+        "curriculum",
+        "research-methods"
       ]
     }
   ],
@@ -974,6 +984,291 @@
           "slug": "rubrics",
           "label": "Rubrics",
           "description": "How work will be scored."
+        }
+      ]
+    },
+    {
+      "slug": "healthcare-ops",
+      "label": "Healthcare Ops",
+      "blurb": "Admin and billing work for clinics and payers: eligibility notes, claim packet checklists, and coding worksheets from facts the user supplies. Nothing here diagnoses, treats, or advises on clinical care.",
+      "number": 33,
+      "domain": "business",
+      "aliases": [
+        "health-ops",
+        "revenue-cycle"
+      ],
+      "subshelves": [
+        {
+          "slug": "eligibility",
+          "label": "Eligibility",
+          "description": "Coverage and benefit notes from pasted plan facts."
+        },
+        {
+          "slug": "claims",
+          "label": "Claims",
+          "description": "Claim packet checklists from stated codes and dates."
+        },
+        {
+          "slug": "coding-admin",
+          "label": "Coding Admin",
+          "description": "Admin coding worksheets. Not clinical advice."
+        }
+      ]
+    },
+    {
+      "slug": "real-estate",
+      "label": "Real Estate",
+      "blurb": "Listing drafts, showing notes, and lease checklists from facts the user supplies. It does not list a property, bind a lease, or move money.",
+      "number": 34,
+      "domain": "business",
+      "aliases": [
+        "property",
+        "listings"
+      ],
+      "subshelves": [
+        {
+          "slug": "listings",
+          "label": "Listings",
+          "description": "Listing copy from stated property facts."
+        },
+        {
+          "slug": "showings",
+          "label": "Showings",
+          "description": "A showing plan from availability the user named."
+        },
+        {
+          "slug": "leases",
+          "label": "Leases",
+          "description": "A lease checklist from clauses the user pasted."
+        }
+      ]
+    },
+    {
+      "slug": "accounting",
+      "label": "Accounting",
+      "blurb": "AP and AR close work, reconciliations, and payroll prep from ledgers and exports the user provides. A missing figure stays blank. This is bookkeeping support, not tax, audit, or investment advice.",
+      "number": 35,
+      "domain": "business",
+      "aliases": [
+        "bookkeeping",
+        "ap-ar"
+      ],
+      "subshelves": [
+        {
+          "slug": "payables",
+          "label": "Payables",
+          "description": "AP aging and invoice match from supplied rows."
+        },
+        {
+          "slug": "receivables",
+          "label": "Receivables",
+          "description": "AR aging and collection notes from supplied rows."
+        },
+        {
+          "slug": "close",
+          "label": "Close",
+          "description": "Month-end close checklists from stated cutoffs."
+        },
+        {
+          "slug": "payroll",
+          "label": "Payroll",
+          "description": "Payroll prep from hours and rates the user supplied."
+        }
+      ]
+    },
+    {
+      "slug": "data-science-ml",
+      "label": "Data Science & Machine Learning",
+      "blurb": "Feature plans, training run notes, and evaluation writeups from data and metrics the user supplies. It does not invent a score, ship a model, or claim production readiness from a single notebook.",
+      "number": 36,
+      "domain": "software-agents",
+      "aliases": [
+        "machine-learning",
+        "ml"
+      ],
+      "subshelves": [
+        {
+          "slug": "features",
+          "label": "Features",
+          "description": "A feature plan from columns the user named."
+        },
+        {
+          "slug": "training",
+          "label": "Training",
+          "description": "A training run note from stated configs."
+        },
+        {
+          "slug": "evaluation",
+          "label": "Evaluation",
+          "description": "An eval writeup from metrics already measured."
+        }
+      ]
+    },
+    {
+      "slug": "security-ops",
+      "label": "Security Ops",
+      "blurb": "Threat notes, incident timelines, and control evidence indexes from text the user supplies. It is not a penetration test, and it does not produce an exploit.",
+      "number": 37,
+      "domain": "software-agents",
+      "aliases": [
+        "secops",
+        "incident-ops"
+      ],
+      "subshelves": [
+        {
+          "slug": "threats",
+          "label": "Threats",
+          "description": "A threat note from a stated system boundary."
+        },
+        {
+          "slug": "incidents",
+          "label": "Incidents",
+          "description": "A timeline from events the user already logged."
+        },
+        {
+          "slug": "controls",
+          "label": "Controls",
+          "description": "Evidence indexes for controls the user named."
+        }
+      ]
+    },
+    {
+      "slug": "gaming",
+      "label": "Gaming",
+      "blurb": "Engine notes, gameplay design docs, and level checklists from facts the user supplies. It does not ship a build or invent playtest numbers.",
+      "number": 38,
+      "domain": "creative",
+      "aliases": [
+        "games",
+        "game-dev"
+      ],
+      "subshelves": [
+        {
+          "slug": "engines",
+          "label": "Engines",
+          "description": "Engine and project setup notes from stated stacks."
+        },
+        {
+          "slug": "design",
+          "label": "Design",
+          "description": "Gameplay design docs from stated goals."
+        },
+        {
+          "slug": "levels",
+          "label": "Levels",
+          "description": "Level checklists from a stated layout."
+        }
+      ]
+    },
+    {
+      "slug": "hardware-iot",
+      "label": "Hardware & Devices",
+      "blurb": "Board bring-up notes, firmware checklists, and sensor plans from parts the user names. It does not flash a device or invent a reading.",
+      "number": 39,
+      "domain": "science-engineering",
+      "aliases": [
+        "iot",
+        "embedded-iot"
+      ],
+      "subshelves": [
+        {
+          "slug": "boards",
+          "label": "Boards",
+          "description": "Bring-up notes for a named board and power path."
+        },
+        {
+          "slug": "firmware",
+          "label": "Firmware",
+          "description": "A firmware checklist before flash."
+        },
+        {
+          "slug": "sensors",
+          "label": "Sensors",
+          "description": "A sensor plan from stated interfaces."
+        }
+      ]
+    },
+    {
+      "slug": "manufacturing",
+      "label": "Manufacturing & Supply Chain",
+      "blurb": "BOM reviews, inventory notes, and procurement checklists from data the user supplies. It does not place an order or change a warehouse system.",
+      "number": 40,
+      "domain": "physical-world",
+      "aliases": [
+        "supply-chain",
+        "mfg"
+      ],
+      "subshelves": [
+        {
+          "slug": "bom",
+          "label": "Bill of Materials",
+          "description": "A bill of materials review from pasted lines."
+        },
+        {
+          "slug": "inventory",
+          "label": "Inventory",
+          "description": "Inventory notes from a stated stock export."
+        },
+        {
+          "slug": "procurement",
+          "label": "Procurement",
+          "description": "A buy checklist from stated vendors and lead times."
+        }
+      ]
+    },
+    {
+      "slug": "writing",
+      "label": "Writing",
+      "blurb": "Outlines, drafts, and edits from material the user supplies. It does not invent sources, quotes, or facts that were not given.",
+      "number": 41,
+      "domain": "creative",
+      "aliases": [
+        "prose",
+        "editorial"
+      ],
+      "subshelves": [
+        {
+          "slug": "outlines",
+          "label": "Outlines",
+          "description": "An outline from a stated thesis and audience."
+        },
+        {
+          "slug": "drafts",
+          "label": "Drafts",
+          "description": "A draft from notes the user already has."
+        },
+        {
+          "slug": "edits",
+          "label": "Edits",
+          "description": "An edit pass that keeps the author's claims."
+        }
+      ]
+    },
+    {
+      "slug": "research-methods",
+      "label": "Research Methods",
+      "blurb": "Study plans, lit-review matrices, and protocol notes from questions and sources the user supplies. Uncited claims stay out.",
+      "number": 42,
+      "domain": "education",
+      "aliases": [
+        "methods",
+        "lit-review"
+      ],
+      "subshelves": [
+        {
+          "slug": "study-plans",
+          "label": "Study Plans",
+          "description": "A study plan from a stated question and constraints."
+        },
+        {
+          "slug": "lit-reviews",
+          "label": "Lit Reviews",
+          "description": "A matrix from papers the user already has."
+        },
+        {
+          "slug": "protocols",
+          "label": "Protocols",
+          "description": "A method protocol from stated steps and measures."
         }
       ]
     }

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0fa6969a2fa82d4d5771d62da640cb2ed5afa7752f1b573aaad284d3223f1f79",
+  "id": "agent-supply-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "supply-desk"
+  },
+  "tier": "listed"
+}

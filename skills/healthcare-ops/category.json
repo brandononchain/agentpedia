@@ -1,0 +1,22 @@
+{
+  "label": "Healthcare Ops",
+  "blurb": "Admin and billing work for clinics and payers: eligibility notes, claim packet checklists, and coding worksheets from facts the user supplies. Nothing here diagnoses, treats, or advises on clinical care.",
+  "number": 33,
+  "subshelves": [
+    {
+      "slug": "eligibility",
+      "label": "Eligibility",
+      "description": "Coverage and benefit notes from pasted plan facts."
+    },
+    {
+      "slug": "claims",
+      "label": "Claims",
+      "description": "Claim packet checklists from stated codes and dates."
+    },
+    {
+      "slug": "coding-admin",
+      "label": "Coding Admin",
+      "description": "Admin coding worksheets. Not clinical advice."
+    }
+  ]
+}

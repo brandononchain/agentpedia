@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:91f061b2f7b65f257bb0d6071ad70499494ac23058729b5436dfe1546d3e0775",
+  "id": "skill-payroll-prep-from-hours",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "payroll-prep-from-hours"
+  },
+  "tier": "listed"
+}

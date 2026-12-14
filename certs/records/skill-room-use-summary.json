@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:226329d79aa0391c030db5120f9027a2d963e6b05e7c17b09b93c69053b74a41",
+  "id": "skill-room-use-summary",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "room-use-summary"
+  },
+  "tier": "listed"
+}

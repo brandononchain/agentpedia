@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:db0d18456b4957e4e23fcef8cfdc3381e61c19aeb64b9e8e12357ffb98bcae61",
+  "id": "agent-bench-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "bench-desk"
+  },
+  "tier": "listed"
+}

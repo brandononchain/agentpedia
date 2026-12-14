@@ -1,0 +1,22 @@
+{
+  "label": "Gaming",
+  "blurb": "Engine notes, gameplay design docs, and level checklists from facts the user supplies. It does not ship a build or invent playtest numbers.",
+  "number": 38,
+  "subshelves": [
+    {
+      "slug": "engines",
+      "label": "Engines",
+      "description": "Engine and project setup notes from stated stacks."
+    },
+    {
+      "slug": "design",
+      "label": "Design",
+      "description": "Gameplay design docs from stated goals."
+    },
+    {
+      "slug": "levels",
+      "label": "Levels",
+      "description": "Level checklists from a stated layout."
+    }
+  ]
+}

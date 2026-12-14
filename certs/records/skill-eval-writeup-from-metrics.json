@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:91480919f83f3b6882cb5491dc5f23b611eee51aedd9c294c9ad892daee54938",
+  "id": "skill-eval-writeup-from-metrics",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "eval-writeup-from-metrics"
+  },
+  "tier": "listed"
+}

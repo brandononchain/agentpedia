@@ -1,0 +1,22 @@
+{
+  "label": "Data Science & Machine Learning",
+  "blurb": "Feature plans, training run notes, and evaluation writeups from data and metrics the user supplies. It does not invent a score, ship a model, or claim production readiness from a single notebook.",
+  "number": 36,
+  "subshelves": [
+    {
+      "slug": "features",
+      "label": "Features",
+      "description": "A feature plan from columns the user named."
+    },
+    {
+      "slug": "training",
+      "label": "Training",
+      "description": "A training run note from stated configs."
+    },
+    {
+      "slug": "evaluation",
+      "label": "Evaluation",
+      "description": "An eval writeup from metrics already measured."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d1a10fb7b6712e45838cd8779e1b7f8bfad6523f45194238a19c7dec999aefc6",
+  "id": "skill-equipment-preuse-check",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "equipment-preuse-check"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c03e19e6f6130a061a240f954a793ed088a98f512d8e0b0755c7aa1c39359e2b",
+  "id": "agent-secops-desk",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "agent",
+    "name": "secops-desk"
+  },
+  "tier": "listed"
+}

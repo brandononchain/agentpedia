@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3a89461beeea27e92e16ab41bfe5043519c9129b595314879851cf61e9344249",
+  "id": "skill-dataset-split-plan",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "dataset-split-plan"
+  },
+  "tier": "listed"
+}

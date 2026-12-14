@@ -1,0 +1,27 @@
+{
+  "label": "Accounting",
+  "blurb": "AP and AR close work, reconciliations, and payroll prep from ledgers and exports the user provides. A missing figure stays blank. This is bookkeeping support, not tax, audit, or investment advice.",
+  "number": 35,
+  "subshelves": [
+    {
+      "slug": "payables",
+      "label": "Payables",
+      "description": "AP aging and invoice match from supplied rows."
+    },
+    {
+      "slug": "receivables",
+      "label": "Receivables",
+      "description": "AR aging and collection notes from supplied rows."
+    },
+    {
+      "slug": "close",
+      "label": "Close",
+      "description": "Month-end close checklists from stated cutoffs."
+    },
+    {
+      "slug": "payroll",
+      "label": "Payroll",
+      "description": "Payroll prep from hours and rates the user supplied."
+    }
+  ]
+}

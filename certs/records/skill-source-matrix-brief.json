@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:4cbc73ed4edad9dfe8c33c0fc17c36586796d4109981af7a11cd7aaae043d967",
+  "id": "skill-source-matrix-brief",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "source-matrix-brief"
+  },
+  "tier": "listed"
+}

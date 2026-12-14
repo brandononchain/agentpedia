@@ -1,0 +1,22 @@
+{
+  "label": "Manufacturing & Supply Chain",
+  "blurb": "BOM reviews, inventory notes, and procurement checklists from data the user supplies. It does not place an order or change a warehouse system.",
+  "number": 40,
+  "subshelves": [
+    {
+      "slug": "bom",
+      "label": "Bill of Materials",
+      "description": "A bill of materials review from pasted lines."
+    },
+    {
+      "slug": "inventory",
+      "label": "Inventory",
+      "description": "Inventory notes from a stated stock export."
+    },
+    {
+      "slug": "procurement",
+      "label": "Procurement",
+      "description": "A buy checklist from stated vendors and lead times."
+    }
+  ]
+}

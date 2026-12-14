@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:47a529f081dc0031918a866169e7bf0651a08497dabb04546270f36a149e35f3",
+  "id": "skill-update",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "update"
+  },
+  "tier": "listed"
+}

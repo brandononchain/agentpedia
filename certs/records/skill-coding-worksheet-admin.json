@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e5f733e8b2163bb18371863ec2b72217204aae6500ced41b4f2019ffb7fa9ebb",
+  "id": "skill-coding-worksheet-admin",
+  "issuedAt": "2026-12-14",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "35a42483a5bece141b03232f06d1eae9ca6c822d",
+  "subject": {
+    "kind": "skill",
+    "name": "coding-worksheet-admin"
+  },
+  "tier": "listed"
+}
