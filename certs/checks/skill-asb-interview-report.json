@@ -1,0 +1,29 @@
+{
+  "entry": "skills/people/asb-interview-report",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/score_interview.py",
+        "assets/scores.txt"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "dimensions=4",
+        "low_scores=1",
+        "low=craft",
+        "hires=no"
+      ],
+      "id": "interview-scores"
+    }
+  ],
+  "id": "skill-asb-interview-report",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

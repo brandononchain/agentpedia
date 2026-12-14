@@ -1,0 +1,5 @@
+method=GET
+path=/v1/exports
+auth=bearer
+params=limit,cursor
+errors=401,404,429

@@ -5,6 +5,8 @@ description: >-
   of MSA, DPA, and SOW are missing. Use when the user asks for a vendor
   agreement status from papers they supplied. This is not legal advice.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_vendor.py. No network and no extra packages.
 metadata:
   category: legal-contracts
   subshelf: clauses

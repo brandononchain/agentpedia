@@ -1,0 +1,4 @@
+tx,direction,asset,amount,counterparty
+0xabc,in,USDC,100.00,0x111
+0xdef,out,ETH,0.50,0x222
+0xghi,out,USDC,25.00,0x333

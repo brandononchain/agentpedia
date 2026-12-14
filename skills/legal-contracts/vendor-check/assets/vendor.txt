@@ -1,0 +1,6 @@
+name=Acme Cloud
+dpa=yes
+subprocessors=listed
+security_page=yes
+breach_notice_days=72
+data_location=stated

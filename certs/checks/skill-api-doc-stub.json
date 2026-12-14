@@ -1,0 +1,29 @@
+{
+  "entry": "skills/docs-writing/api-doc-stub",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/check_api_stub.py",
+        "assets/endpoint.txt"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "missing=0",
+        "ready=yes",
+        "method=GET",
+        "calls_api=no"
+      ],
+      "id": "stub-ready"
+    }
+  ],
+  "id": "skill-api-doc-stub",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

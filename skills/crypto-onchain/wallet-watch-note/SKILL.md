@@ -5,6 +5,8 @@ description: >-
   address. Use when the user asks to watch a wallet. The skill does not move
   funds or sign a transaction.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/watch_transfers.py. No network and no extra packages.
 metadata:
   category: crypto-onchain
   subshelf: wallets

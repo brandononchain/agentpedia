@@ -1,0 +1,3 @@
+decision=Ship lint gate owner=Ada due=2026-12-20
+decision=Defer Brain pricing owner=Brandon due=2026-12-30
+action=Send summary owner=Sam due=2026-12-15

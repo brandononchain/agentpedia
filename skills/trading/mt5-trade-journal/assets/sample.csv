@@ -1,0 +1,4 @@
+symbol,side,lots,entry,exit,pnl,note
+EURUSD,buy,0.10,1.0800,1.0820,20.00,clean breakout
+XAUUSD,sell,0.05,2650.0,2655.0,-25.00,stopped
+EURUSD,buy,0.20,1.0700,1.0710,20.00,scale in

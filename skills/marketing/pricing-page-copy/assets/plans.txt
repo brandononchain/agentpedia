@@ -1,0 +1,3 @@
+plan=Free price=0 includes=Listed badges
+plan=Pro price=29 includes=Verified checks, review queue
+plan=Enterprise price=custom includes=Signed certs, SSO

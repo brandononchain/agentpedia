@@ -1,0 +1,4 @@
+from=boss@example.com subject=Need Q4 numbers by Friday
+from=news@example.com subject=Your weekly digest
+from=billing@vendor.com subject=Invoice 44 due
+from=ada@example.com subject=Lunch tomorrow?

@@ -2586,3 +2586,49 @@ select.select-field {
     transform: none;
   }
 }
+
+.review-checklist {
+  margin: 0 0 1.4rem;
+}
+
+.review-checklist-item {
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid var(--rule);
+}
+
+.review-checklist-item dt {
+  font-weight: 600;
+}
+
+.review-checklist-item dd {
+  margin: 0.25rem 0 0;
+}
+
+.review-queue-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.review-queue-list > li {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--rule);
+  overflow-wrap: anywhere;
+}
+
+.review-queue-title {
+  margin: 0 0 0.2rem;
+}
+
+.review-queue-meta,
+.review-queue-links {
+  margin: 0.15rem 0 0;
+}
+
+.review-queue-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.35rem;
+}

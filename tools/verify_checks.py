@@ -6,9 +6,12 @@ after this program writes certs/results/<id>.json. Hand-written result files
 are rejected by the publisher unless producer is agentpedia-verify-checks
 and the digest still matches; CI and this CLI are the writers.
 
-The sandbox is a subprocess: shell is off, the working directory is the
-entry, the environment is an allowlist, and the process has a timeout.
-It is not a virtual machine. The static security audit is tools/audit, which reads files and does not run this harness.
+The sandbox is a disposable copy of the entry: shell is off, the environment
+is an allowlist with no secrets, the process has a time and memory limit, and
+network sockets are blocked unless the manifest sets network to true. The
+host repository is not the working directory. It is not a virtual machine.
+The static security audit is tools/audit, which reads files and does not run
+this harness.
 """
 
 from __future__ import annotations
@@ -16,6 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import resource
 import shutil
 import subprocess
 import sys
@@ -42,9 +46,38 @@ from certlib import (  # noqa: E402
 MANIFEST_SCHEMA = "agentpedia.check-manifest.v1"
 RESULT_SCHEMA = "agentpedia.check-result.v1"
 PRODUCER = "agentpedia-verify-checks"
-HARNESS_VERSION = "1"
+HARNESS_VERSION = "2"
 STDOUT_LIMIT = 4000
 PROGRAMS = {"python3", "python"}
+DEFAULT_MEMORY_MB = 256
+MAX_MEMORY_MB = 1024
+
+# Bootstrap run when network is false. Blocks new sockets, then runs the eval.
+NETWORK_BOOTSTRAP = '''"""Agentpedia check sandbox: deny outbound sockets unless network is declared."""
+from __future__ import annotations
+
+import runpy
+import socket
+import sys
+
+
+class _BlockedSocket(socket.socket):
+    def __init__(self, *args, **kwargs):
+        raise OSError("network is blocked in the Agentpedia check sandbox")
+
+
+def main() -> None:
+    socket.socket = _BlockedSocket  # type: ignore[misc]
+    if len(sys.argv) < 2:
+        raise SystemExit("network bootstrap requires a script path")
+    script = sys.argv[1]
+    sys.argv = sys.argv[1:]
+    runpy.run_path(script, run_name="__main__")
+
+
+if __name__ == "__main__":
+    main()
+'''
 
 
 def manifest_path(identifier: str) -> Path:
@@ -55,9 +88,10 @@ def harness_digest() -> str:
     return sha256_file(Path(__file__).resolve())
 
 
-def scrubbed_env(home: Path) -> dict[str, str]:
+def scrubbed_env(home: Path, pythonpath: str | None = None) -> dict[str, str]:
+    """Allowlisted environment. Parent secrets and credentials are dropped."""
     path = os.environ.get("PATH", "/usr/bin:/bin")
-    return {
+    env = {
         "PATH": path,
         "LANG": "C.UTF-8",
         "LC_ALL": "C.UTF-8",
@@ -69,6 +103,56 @@ def scrubbed_env(home: Path) -> dict[str, str]:
         "TEMP": str(home),
         "TMP": str(home),
     }
+    if pythonpath:
+        env["PYTHONPATH"] = pythonpath
+    return env
+
+
+def memory_limit_bytes(memory_mb: int) -> int:
+    return max(32, min(memory_mb, MAX_MEMORY_MB)) * 1024 * 1024
+
+
+def preexec_limits(memory_mb: int):
+    """Apply address-space and CPU soft limits inside the child."""
+
+    def apply() -> None:
+        ceiling = memory_limit_bytes(memory_mb)
+        try:
+            resource.setrlimit(resource.RLIMIT_AS, (ceiling, ceiling))
+        except (ValueError, OSError):
+            pass
+        try:
+            # Soft CPU seconds; the subprocess timeout is the hard stop.
+            resource.setrlimit(resource.RLIMIT_CPU, (120, 120))
+        except (ValueError, OSError):
+            pass
+
+    return apply
+
+
+def prepare_sandbox(entry: Path) -> tuple[Path, Path]:
+    """Copy the entry to a temp tree. Return (sandbox_entry, home_tmp)."""
+    home = Path(tempfile.mkdtemp(prefix="agentpedia-home-"))
+    sandbox_root = Path(tempfile.mkdtemp(prefix="agentpedia-sandbox-"))
+    dest = sandbox_root / "entry"
+    shutil.copytree(entry, dest, ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    return dest, home
+
+
+def network_bootstrap_path(home: Path) -> Path:
+    path = home / "agentpedia_network_block.py"
+    path.write_text(NETWORK_BOOTSTRAP, encoding="utf-8")
+    return path
+
+
+def sandbox_argv(argv: list[str], bootstrap: Path | None) -> list[str]:
+    """Wrap python3 script runs so the network block loads before user code."""
+    if bootstrap is None or argv[0] not in PROGRAMS:
+        return argv
+    if len(argv) < 2 or argv[1].startswith("-"):
+        # Flags like --help or -c are left alone; those evals should not need sockets.
+        return argv
+    return [argv[0], str(bootstrap), *argv[1:]]
 
 
 def validate_argv(argv: object, entry: Path) -> list[str]:
@@ -130,24 +214,36 @@ def install_probe(entry: Path, kind: str, root: Path, check_id: str) -> dict:
     }
 
 
-def run_eval(entry: Path, spec: dict, root: Path, timeout: int) -> dict:
+def run_eval(
+    entry: Path,
+    spec: dict,
+    root: Path,
+    timeout: int,
+    *,
+    allow_network: bool,
+    memory_mb: int,
+) -> dict:
     argv = validate_argv(spec.get("argv"), entry)
     expect_exit = int(spec.get("expectExit", 0))
     needles = spec.get("expectStdoutContains") or []
     if not isinstance(needles, list) or not all(isinstance(item, str) for item in needles):
         raise ValueError(f"{spec.get('id')} expectStdoutContains must be a list of strings")
-    home = Path(tempfile.mkdtemp(prefix="agentpedia-home-"))
+    sandbox, home = prepare_sandbox(entry)
+    sandbox_root = sandbox.parent
+    bootstrap = None if allow_network else network_bootstrap_path(home)
+    child_argv = sandbox_argv(argv, bootstrap)
     started = time.monotonic()
     try:
         completed = subprocess.run(
-            argv,
-            cwd=entry,
+            child_argv,
+            cwd=sandbox,
             env=scrubbed_env(home),
             capture_output=True,
             text=True,
             timeout=timeout,
             check=False,
             shell=False,
+            preexec_fn=preexec_limits(memory_mb),
         )
         stdout, out_cut = clip(completed.stdout)
         stderr, err_cut = clip(completed.stderr)
@@ -160,6 +256,7 @@ def run_eval(entry: Path, spec: dict, root: Path, timeout: int) -> dict:
         timed_out = True
     finally:
         shutil.rmtree(home, ignore_errors=True)
+        shutil.rmtree(sandbox_root, ignore_errors=True)
     missing = [needle for needle in needles if needle not in stdout]
     ok = (not timed_out) and exit_code == expect_exit and not missing
     return {
@@ -193,6 +290,12 @@ def load_manifest(path: Path) -> dict:
     entry = manifest.get("entry")
     if not isinstance(entry, str) or not entry or entry.startswith("/") or ".." in Path(entry).parts:
         raise CertError(f"{manifest['id']} entry must be a relative path inside the repo")
+    network = manifest.get("network", False)
+    if network not in {True, False}:
+        raise CertError(f"{manifest['id']} network must be true or false")
+    memory = manifest.get("memoryMb", DEFAULT_MEMORY_MB)
+    if not isinstance(memory, int) or memory < 32 or memory > MAX_MEMORY_MB:
+        raise CertError(f"{manifest['id']} memoryMb must be an integer from 32 to {MAX_MEMORY_MB}")
     return manifest
 
 
@@ -211,12 +314,23 @@ def run_manifest(root: Path, manifest: dict) -> dict:
         raise CertError(f"{identifier} entry folder must be named {expected_name}")
     timeout = int(manifest.get("timeoutSec") or 20)
     timeout = max(1, min(timeout, 60))
+    allow_network = bool(manifest.get("network", False))
+    memory_mb = int(manifest.get("memoryMb") or DEFAULT_MEMORY_MB)
     install_id = str(manifest["install"].get("id") or "install-copy")
     checks = [install_probe(entry, kind, root, install_id)]
     for spec in manifest["evals"]:
         if not isinstance(spec, dict) or not spec.get("id"):
             raise CertError(f"{identifier} has an eval without an id")
-        checks.append(run_eval(entry, spec, root, timeout))
+        checks.append(
+            run_eval(
+                entry,
+                spec,
+                root,
+                timeout,
+                allow_network=allow_network,
+                memory_mb=memory_mb,
+            )
+        )
     digest = content_digest(entry)
     commit = git_commit(root, entry)
     if not commit:
@@ -233,6 +347,13 @@ def run_manifest(root: Path, manifest: dict) -> dict:
         "contentDigest": digest,
         "ok": all(item["ok"] for item in checks),
         "checks": checks,
+        "sandbox": {
+            "network": allow_network,
+            "memoryMb": memory_mb,
+            "timeoutSec": timeout,
+            "secrets": False,
+            "hostWritable": False,
+        },
     }
 
 

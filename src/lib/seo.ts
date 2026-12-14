@@ -68,11 +68,11 @@ export const CERT_FAQ: FaqItem[] = [
   },
   {
     q: "What does Verified mean?",
-    a: "Verified is Listed plus a recorded run of tools/verify_checks.py. The run shows that the declared checks printed what the manifest required. The phase 2 sandbox, with no network and canary credentials, is not that gate yet.",
+    a: "Verified is Listed plus a recorded run of tools/verify_checks.py. The harness copies the entry into a disposable sandbox with a scrubbed environment, a timeout, a memory ceiling, and blocked sockets unless the manifest declares network. The run shows that the declared checks printed what the manifest required.",
   },
   {
     q: "What does Certified mean?",
-    a: "Certified is a current Verified run plus a human review stored in the certificate: a GitHub login, a date, and notes. When an author login is recorded, that person cannot review their own entry. The publisher does not invent the review.",
+    a: "Certified is a current Verified run plus a human review stored in the certificate: a GitHub login, a date, and notes against the maintainer checklist. Approval is through tools/review.py or a pull request. The review queue lists Verified entries waiting for that review. When an author login is recorded, that person cannot review their own entry. The publisher does not invent the review.",
   },
   {
     q: "What does re-check pending mean?",

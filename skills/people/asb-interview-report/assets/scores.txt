@@ -1,0 +1,4 @@
+dimension=problem_solving score=4 evidence=Walked through a lint failure
+dimension=communication score=3 evidence=Clear but rushed the close
+dimension=ownership score=4 evidence=Named a follow-up owner
+dimension=craft score=2 evidence=Skipped tests in the exercise

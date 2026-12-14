@@ -5,6 +5,8 @@ description: >-
   actuators before a sim run. Use when the user pastes MJCF and asks to check
   the scene first.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_mjcf.py. No network and no extra packages.
 metadata:
   category: robotics
   subshelf: simulation

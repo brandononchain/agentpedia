@@ -5,6 +5,8 @@ description: >-
   line reason for each message. Use when the user asks to triage email or a pile
   of messages.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/triage_inbox.py. No network and no extra packages.
 metadata:
   category: productivity
   subshelf: inbox

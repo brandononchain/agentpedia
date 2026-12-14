@@ -1,0 +1,3 @@
+fix(webhooks): retry deliveries that receive a 429
+
+Retry three times with backoff after a rate limit.

@@ -25,6 +25,7 @@ export function WikiRail({
         <Link href="/changelog">Recent changes</Link>
         <Link href="/lint">How we lint</Link>
         <Link href="/certification">Certification</Link>
+        <Link href="/review-queue">Review queue</Link>
         <Link href="/brain">Brain</Link>
         <Link href="/submit">Submit</Link>
         <button

@@ -5,6 +5,8 @@ description: >-
   search tool supplied. Use when the user asks for a briefing on a topic and
   wants citations, not a general essay.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/brief_sources.py. No network and no extra packages.
 metadata:
   category: web-research
   subshelf: briefs

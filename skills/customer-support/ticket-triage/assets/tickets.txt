@@ -1,0 +1,3 @@
+id=T1 text=export button does nothing since Tuesday
+id=T2 text=please refund invoice 19
+id=T3 text=how do I reset my password per the help center

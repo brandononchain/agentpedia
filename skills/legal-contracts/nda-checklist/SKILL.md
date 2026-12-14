@@ -5,6 +5,8 @@ description: >-
   the return duty, and marks anything missing. Use when the user asks for an
   NDA check. This is not legal advice.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_nda.py. No network and no extra packages.
 metadata:
   category: legal-contracts
   subshelf: ndas
