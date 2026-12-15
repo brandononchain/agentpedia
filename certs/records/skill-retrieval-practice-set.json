@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1fc1164854befd6b003e4b03c580fe97afb780bfa19fb9b1e183938de86f3d43",
+  "id": "skill-retrieval-practice-set",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "retrieval-practice-set"
+  },
+  "tier": "listed"
+}

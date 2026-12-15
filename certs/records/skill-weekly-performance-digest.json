@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ebbe423bf73c98e3a9fc070b21b0461205fcb56f0a229ab2971c6b9207622da7",
+  "id": "skill-weekly-performance-digest",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "weekly-performance-digest"
+  },
+  "tier": "listed"
+}

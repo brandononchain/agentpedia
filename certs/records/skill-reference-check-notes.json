@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:577fa130ad85911f45e0411c64111560bef868145462fe97c01814162fd38aa7",
+  "id": "skill-reference-check-notes",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "reference-check-notes"
+  },
+  "tier": "listed"
+}
