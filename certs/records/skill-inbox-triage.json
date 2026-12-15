@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:a80fb58b01127615641e3c1454f70bcecfde7d6d8cf4261101d6138c107dfc76",
+  "contentDigest": "sha256:a7a558da3e1258b49ef2b5db48e428084b847bf8f96a7524ba470772542d3ff4",
   "id": "skill-inbox-triage",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "inbox-triage"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

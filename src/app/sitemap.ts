@@ -16,6 +16,7 @@ const STATIC_PAGES: { path: string; files: string[] }[] = [
   { path: "/az/numbered", files: ["src/app/az/numbered/page.tsx"] },
   { path: "/glossary", files: ["src/app/glossary/page.tsx"] },
   { path: "/certification", files: ["src/app/certification/page.tsx"] },
+  { path: "/review-queue", files: ["src/app/review-queue/page.tsx", "data/review-checklist.json", "data/certificates.json"] },
   { path: "/certify", files: ["src/app/certify/page.tsx"] },
   { path: "/security", files: ["src/app/security/page.tsx", "data/catalog.json"] },
   { path: "/security/methodology", files: ["src/app/security/methodology/page.tsx", "data/catalog.json"] },

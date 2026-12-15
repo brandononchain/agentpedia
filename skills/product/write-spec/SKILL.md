@@ -6,6 +6,8 @@ description: >-
   feature with goals and non-goals, defining success metrics and acceptance
   criteria, or breaking a big ask into a phased spec
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_spec.py. No network and no extra packages.
 metadata:
   category: product
   subshelf: specs

@@ -1,0 +1,12 @@
+<mujoco>
+  <worldbody>
+    <body name="base">
+      <body name="arm">
+        <joint name="shoulder" type="hinge"/>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor name="shoulder_motor" joint="elbow"/>
+  </actuator>
+</mujoco>

@@ -63,3 +63,6 @@ data/.embedding-cache/
 
 # sourcer HTTP cache
 tools/sourcing/cache/
+
+# Local scaffold output from skill-author checks
+skills/**/scratch/

@@ -72,12 +72,12 @@ ID_RE = re.compile(r"^(skill|agent)-[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 LIMITS = [
     "Phase 1 is a static reading of the files. It does not execute the entry, and it is not a penetration test.",
-    "Sandbox, prompt-injection red-team, and manual review are recorded as not run. They are not gates yet.",
+    "Prompt-injection red-team is recorded as not run. It is not a gate yet.",
     "Listed means lint scored 100 and the static audit is not on hold.",
     "A high finding is a warning until its grace period ends. Critical, grade F, or a high finding past grace is on hold.",
-    "Verified means Listed plus the recorded install probe and evals. The phase 2 sandbox is not that gate.",
+    "Verified means Listed plus the recorded install probe and evals in the check sandbox.",
     "Certified means Verified plus a named review. The reviewer cannot be the author when an author login is recorded.",
-    "The check sandbox is a scrubbed subprocess with a timeout. It is not a virtual machine.",
+    "The check sandbox is a disposable copy with a scrubbed environment, a timeout, a memory ceiling, and blocked sockets unless network is declared. It is not a virtual machine.",
     "A changed digest voids the previous audit. The build re-audits the current files.",
 ]
 

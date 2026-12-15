@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:f50cab403a58dba956127fabab663865d3bd8f3252a6f190e6400483db3590b0",
+  "contentDigest": "sha256:cae2eeb882ce5d54c7e18e0d985f5543ae3989eef108b66def46d12397843908",
   "id": "skill-mt5-trade-journal",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "mt5-trade-journal"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

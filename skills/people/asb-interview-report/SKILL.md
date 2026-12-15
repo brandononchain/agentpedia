@@ -5,6 +5,8 @@ description: >-
   disproved, or still untested. Use when the user asks to write up what the
   interviews found. It does not invent a quote, a customer, or a next strategy.
 license: CC-BY-4.0
+compatibility: >-
+  Python 3.10 or newer for scripts/score_interview.py. No network and no extra packages.
 metadata:
   category: people
   subshelf: interviews

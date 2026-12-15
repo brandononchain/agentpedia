@@ -5,6 +5,8 @@ description: >-
   act on. Use when the user asks for release notes, a launch note, or a plain-
   language what-changed.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/group_release_notes.py. No network and no extra packages.
 metadata:
   category: docs-writing
   subshelf: releases

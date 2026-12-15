@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:58fd490d0a9b338984284e33190bdf0783ed827b68512f07aef3d0c1b16b4453",
+  "contentDigest": "sha256:d1aaf043459602f2ac7ee9e7fd338e18d0e83b931ac9f38b63eb4ef0c97e6de1",
   "id": "skill-k12-check-for-understanding",
   "issuedAt": "2026-11-27",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "k12-check-for-understanding"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

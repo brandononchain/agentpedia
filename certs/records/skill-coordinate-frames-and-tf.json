@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:947caf05504caf9708fafb0454d480799f9d91b23a90220168ad5adcc69c92f8",
+  "contentDigest": "sha256:71648ae5f9680098de0a352adcbef0ca51eb20491b397b1e6f73b4057acf5778",
   "id": "skill-coordinate-frames-and-tf",
   "issuedAt": "2026-12-12",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "coordinate-frames-and-tf"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

@@ -1,0 +1,5 @@
+model,task,score,latency_ms
+alpha,summarize,0.82,120
+beta,summarize,0.80,90
+alpha,extract,0.75,140
+beta,extract,0.78,110

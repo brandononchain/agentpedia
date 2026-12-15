@@ -14,6 +14,7 @@ const LINKS = [
   { href: "/lint", label: "How we lint", secondary: true },
   { href: "/security", label: "Security" },
   { href: "/certification", label: "Certification", secondary: true },
+  { href: "/review-queue", label: "Review queue", secondary: true },
   { href: "/brain", label: "Brain" },
   { href: "/submit", label: "Submit" },
 ];

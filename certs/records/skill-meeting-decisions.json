@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:909a4ce4e9ac20cb47dc9ff7c3529a166f11be3b7687fc92fe25ca3fccd93ca2",
+  "contentDigest": "sha256:8e18d02a1d571614d106cf216a69ce0c6d06d3a7d445114509893ab4db06ae51",
   "id": "skill-meeting-decisions",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "meeting-decisions"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

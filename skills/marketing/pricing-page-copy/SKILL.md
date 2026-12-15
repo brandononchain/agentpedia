@@ -5,6 +5,8 @@ description: >-
   included, and what happens next. Use when the user asks for pricing page copy
   or a plan comparison.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_pricing_copy.py. No network and no extra packages.
 metadata:
   category: marketing
   subshelf: pricing

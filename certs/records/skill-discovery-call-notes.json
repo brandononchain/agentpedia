@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:91b479c00691a48a3314fc760eb77ec3d4c4135d173f0eb50184edd70ec5d508",
+  "contentDigest": "sha256:0de8ea32b95a566d1e091542e80a1d259f557fc96a97caea1e25cdc90fbcd71c",
   "id": "skill-discovery-call-notes",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "discovery-call-notes"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

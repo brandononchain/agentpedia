@@ -1,0 +1,30 @@
+{
+  "entry": "skills/media-content/subtitle-cue-sheet",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/subtitle_cues.py",
+        "--format",
+        "srt",
+        "assets/sample.csv"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "format=srt",
+        "cues=2",
+        "ready=yes"
+      ],
+      "id": "subtitle-srt"
+    }
+  ],
+  "id": "skill-subtitle-cue-sheet",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

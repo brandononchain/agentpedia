@@ -5,6 +5,8 @@ description: >-
   status quo, and a next step. Use when the user asks to write up a sales call
   or discovery notes.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_discovery.py. No network and no extra packages.
 metadata:
   category: sales-gtm
   subshelf: discovery
