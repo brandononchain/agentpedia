@@ -1,0 +1,26 @@
+{
+  "entry": "skills/design-frontend/target-size-check",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/check_target.py",
+        "--self-test"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "self-test=ok"
+      ],
+      "id": "self-test"
+    }
+  ],
+  "id": "skill-target-size-check",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

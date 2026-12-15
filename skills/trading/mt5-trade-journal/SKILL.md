@@ -6,8 +6,7 @@ description: >-
   position, or write up an MT5 deal.
 license: Apache-2.0
 compatibility: >-
-  Reads numbers the user pastes or a MetaTrader 5 connector the user has already
-  authorized. Does not send orders.
+  Python 3.10 or newer for scripts/journal_summary.py. No network and no extra packages.
 metadata:
   category: trading
   subshelf: journaling

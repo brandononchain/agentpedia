@@ -1,0 +1,6 @@
+title=UC Irvine skill smells study
+url=https://example.edu/paper
+claim=Over 99% of 238 SKILL.md files had at least one skill smell
+title=Agent Skills spec
+url=https://example.com/spec
+claim=A skill is a SKILL.md folder with instructions and optional scripts

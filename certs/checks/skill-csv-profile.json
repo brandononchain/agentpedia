@@ -1,18 +1,27 @@
 {
-  "schema": "agentpedia.check-manifest.v1",
-  "id": "skill-csv-profile",
   "entry": "skills/data-analysis/csv-profile",
-  "timeoutSec": 20,
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/profile_csv.py",
+        "assets/sample.csv"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "rows=3",
+        "columns=4"
+      ],
+      "id": "profile-sample"
+    }
+  ],
+  "id": "skill-csv-profile",
   "install": {
     "id": "install-copy",
     "kind": "copy-tree"
   },
-  "evals": [
-    {
-      "id": "profile-sample",
-      "argv": ["python3", "scripts/profile_csv.py", "assets/sample.csv"],
-      "expectExit": 0,
-      "expectStdoutContains": ["rows=3", "columns=4"]
-    }
-  ]
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
 }

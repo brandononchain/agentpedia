@@ -1,0 +1,4 @@
+parent=world child=base
+parent=base child=arm
+parent=arm child=gripper
+parent=missing child=camera

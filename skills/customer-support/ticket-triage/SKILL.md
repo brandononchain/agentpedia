@@ -5,6 +5,8 @@ description: >-
   fact that decided the bucket. Use when the user asks to triage a queue before
   anyone answers.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/triage_tickets.py. No network and no extra packages.
 metadata:
   category: customer-support
   subshelf: triage

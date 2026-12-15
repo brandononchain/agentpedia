@@ -5,6 +5,8 @@ description: >-
   reference and a test note. Use when the user asks for a code review, a PR
   review, or a second pass before merge.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/group_findings.py. No network and no extra packages.
 metadata:
   category: dev-tools
   subshelf: review

@@ -1,0 +1,36 @@
+{
+  "schema": "agentpedia.review-checklist.v1",
+  "version": 1,
+  "reviewerPolicy": {
+    "namedHuman": "brandon",
+    "githubLogin": "brandononchain",
+    "note": "Certified requires a named human review. Approval is through tools/review.py or a PR that edits the certificate record. There is no public web form."
+  },
+  "items": [
+    {
+      "id": "security",
+      "title": "Security",
+      "prompt": "Does the entry avoid secrets, unsafe shell, exfiltration hosts, and over-broad tool access? Does the static audit grade still make sense for these files?"
+    },
+    {
+      "id": "scope",
+      "title": "Scope",
+      "prompt": "Is the job clear, and does the description say when to use the skill? Does the body stay inside that job?"
+    },
+    {
+      "id": "boundaries",
+      "title": "Boundaries",
+      "prompt": "Are the refuse-to-do lines real and enforceable? Would an agent following the steps still stay within them?"
+    },
+    {
+      "id": "attribution",
+      "title": "Attribution",
+      "prompt": "Are author, license, and upstream or NOTICE credits present and accurate when the entry is derived work?"
+    },
+    {
+      "id": "quality",
+      "title": "Quality",
+      "prompt": "Are the steps, example, and validation concrete enough to follow? Do the Verified checks exercise the real behavior, not a no-op?"
+    }
+  ]
+}

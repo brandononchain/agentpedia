@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:4f4b1d050da05821406d67824d080f24364c0026c73fbb701690d72a0d1b29a0",
+  "contentDigest": "sha256:c1c080268b637fc202a7b288a2228f614e68f2c8082098b96e0d786aa929a678",
   "id": "skill-vendor-check",
   "issuedAt": "2026-12-10",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "vendor-check"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

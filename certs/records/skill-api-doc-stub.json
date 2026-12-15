@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:f65d1d0e8932ddfc8c0f510d5816d1eb6554e95515a2b33e9075ca73af21bc13",
+  "contentDigest": "sha256:ade2a50ac634ee255cc5574f1dc6a086810e55f214440e0dc37b300b8875a06c",
   "id": "skill-api-doc-stub",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "api-doc-stub"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

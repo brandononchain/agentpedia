@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "argv": [
+        "agentpedia-install-probe",
+        "copy-tree",
+        "SKILL.md"
+      ],
+      "cwd": "skills/design-frontend/viewport-overflow-scan",
+      "durationMs": 0,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "install-copy",
+      "kind": "install",
+      "ok": true,
+      "stderr": "",
+      "stdout": "files=3\nSKILL.md=present\nbytes=2948\n",
+      "truncated": false
+    },
+    {
+      "argv": [
+        "python3",
+        "scripts/scan_overflow.py",
+        "--self-test"
+      ],
+      "cwd": "skills/design-frontend/viewport-overflow-scan",
+      "durationMs": 40,
+      "exitCode": 0,
+      "expectExit": 0,
+      "id": "self-test",
+      "kind": "eval",
+      "ok": true,
+      "stderr": "",
+      "stdout": "self-test=ok\n",
+      "truncated": false
+    }
+  ],
+  "contentDigest": "sha256:5c8f381cab91c097c56a84ed9373af3e1fa3b03cd1701ef08ad7e7e8ee78eb70",
+  "harnessDigest": "sha256:5072b58dcb1d3c1e038c7a3093de63b7b041ec13efdb49ffa885cf68f02b9e7f",
+  "harnessVersion": "2",
+  "id": "skill-viewport-overflow-scan",
+  "manifestDigest": "sha256:4a1fb8dbfa97af3ac37e4dd21c6e2ae073d6db0ed6e8f6a9b3927335dbf60f3b",
+  "ok": true,
+  "producer": "agentpedia-verify-checks",
+  "ranAt": "2026-12-14T03:40:26.679293+00:00",
+  "sandbox": {
+    "hostWritable": false,
+    "memoryMb": 256,
+    "network": false,
+    "secrets": false,
+    "timeoutSec": 20
+  },
+  "schema": "agentpedia.check-result.v1",
+  "sourceCommit": "628f57c7644be7ef0d49bbca896c128550baf692"
+}

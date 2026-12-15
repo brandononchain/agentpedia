@@ -1,0 +1,3 @@
+q=What is a variable? level=recall
+q=Why might two agents need the same skill? level=explain
+q=Write a one-line description that says when to use a skill. level=apply

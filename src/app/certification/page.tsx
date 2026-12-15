@@ -45,7 +45,8 @@ export default function CertificationPage() {
           <h2>Tiers</h2>
           <p>
             A higher tier includes the checks below it. A badge shows the tier that is current today. When the files
-            change, or a date passes, the badge says re-check pending or expired instead of the claimed tier.
+            change, or a date passes, the badge says re-check pending or expired instead of the claimed tier. This
+            build reports {stats.listed} listed, {stats.verified} verified, and {stats.certified} certified.
           </p>
         </section>
         <section id="listed">
@@ -72,22 +73,24 @@ export default function CertificationPage() {
           <h3>Verified</h3>
           <p>
             Verified is Listed plus a recorded run of <code>tools/verify_checks.py</code>. The harness copies the entry
-            to a temporary directory and checks that <code>SKILL.md</code> or <code>AGENT.md</code> is non-empty. It
-            then runs each declared eval as a subprocess: no shell, a timeout, and an environment limited to{" "}
-            <code>PATH</code>, locale, and Python isolation flags. Home and temp point at a fresh directory. Secrets
-            from the parent process are dropped.
+            into a disposable sandbox and checks that <code>SKILL.md</code> or <code>AGENT.md</code> is non-empty. It
+            then runs each declared eval as a subprocess: no shell, a timeout, a memory ceiling, and an environment
+            limited to <code>PATH</code>, locale, and Python isolation flags. Home and temp point at a fresh directory.
+            Secrets from the parent process are dropped. Network sockets are blocked unless the check manifest sets{" "}
+            <code>network</code> to true. The host repository is not the working directory for the eval.
           </p>
           <p>
             The result file lives in <code>certs/results/</code>. The build refuses a Verified or Certified claim that
             has no passing result, or whose result digest and commit do not match the certificate record. This volume
-            does not invent those results.
+            does not invent those results. A failed harness run leaves the entry Listed and names it in the certify
+            report.
           </p>
           <p>
             The static audit is a separate reading of the files. Verified does not replace it. The check sandbox is a
-            scrubbed subprocess, not a virtual machine, and the phase 2 no-network sandbox is not this gate.
-            A passing eval shows that the declared command printed what the manifest required. It does not show that
-            every other command the skill describes is correct. A run stays current for 90 days. Editing the entry, the
-            harness, or the check manifest sets the certificate to re-check pending.
+            scrubbed subprocess, not a virtual machine. A passing eval shows that the declared command printed what the
+            manifest required. It does not show that every other command the skill describes is correct. A run stays
+            current for 90 days. Editing the entry, the harness, or the check manifest sets the certificate to re-check
+            pending.
           </p>
         </section>
         <section id="certified">
@@ -95,12 +98,16 @@ export default function CertificationPage() {
           <p>
             Certified is a current Verified run plus a human review stored in the certificate record: a GitHub login, a
             date, and notes. There is no Certified entry in this repository until a person writes that review. The
-            publisher does not fill one in.
+            publisher does not fill one in. Verified entries waiting for that review are listed on the{" "}
+            <Link href="/review-queue">review queue</Link>.
           </p>
           <p>
-            A review is a reading of the entry and the recorded run. It is not the phase 1 static audit, which already
-            ran at build time. When an author login is recorded, that person cannot review their own entry. Certified
-            expires on the earlier of the 90-day run window and 365 days after the review date.
+            A review is a reading of the entry and the recorded run against the checklist in{" "}
+            <code>data/review-checklist.json</code> (security, scope, boundaries, attribution, quality). Maintainers
+            record approval with <code>python3 tools/review.py approve &lt;slug&gt; --reviewer brandon --notes &quot;…&quot;</code>{" "}
+            or by editing the certificate record in a pull request. There is no public web form. When an author login is
+            recorded, that person cannot review their own entry. Certified expires on the earlier of the 90-day run
+            window and 365 days after the review date.
           </p>
         </section>
         <section id="status">

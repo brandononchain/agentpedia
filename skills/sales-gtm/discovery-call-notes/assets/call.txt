@@ -1,0 +1,5 @@
+pain=Manual certificate renewals take a day
+buyer=Ops lead Ada
+budget=stated quarterly
+next_step=Send sandbox invite
+competitor=mentioned Skills.sh

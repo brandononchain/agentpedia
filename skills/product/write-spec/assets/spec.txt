@@ -1,0 +1,4 @@
+problem=Authors cannot see Verified vs Listed
+goal=Show tier counts and a review queue
+non_goal=Auto-certify without a human
+success=Queue lists every Verified entry

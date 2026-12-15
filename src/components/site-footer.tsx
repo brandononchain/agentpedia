@@ -9,6 +9,8 @@ const LINKS: { href: string; label: string }[] = [
   { href: "/brain", label: "Brain API" },
   { href: "/security", label: "Security" },
   { href: "/lint", label: "How we lint" },
+  { href: "/certification", label: "Certification" },
+  { href: "/review-queue", label: "Review queue" },
   { href: REPO_URL, label: "GitHub" },
   { href: `${REPO_URL}/blob/main/LICENSE`, label: "License" },
 ];
