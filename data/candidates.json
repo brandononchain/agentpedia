@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3665,
-    "imported": 170,
+    "queued": 3657,
+    "imported": 178,
     "rejected": 57,
     "discovered": 6693
   },
@@ -225,8 +225,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/debugging-and-error-recovery"
     },
     {
       "name": "defuddle",
@@ -489,8 +489,8 @@
       "licenseState": "compatible",
       "shelf": "devops-cloud",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/devops-cloud/shipping-and-launch"
     },
     {
       "name": "source-driven-development",
@@ -1941,8 +1941,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 178.06,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/agentic-eval"
     },
     {
       "name": "create-architectural-decision-record",
@@ -4053,8 +4053,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 167.47,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/email-sequence"
     },
     {
       "name": "call-summary",
@@ -14169,8 +14169,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/mcp-security-audit"
     },
     {
       "name": "md-to-docx",
@@ -20481,8 +20481,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/product-vision"
     },
     {
       "name": "protocolsio-integration",
@@ -24297,8 +24297,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.19,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/weekly-performance-digest"
     },
     {
       "name": "stockbee-episodic-pivot-analyzer",
@@ -33657,8 +33657,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/risk-metrics-calculation"
     },
     {
       "name": "saga-orchestration",

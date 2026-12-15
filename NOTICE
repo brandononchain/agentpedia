@@ -371,3 +371,19 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/wshobson/agents/blob/36715e2bc3094d584612ec4cf91d290bfb526ac8/plugins/machine-learning-ops/skills/ml-pipeline-workflow/SKILL.md
 - ai-seo, Copyright (c) 2025 Corey Haines, MIT
   Source: https://github.com/coreyhaines31/marketingskills/blob/64d38bd2457a813a7c8db1f2f7d0a0cd87bdecb1/skills/ai-seo/SKILL.md
+- product-vision, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/product-vision/SKILL.md
+- shipping-and-launch, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/shipping-and-launch/SKILL.md
+- debugging-and-error-recovery, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/debugging-and-error-recovery/SKILL.md
+- email-sequence, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/f25a35d97b8f776bae5361a19172c4d23b7694d6/marketing/skills/email-sequence/SKILL.md
+- weekly-performance-digest, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/d042cecdc463297e123d4978d4ad9a071c7ede4d/skills/weekly-performance-digest/SKILL.md
+- risk-metrics-calculation, Copyright (c) 2024 Seth Hobson, MIT
+  Source: https://github.com/wshobson/agents/blob/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/quantitative-trading/skills/risk-metrics-calculation/SKILL.md
+- agentic-eval, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/ecb02268b515947916b88e818aa253de7cab48e0/skills/agentic-eval/SKILL.md
+- mcp-security-audit, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/ecb02268b515947916b88e818aa253de7cab48e0/skills/mcp-security-audit/SKILL.md
