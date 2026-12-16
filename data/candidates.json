@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3665,
-    "imported": 170,
+    "queued": 3656,
+    "imported": 179,
     "rejected": 57,
     "discovered": 6693
   },
@@ -369,8 +369,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/incremental-implementation"
     },
     {
       "name": "json-canvas",
@@ -4161,8 +4161,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 167.25,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/draft-offer"
     },
     {
       "name": "react-pdf",
@@ -6381,8 +6381,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 157.28,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/backtesting-frameworks"
     },
     {
       "name": "kpi-dashboard-design",
@@ -9873,8 +9873,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/code-simplification"
     },
     {
       "name": "code-slice-hero",
@@ -10065,8 +10065,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/context-engineering"
     },
     {
       "name": "context-map",
@@ -20469,8 +20469,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/product-strategy"
     },
     {
       "name": "product-vision",
@@ -20961,8 +20961,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/sentiment-analysis"
     },
     {
       "name": "shap",
@@ -33297,8 +33297,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/marketing-ideas"
     },
     {
       "name": "memory-forensics",
@@ -33441,8 +33441,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/north-star-metric"
     },
     {
       "name": "nx-workspace-patterns",
