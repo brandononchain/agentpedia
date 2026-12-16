@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fd09b9b2c62a512ff864ba746a2930be176ca25376beb81d1e02975f01b3b4f5",
+  "id": "skill-marketing-ideas",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "marketing-ideas"
+  },
+  "tier": "listed"
+}
