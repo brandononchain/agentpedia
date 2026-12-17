@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T03:40:34.334362+00:00",
+  "generatedAt": "2026-12-15T15:47:36.952926+00:00",
   "repoUrl": "https://github.com/brandononchain/agentpedia",
   "owner": {
     "name": "Brandon",
@@ -2202,8 +2202,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2333,8 +2333,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2464,8 +2464,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2590,8 +2590,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2716,8 +2716,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2842,8 +2842,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -2968,8 +2968,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3094,8 +3094,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3220,8 +3220,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3351,8 +3351,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3477,8 +3477,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3603,8 +3603,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3734,8 +3734,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3860,8 +3860,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -3990,8 +3990,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4116,8 +4116,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4247,8 +4247,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4373,8 +4373,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4499,8 +4499,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4630,8 +4630,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4756,8 +4756,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -4887,8 +4887,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5013,8 +5013,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5144,8 +5144,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5270,8 +5270,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5396,8 +5396,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5522,8 +5522,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5648,8 +5648,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5774,8 +5774,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -5900,8 +5900,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6026,8 +6026,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6152,8 +6152,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6278,8 +6278,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6404,8 +6404,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6530,8 +6530,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6656,8 +6656,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6787,8 +6787,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -6913,8 +6913,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7045,8 +7045,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7170,8 +7170,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7301,8 +7301,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7427,8 +7427,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7553,8 +7553,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7679,8 +7679,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7810,8 +7810,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -7941,8 +7941,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8067,8 +8067,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8192,8 +8192,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8318,8 +8318,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8443,8 +8443,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8569,8 +8569,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8695,8 +8695,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8821,8 +8821,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -8947,8 +8947,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9073,8 +9073,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9199,8 +9199,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9331,8 +9331,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9457,8 +9457,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9583,8 +9583,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9709,8 +9709,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9840,8 +9840,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -9965,8 +9965,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10096,8 +10096,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10221,8 +10221,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10352,8 +10352,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10477,8 +10477,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10608,8 +10608,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10734,8 +10734,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10860,8 +10860,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -10986,8 +10986,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11112,8 +11112,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11243,8 +11243,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11374,8 +11374,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11500,8 +11500,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11631,8 +11631,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11757,8 +11757,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -11883,8 +11883,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12009,8 +12009,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12135,8 +12135,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12261,8 +12261,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12387,8 +12387,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12517,8 +12517,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12649,8 +12649,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12775,8 +12775,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -12901,8 +12901,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13027,8 +13027,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13153,8 +13153,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13279,8 +13279,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13405,8 +13405,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13535,8 +13535,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13666,8 +13666,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13792,8 +13792,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -13924,8 +13924,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14050,8 +14050,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14176,8 +14176,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14307,8 +14307,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14437,8 +14437,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14568,8 +14568,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14700,8 +14700,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14831,8 +14831,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -14963,8 +14963,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15095,8 +15095,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15231,14 +15231,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
         "contentDigest": "sha256:71648ae5f9680098de0a352adcbef0ca51eb20491b397b1e6f73b4057acf5778",
         "lockHash": "86e96c4a7b568ae2e9fcf1938da08da6fa74d356bde2ef9dbb8bb487bdbba575",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15363,8 +15363,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15495,8 +15495,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15626,8 +15626,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15756,14 +15756,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "bba27920024e39f849f9114e4cf956c6a2366f89",
         "contentDigest": "sha256:ee1d6ec1ce3deee9041a50db2683883d4d9d0d840290c0880219cb4e60a1c717",
         "lockHash": "9180a8aae0c3fc935263d6b413e4d7a0e493313438bf7d2eaae8d8fa5d2894df",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -15893,8 +15893,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16019,8 +16019,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16151,8 +16151,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16283,8 +16283,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16414,8 +16414,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16545,8 +16545,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16670,8 +16670,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16802,8 +16802,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -16933,8 +16933,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17065,8 +17065,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17197,8 +17197,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17328,8 +17328,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17459,8 +17459,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17590,8 +17590,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17722,8 +17722,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17854,8 +17854,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -17986,8 +17986,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18118,8 +18118,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18249,8 +18249,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18380,8 +18380,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18511,8 +18511,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18642,8 +18642,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18777,14 +18777,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "302fa0d2f95ac0b8609432fa6521669a3bd83460",
         "contentDigest": "sha256:c1c080268b637fc202a7b288a2228f614e68f2c8082098b96e0d786aa929a678",
         "lockHash": "7a9029c47ec202a9540c70d3edaf898fd4802ade158e78c565b7f66a5352cfb0",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -18914,8 +18914,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19046,8 +19046,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19178,8 +19178,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19309,8 +19309,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19440,8 +19440,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19572,8 +19572,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19703,8 +19703,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19835,8 +19835,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -19966,8 +19966,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20097,8 +20097,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20228,8 +20228,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20360,8 +20360,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20492,8 +20492,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20623,8 +20623,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20754,8 +20754,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -20885,8 +20885,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21016,8 +21016,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21147,8 +21147,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21278,8 +21278,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21409,8 +21409,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21540,8 +21540,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21671,8 +21671,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21802,8 +21802,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -21933,8 +21933,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22065,8 +22065,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22196,8 +22196,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22328,8 +22328,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22459,8 +22459,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22591,8 +22591,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22723,8 +22723,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22855,8 +22855,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -22986,8 +22986,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23118,8 +23118,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23250,8 +23250,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23382,8 +23382,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23513,8 +23513,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23644,8 +23644,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23776,8 +23776,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -23907,8 +23907,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24043,14 +24043,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "ee1117f1833a6f0b2b16b5b53c58ca5e23a2696b",
         "contentDigest": "sha256:457af606d0235f0e6236a9d71d99a0d42a1bf9a0e2fed13d54b1b7a0040ffd8b",
         "lockHash": "95188d0a6d52144e45d788d446f313250678215f5539588d0e2a25d03ff8b7b0",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24181,8 +24181,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24313,8 +24313,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24444,8 +24444,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24575,8 +24575,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24706,8 +24706,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24838,8 +24838,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -24970,8 +24970,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25102,8 +25102,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25234,8 +25234,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25366,8 +25366,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25498,8 +25498,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25630,8 +25630,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25762,8 +25762,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -25893,8 +25893,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26025,8 +26025,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26157,8 +26157,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26289,8 +26289,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26421,8 +26421,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26553,8 +26553,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26684,8 +26684,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26815,8 +26815,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -26947,8 +26947,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27079,8 +27079,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27211,8 +27211,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27342,8 +27342,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27473,8 +27473,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27605,8 +27605,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27737,8 +27737,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -27868,8 +27868,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28000,8 +28000,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28132,8 +28132,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28263,8 +28263,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28394,8 +28394,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28525,8 +28525,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28657,8 +28657,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28788,8 +28788,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -28920,8 +28920,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29052,8 +29052,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29188,14 +29188,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "ed1d08ea1759a7092633ea04d97397196cbe7fc5",
         "contentDigest": "sha256:d1aaf043459602f2ac7ee9e7fd338e18d0e83b931ac9f38b63eb4ef0c97e6de1",
         "lockHash": "af00fe86d0fa33ca064ffac8088cf135c5e8298231ef403b2bcbabdf5b471e98",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29326,8 +29326,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29458,8 +29458,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29589,8 +29589,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29721,8 +29721,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29852,8 +29852,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -29984,8 +29984,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30116,8 +30116,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30247,8 +30247,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30379,8 +30379,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30510,8 +30510,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30642,8 +30642,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30773,8 +30773,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -30904,8 +30904,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31036,8 +31036,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31168,8 +31168,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31299,8 +31299,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31430,8 +31430,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31562,8 +31562,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31693,8 +31693,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31824,8 +31824,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -31956,8 +31956,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32087,8 +32087,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32218,8 +32218,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32349,8 +32349,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32480,8 +32480,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32611,8 +32611,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32742,8 +32742,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -32874,8 +32874,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33005,8 +33005,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33135,8 +33135,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33266,8 +33266,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33396,8 +33396,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33527,8 +33527,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33658,8 +33658,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33788,8 +33788,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -33919,8 +33919,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34050,8 +34050,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34181,8 +34181,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34305,8 +34305,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34437,8 +34437,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34569,8 +34569,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34700,8 +34700,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34831,8 +34831,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -34961,8 +34961,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35092,8 +35092,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35224,8 +35224,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35359,14 +35359,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "0fd5f41e69eaaa96bc263a524f0eb87fef30a035",
         "contentDigest": "sha256:a6d53b14e343ca040a64f65d3ada852671f886a95668140d5e230ddc7bfb4e51",
         "lockHash": "9fa6e31bc298a30f9465d0628dc184a7dab57d54c7b7e96aef8d02d4df156b0b",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35504,8 +35504,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35643,8 +35643,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35782,8 +35782,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -35926,8 +35926,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36065,8 +36065,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36204,8 +36204,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36339,8 +36339,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36474,8 +36474,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36609,8 +36609,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36743,8 +36743,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -36877,8 +36877,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37011,8 +37011,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37150,8 +37150,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37289,8 +37289,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37428,8 +37428,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37567,8 +37567,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37706,8 +37706,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37845,8 +37845,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -37984,8 +37984,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38123,8 +38123,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38262,8 +38262,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38391,8 +38391,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38525,8 +38525,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38654,8 +38654,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38783,8 +38783,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -38907,8 +38907,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39035,14 +39035,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:eca61d068d3da5505e706889441be6c42caff5020876e36495fe2d5bd4248ab9",
         "lockHash": "4c20cf2333e3b8aa9b50fd46e004d6439582460c80c0e56f548a5b324734dae3",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39165,8 +39165,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39289,8 +39289,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39413,8 +39413,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39537,8 +39537,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39661,8 +39661,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39785,8 +39785,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -39914,8 +39914,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40038,8 +40038,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40162,8 +40162,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40286,8 +40286,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40410,8 +40410,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40534,8 +40534,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40658,8 +40658,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40792,8 +40792,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -40916,8 +40916,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41045,8 +41045,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41178,14 +41178,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:cae2eeb882ce5d54c7e18e0d985f5543ae3989eef108b66def46d12397843908",
         "lockHash": "b3cc082cd3ee8599b5ad14f0997ded46ecee2349830dc3e314ad30fea7529223",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41312,14 +41312,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:2d1c90bb1f77a7738a56b22bb713ac23187a3fbe3d48df9ea80136132497eb24",
         "lockHash": "472146f1eb2a15b09952060e9c0bcf5e5a718709c976c326c7b2d7b860f47089",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41447,8 +41447,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41576,8 +41576,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41700,8 +41700,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41824,8 +41824,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -41953,8 +41953,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42087,8 +42087,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42221,8 +42221,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42346,8 +42346,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42475,8 +42475,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42609,8 +42609,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42747,14 +42747,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:f08203f0c0c1b245510ff4f27f90215eee3d62d1b29842d988f3f82261bf3590",
         "lockHash": "bdc2911f81a81fdba7b88b0e72cb1d4552014c8f6a1eeb93aef0032b8ce6bd0e",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -42877,8 +42877,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43005,14 +43005,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:e7839e6566ed5192280b123a2c372c249441f73ee830e76c5dc032e07dacb4ec",
         "lockHash": "5b704e3177c08db2943f2e7c2e8e88eb7e58f385ba23554c01c52e9481bb5d29",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43135,8 +43135,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43259,8 +43259,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43383,8 +43383,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43507,8 +43507,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43631,8 +43631,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43759,14 +43759,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:24e791d27cadc75b63085663dae1d25da14cb59d8e5735114b4eb1087d6e22ec",
         "lockHash": "c464484f7405919c152246de1ede3de0ba6d98a41d5189bbca759bd3d87e680a",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -43889,8 +43889,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44013,8 +44013,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44137,8 +44137,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44265,14 +44265,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:e54213d7bfe0842ce7e753b18885202cc324c3c6e49bade7fb276c5608355375",
         "lockHash": "dcb2f2fee1fefc734b6be8d40e552ca766b7dec2d20df77176c43f35d03843dc",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44395,8 +44395,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44523,14 +44523,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:5052ed3f35d6f4c5fc08af4d8d15c82ed141a0c243e9a076b7f597faac44881a",
         "lockHash": "bf7343a5e79fdffe5a07f151f3cd750ad6f2421fa25ff9715f137667974e2d75",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44653,8 +44653,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44777,8 +44777,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -44901,8 +44901,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45025,8 +45025,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45149,8 +45149,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45272,8 +45272,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45405,14 +45405,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:2ecff4f461669c10353d8f10a17ed5fe7499e0671c49e19d7097bd24d289ab16",
         "lockHash": "2518e58c5ac6f3d534cd087bae6ad6d6f182c6ad7801e8b1cafdb8faf8a4e29e",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45535,8 +45535,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45664,8 +45664,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45792,14 +45792,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:ade2a50ac634ee255cc5574f1dc6a086810e55f214440e0dc37b300b8875a06c",
         "lockHash": "26b759e180db3bbb0a7b05480677ea6e2757b9a2895d7feecd60e67bbb6b34de",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -45932,8 +45932,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46055,8 +46055,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46179,8 +46179,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46307,14 +46307,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:dbf92b6d38dda8f2da2f28b9513d69e568ee069ef092d1dc414259a5aaeda436",
         "lockHash": "9a5878330a76c5afbf2cc4cb2a045f03e2a2ff8dbc3f3e6b6a5709f61517220c",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46446,14 +46446,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:aedc137342aae2eeb65f75602412d369e3cfbc590054eba697d16d6e30f11483",
         "lockHash": "d5a764974b2b1b7daefca188172e3c96485941f67696c53c7cc6de4303024626",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46576,8 +46576,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46700,8 +46700,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46824,8 +46824,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -46952,14 +46952,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:e2c2f84a1cd8b4ce640ffd37b0decb556c65d4b84efbf8fd1211cf62989d4b39",
         "lockHash": "1ab0f0c35f20e08ac3d51ab4808ffd6e015c1934e1def0f6f3d869caa6e85348",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47082,8 +47082,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47205,8 +47205,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47333,14 +47333,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:0de8ea32b95a566d1e091542e80a1d259f557fc96a97caea1e25cdc90fbcd71c",
         "lockHash": "409d5e1fc9f0cecc62176615c904eaadec1de5674013d9dde85cb1904d69b2e6",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47466,14 +47466,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:a7a558da3e1258b49ef2b5db48e428084b847bf8f96a7524ba470772542d3ff4",
         "lockHash": "7848280310055e2afca996f6da1bf0ccab0ca76a5e81af150309e1bbe7ff2e21",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47599,14 +47599,14 @@
           "info": 0
         },
         "findings": [],
-        "auditedCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
+        "auditedCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
         "contentDigest": "sha256:8e18d02a1d571614d106cf216a69ce0c6d06d3a7d445114509893ab4db06ae51",
         "lockHash": "79a91102122fad99717ae76ca6b5d5a11eead4e84e458b0d8633d19f730c4688",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47729,8 +47729,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47853,8 +47853,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -47944,8 +47944,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48032,8 +48032,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48122,8 +48122,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48211,8 +48211,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48298,8 +48298,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48388,8 +48388,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48477,8 +48477,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48567,8 +48567,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48655,8 +48655,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48745,8 +48745,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48833,8 +48833,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -48921,8 +48921,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49010,8 +49010,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49098,8 +49098,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49185,8 +49185,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49272,8 +49272,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49359,8 +49359,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49450,8 +49450,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49537,8 +49537,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49632,8 +49632,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49719,8 +49719,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49806,8 +49806,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49896,8 +49896,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -49983,8 +49983,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50070,8 +50070,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50157,8 +50157,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50246,8 +50246,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50333,8 +50333,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50420,8 +50420,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50507,8 +50507,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50594,8 +50594,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50690,8 +50690,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50782,8 +50782,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50870,8 +50870,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -50959,8 +50959,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -51046,8 +51046,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
@@ -51137,8 +51137,8 @@
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
-        "auditedAt": "2026-12-14",
-        "expiresAt": "2027-03-14",
+        "auditedAt": "2026-12-15",
+        "expiresAt": "2027-03-15",
         "cveLookup": "disabled",
         "stages": [
           {
