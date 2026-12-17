@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bc1e7d9eeda303f8d5537d6ecb16b506a9b392c4558c2aa59e9352d429c8a535",
+  "id": "skill-incremental-implementation",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "incremental-implementation"
+  },
+  "tier": "listed"
+}

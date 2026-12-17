@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a0f0c61ae358902cb597f0652677026a63ea73ecd85589043ecb4b9af2102f0d",
+  "id": "skill-misconception-note",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "misconception-note"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d6f29f11ab148f33ccb725f30b62198c57500703bc4f669b3fd90ce858a9e240",
+  "id": "skill-code-simplification",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "code-simplification"
+  },
+  "tier": "listed"
+}

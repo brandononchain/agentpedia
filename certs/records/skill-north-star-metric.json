@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e53eb932407c8e5c9d9dd4ef3924628ae4186f5edcd9c0af89d957c346a7b8b7",
+  "id": "skill-north-star-metric",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "north-star-metric"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:125ed85d8c4e057b708411f6b84a4a8724b73e157daa9fed966cdb7ca25a6f15",
+  "id": "skill-draft-offer",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "draft-offer"
+  },
+  "tier": "listed"
+}
