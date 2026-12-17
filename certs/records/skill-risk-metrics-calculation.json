@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:ead319390539ddf1f810e15b33bd55d791e19860fab7695c6a3d72b8479d32ac",
+  "id": "skill-risk-metrics-calculation",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "risk-metrics-calculation"
+  },
+  "tier": "listed"
+}

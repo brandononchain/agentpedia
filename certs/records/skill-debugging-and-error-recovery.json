@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c938d327afe09118fa04822dc6c7dcb99c782c1c14504dc42f46151888d19381",
+  "id": "skill-debugging-and-error-recovery",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "debugging-and-error-recovery"
+  },
+  "tier": "listed"
+}

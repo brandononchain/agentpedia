@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a5048014c15665080cccc5c10184cb102ea8d18f77222f98550b26040e460bfb",
+  "id": "skill-sentiment-analysis",
+  "issuedAt": "2026-12-16",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
+  "subject": {
+    "kind": "skill",
+    "name": "sentiment-analysis"
+  },
+  "tier": "listed"
+}
