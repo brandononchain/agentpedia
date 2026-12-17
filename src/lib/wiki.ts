@@ -1,4 +1,8 @@
-import { catalog, getSkill, type Agent, type Skill } from "@/lib/catalog";
+import { catalog, getSkill, occupiedShelves, type Agent, type Skill } from "@/lib/catalog";
+import type { FaqItem } from "@/lib/seo";
+
+/** Homepage module lists show this many rows, then a View all link. */
+export const MODULE_LIST_PREVIEW = 8;
 
 export type Crumb = { href?: string; label: string };
 
@@ -110,33 +114,60 @@ export const SHELF_EXPANSION_IDS = [
   "personal-life",
 ] as const;
 
-export function didYouKnow() {
+/** Build-time Did you know facts from the catalog (counts, shelves, newest drop). */
+export function didYouKnow(): FaqItem[] {
   const { stats, categories, drops } = catalog;
-  const biggest = [...categories].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label))[0];
+  const shelfCount = occupiedShelves().length || stats.categories;
+  const biggest = [...categories].sort(
+    (a, b) => b.count + b.agentCount - (a.count + a.agentCount) || a.label.localeCompare(b.label),
+  )[0];
   const newest = drops[0];
-  const facts: string[] = [];
-  if (skillsInOneAgent()) {
-    facts.push(
-      `the encyclopedia holds ${stats.skills} skills and ${stats.agents} agents, and each skill belongs to exactly one agent`,
-    );
-  } else {
-    facts.push(`the encyclopedia holds ${stats.skills} skills and ${stats.agents} agents across ${stats.categories} shelves`);
-  }
+  const facts: FaqItem[] = [];
+
+  facts.push({
+    q: `…that the encyclopedia holds ${stats.skills} skills and ${stats.agents} agents across ${shelfCount} shelves?`,
+    a: skillsInOneAgent()
+      ? "Each skill belongs to exactly one agent. Domains group shelves; shelves group the work."
+      : "Skills and agents are filed on shelves by the work they do.",
+    href: "/az",
+    linkLabel: "Open the index",
+  });
+
   if (biggest) {
-    facts.push(`${biggest.label} is the largest shelf, with ${biggest.count} entries`);
+    const biggestTotal = biggest.count + biggest.agentCount;
+    facts.push({
+      q: `…that ${biggest.label} is the largest shelf with ${biggestTotal} ${biggestTotal === 1 ? "entry" : "entries"}?`,
+      a: `${biggest.label} holds more skills and agents than any other shelf in this build.`,
+      href: `/category/${biggest.id}`,
+      linkLabel: `Browse ${biggest.label}`,
+    });
   }
+
   if (newest) {
-    const agentBit = newest.agents.length === 1 ? "1 agent" : `${newest.agents.length} agents`;
-    const skillBit = newest.skills.length === 1 ? "1 skill" : `${newest.skills.length} skills`;
-    facts.push(
-      newest.agents.length
-        ? `the newest drop added ${skillBit} and ${agentBit}`
-        : `the newest drop added ${skillBit}`,
-    );
+    const skillCount = newest.skills.length;
+    const agentCount = newest.agents.length;
+    const skillBit = skillCount === 1 ? "1 skill" : `${skillCount} skills`;
+    const agentBit = agentCount === 1 ? "1 agent" : `${agentCount} agents`;
+    const question = agentCount
+      ? `…that the newest drop added ${skillBit} and ${agentBit}?`
+      : `…that the newest drop added ${skillBit}?`;
+    facts.push({
+      q: question,
+      a: `Entries are dated when they join the catalog. The ${newest.date} drop is the latest.`,
+      href: "/changelog",
+      linkLabel: "Recent changes",
+    });
   }
+
   if (stats.clean === stats.skills && stats.errors === 0 && stats.warnings === 0 && stats.info === 0) {
-    facts.push("every entry in this build scores 100, with no lint errors, warnings, or notes");
+    facts.push({
+      q: "…that every entry in this build scores 100, with no lint errors, warnings, or notes?",
+      a: "The build refuses to publish a skill that still has an error or a warning. A score of 100 means zero of each.",
+      href: "/lint",
+      linkLabel: "How an entry is checked",
+    });
   }
+
   return facts;
 }
 

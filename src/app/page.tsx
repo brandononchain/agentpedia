@@ -7,7 +7,14 @@ import { JsonLd } from "@/components/json-ld";
 import { DomainBrowser } from "@/components/domain-browser";
 import { HOME_DEFINITION, HOME_FAQ, HOME_TITLE, homeDescription, homeGraph } from "@/lib/seo";
 import { SITE_NAME, SITE_TAGLINE, siteMeta } from "@/lib/site";
-import { didYouKnow, featuredSkill, firstSentence, SHELF_EXPANSION_DATE, SHELF_EXPANSION_IDS } from "@/lib/wiki";
+import {
+  didYouKnow,
+  featuredSkill,
+  firstSentence,
+  MODULE_LIST_PREVIEW,
+  SHELF_EXPANSION_DATE,
+  SHELF_EXPANSION_IDS,
+} from "@/lib/wiki";
 import { formatDropDate } from "@/lib/format";
 
 export const metadata: Metadata = siteMeta("/", {
@@ -107,69 +114,20 @@ export default function HomePage() {
             Newly added{latest ? <> <time dateTime={latest.date}>{formatDropDate(latest.date)}</time></> : null}
           </h2>
           {latest?.date === SHELF_EXPANSION_DATE ? (
-            <div className="module-copy">
-              <p>
-                Shelf expansion. Eleven shelves joined the catalog. Each one has three skills and an anchor agent.
-              </p>
-              <ul className="module-list">
-                {catalog.categories
-                  .filter((category) => (SHELF_EXPANSION_IDS as readonly string[]).includes(category.id))
-                  .sort(
-                    (a, b) =>
-                      SHELF_EXPANSION_IDS.indexOf(a.id as (typeof SHELF_EXPANSION_IDS)[number]) -
-                      SHELF_EXPANSION_IDS.indexOf(b.id as (typeof SHELF_EXPANSION_IDS)[number]),
-                  )
-                  .map((category) => (
-                    <li key={category.id}>
-                      <Link href={`/category/${category.id}`}>{category.label}</Link>
-                    </li>
-                  ))}
-                <li>
-                  <Link href="/changelog">Recent changes</Link>
-                </li>
-              </ul>
-            </div>
+            <ShelfExpansionPreview />
           ) : latest ? (
-            <ul className="module-list">
-              {latest.skills.map((name) => {
-                const skill = getSkill(name);
-                if (!skill) return null;
-                return (
-                  <li key={name}>
-                    <Link href={`/skills/${skill.name}`}>{skill.title}</Link>
-                    <span className="quiet"> {skill.categoryLabel}</span>
-                  </li>
-                );
-              })}
-              {latest.agents.map((name) => {
-                const agent = getAgent(name);
-                if (!agent) return null;
-                return (
-                  <li key={name}>
-                    <Link href={`/agents/${agent.name}`}>{agent.name}</Link>
-                    <span className="quiet"> Agent</span>
-                  </li>
-                );
-              })}
-              <li>
-                <Link href="/changelog">Recent changes</Link>
-              </li>
-            </ul>
+            <NewlyAddedPreview latest={latest} />
           ) : (
             <p className="module-copy quiet">No dated entries yet.</p>
           )}
         </section>
 
-        <section>
+        <section className="module-did-you-know">
           <h2>Did you know</h2>
-          <ul className="module-list">
-            {facts.map((fact) => (
-              <li key={fact}>…that {fact}?</li>
-            ))}
-            <li>
-              <Link href="/lint">How an entry is checked</Link>
-            </li>
-          </ul>
+          <FaqList items={facts} className="faq-list module-faq" />
+          <p className="module-more">
+            <Link href="/lint">How an entry is checked</Link>
+          </p>
         </section>
       </div>
       <section className="portal-faq" id="faq">
@@ -182,4 +140,83 @@ export default function HomePage() {
 
 function getAgentFor(name: string) {
   return catalog.agents.find((agent) => agent.skills.includes(name));
+}
+
+function ShelfExpansionPreview() {
+  const shelves = catalog.categories
+    .filter((category) => (SHELF_EXPANSION_IDS as readonly string[]).includes(category.id))
+    .sort(
+      (a, b) =>
+        SHELF_EXPANSION_IDS.indexOf(a.id as (typeof SHELF_EXPANSION_IDS)[number]) -
+        SHELF_EXPANSION_IDS.indexOf(b.id as (typeof SHELF_EXPANSION_IDS)[number]),
+    );
+  const preview = shelves.slice(0, MODULE_LIST_PREVIEW);
+  const remaining = shelves.length - preview.length;
+
+  return (
+    <div className="module-copy">
+      <p>Shelf expansion. Eleven shelves joined the catalog. Each one has three skills and an anchor agent.</p>
+      <ul className="module-list module-list-preview">
+        {preview.map((category) => (
+          <li key={category.id}>
+            <Link href={`/category/${category.id}`}>{category.label}</Link>
+          </li>
+        ))}
+      </ul>
+      <p className="module-more">
+        <Link href={remaining > 0 ? "/entries" : "/changelog"}>
+          {remaining > 0 ? `View all (${shelves.length})` : "Recent changes"}
+        </Link>
+      </p>
+    </div>
+  );
+}
+
+function NewlyAddedPreview({
+  latest,
+}: {
+  latest: { date: string; skills: string[]; agents: string[] };
+}) {
+  const rows: { key: string; href: string; title: string; meta: string }[] = [];
+  for (const name of latest.skills) {
+    const skill = getSkill(name);
+    if (!skill) continue;
+    rows.push({
+      key: `skill-${name}`,
+      href: `/skills/${skill.name}`,
+      title: skill.title,
+      meta: skill.categoryLabel,
+    });
+  }
+  for (const name of latest.agents) {
+    const agent = getAgent(name);
+    if (!agent) continue;
+    rows.push({
+      key: `agent-${name}`,
+      href: `/agents/${agent.name}`,
+      title: agent.name,
+      meta: "Agent",
+    });
+  }
+
+  const preview = rows.slice(0, MODULE_LIST_PREVIEW);
+  const hasMore = rows.length > MODULE_LIST_PREVIEW;
+
+  return (
+    <>
+      <ul className="module-list module-list-preview">
+        {preview.map((row) => (
+          <li key={row.key}>
+            <Link href={row.href}>{row.title}</Link>
+            <span className="quiet"> {row.meta}</span>
+          </li>
+        ))}
+      </ul>
+      <p className="module-more">
+        <Link href={hasMore ? "/entries" : "/changelog"}>
+          {hasMore ? `View all (${rows.length})` : "Recent changes"}
+        </Link>
+      </p>
+    </>
+  );
 }
