@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b60f6e0bf1e3f18d4c4776bf80722ba275e3b6781b42de5b5c6164bb88a678b4",
+  "id": "skill-revops",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "revops"
+  },
+  "tier": "listed"
+}

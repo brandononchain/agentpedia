@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:9f13b9fbbac3c69e731cf047b7f4802ff1c82f3d0e9bf5208d9c73ffdb769e1d",
+  "id": "skill-futures-position-sizer",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "futures-position-sizer"
+  },
+  "tier": "listed"
+}

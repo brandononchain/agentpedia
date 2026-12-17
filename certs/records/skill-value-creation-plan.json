@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bca9f249d533428aff5f7ddf322cdddda31e87f00d7b8fc4e9b8ed13bce61084",
+  "id": "skill-value-creation-plan",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "value-creation-plan"
+  },
+  "tier": "listed"
+}

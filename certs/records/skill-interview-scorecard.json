@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:10b31ebb760f0dbd3ae3e042776b6d9c095dddb5104bfe924fb51f8cbb35e302",
+  "id": "skill-interview-scorecard",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "interview-scorecard"
+  },
+  "tier": "listed"
+}

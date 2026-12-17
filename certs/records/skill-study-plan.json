@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:dcce6984be840c99085a70359a00fe5227979ea5fab438b1d76193e053a1bd04",
+  "id": "skill-study-plan",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "study-plan"
+  },
+  "tier": "listed"
+}

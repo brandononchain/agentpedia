@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:47850e3f36020c28cd1763b47fa128b9aaa70d94e52ca160467912e9e33cbb4a",
+  "id": "skill-prioritization-frameworks",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "prioritization-frameworks"
+  },
+  "tier": "listed"
+}

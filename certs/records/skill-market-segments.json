@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:92f67453354da80bb2409ec5713a0e1cb60a568019a4996c6faabb89e2a9f648",
+  "id": "skill-market-segments",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "market-segments"
+  },
+  "tier": "listed"
+}
