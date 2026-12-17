@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:fc2f6dc132892a34e07ae1ab642f9823dd1950e7ef320b785de593c70fa7855a",
+  "id": "skill-email-sequence",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "email-sequence"
+  },
+  "tier": "listed"
+}

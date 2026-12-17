@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:dada4299dc2bfb093957c2eba57e7285f6728ad133e105a08f53014a2d063432",
+  "id": "skill-shipping-and-launch",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "shipping-and-launch"
+  },
+  "tier": "listed"
+}

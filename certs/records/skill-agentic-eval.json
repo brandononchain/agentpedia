@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f5b87a1f78429a232d280aa6f044c8221fbfd25624832015ba0f29c3f5505e97",
+  "id": "skill-agentic-eval",
+  "issuedAt": "2026-12-15",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "5dd2e9e4feb458cfe8aa142f223e5fd70985cb53",
+  "subject": {
+    "kind": "skill",
+    "name": "agentic-eval"
+  },
+  "tier": "listed"
+}
