@@ -1,0 +1,34 @@
+{
+  "entry": "skills/data-engineering/snapshot-strategy-plan",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/check_snapshot.py",
+        "--strategy",
+        "timestamp",
+        "--unique-key",
+        "id",
+        "--key-unique",
+        "yes",
+        "--updated-at",
+        "updated_at"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "status=ready",
+        "strategy=timestamp"
+      ],
+      "id": "snapshot-ready"
+    }
+  ],
+  "id": "skill-snapshot-strategy-plan",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

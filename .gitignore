@@ -50,6 +50,10 @@ public/badge/
 public/cert/
 public/.well-known/
 data/brain-index.json
+data/brain-embeddings/
+data/brain-datasets/
+data/brain-eval/
+data/.embedding-cache/
 
 # local uploads
 /uploads/
@@ -59,3 +63,6 @@ data/brain-index.json
 
 # sourcer HTTP cache
 tools/sourcing/cache/
+
+# Local scaffold output from skill-author checks
+skills/**/scratch/

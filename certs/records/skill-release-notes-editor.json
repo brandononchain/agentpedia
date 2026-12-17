@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:37a5917cbc0dd32b1b6ed1aeb1671c44f0330b899cf179844860b4e24d3bfd55",
+  "contentDigest": "sha256:dbf92b6d38dda8f2da2f28b9513d69e568ee069ef092d1dc414259a5aaeda436",
   "id": "skill-release-notes-editor",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "release-notes-editor"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

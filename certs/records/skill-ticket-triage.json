@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:37106f016853dcbd7502500996a31fc788c04e2cfbc5f3033966bdac8f7cbaa1",
+  "contentDigest": "sha256:e7839e6566ed5192280b123a2c372c249441f73ee830e76c5dc032e07dacb4ec",
   "id": "skill-ticket-triage",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "ticket-triage"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

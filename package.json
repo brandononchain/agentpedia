@@ -3,11 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "python3 tools/build_index.py && node tools/cert_sign.mjs && python3 tools/build_brain_index.py && next dev -H 0.0.0.0 -p 43123",
-    "build": "python3 tools/build_index.py && node tools/cert_sign.mjs && python3 tools/build_brain_index.py && next build",
+    "dev": "python3 tools/build_index.py && node tools/cert_sign.mjs && python3 tools/build_brain_index.py && node tools/build_brain_embeddings.mjs && node tools/build_brain_datasets.mjs && next dev -H 0.0.0.0 -p 43123",
+    "build": "python3 tools/build_index.py && node tools/cert_sign.mjs && python3 tools/build_brain_index.py && node tools/build_brain_embeddings.mjs && node tools/build_brain_datasets.mjs && next build",
     "test:certs": "PYTHONPATH=tools python3 -m pytest tools/tests -q && node --test tools/cert_sign.test.mjs",
     "test:seo": "node --experimental-strip-types --test tools/tests/test_jsonld.ts",
-    "test:brain": "python3 tools/build_brain_index.py && node --import tsx --test src/lib/brain/*.test.ts",
+    "test:brain": "python3 tools/build_brain_index.py && node tools/build_brain_embeddings.mjs && node tools/build_brain_datasets.mjs && node --import tsx --test src/lib/brain/*.test.ts",
+    "brain:embeddings": "node tools/build_brain_embeddings.mjs",
+    "brain:datasets": "node tools/build_brain_datasets.mjs",
     "start": "next start -H 0.0.0.0 -p 43123",
     "lint": "eslint",
     "index": "python3 tools/build_index.py",
@@ -18,6 +20,7 @@
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
+    "@huggingface/transformers": "^4.3.2",
     "@modelcontextprotocol/server": "^2.4.0",
     "@upstash/ratelimit": "^2.2.1",
     "@upstash/redis": "^1.41.0",
@@ -37,7 +40,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3",
     "@tailwindcss/postcss": "^4",
-    "@types/node": "^20",
+    "@types/node": "^20.19.43",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",

@@ -28,5 +28,15 @@
   { "query": "youtube chapter markers from timestamps", "expect": "chapter-marker-list" },
   { "query": "srt or webvtt subtitle cue sheet", "expect": "subtitle-cue-sheet" },
   { "query": "three touch cold outbound email", "expect": "outbound-sequence" },
-  { "query": "explain a sql query in plain language", "expect": "sql-explain-plain" }
+  { "query": "explain a sql query in plain language", "expect": "sql-explain-plain" },
+  { "query": "calibrate a depth camera with a chessboard", "expect": "camera-calibration" },
+  { "query": "architecture decision record for a static catalog", "expect": "adr-writer" },
+  { "query": "draft a project readme with install and test commands", "expect": "readme-drafter" },
+  { "query": "document one http endpoint from its handler", "expect": "api-doc-stub" },
+  { "query": "rewrite changelog lines into user release notes", "expect": "release-notes-editor" },
+  { "query": "how do I check color contrast for accessibility", "expect": "contrast-pair-check" },
+  { "query": "summarize columns and null rates in a csv", "expect": "csv-profile" },
+  { "query": "triage a failing github actions log", "expect": "ci-log-triage" },
+  { "query": "cold email sequence with three touches", "expect": "outbound-sequence" },
+  { "query": "mark youtube chapters from a timestamp list", "expect": "chapter-marker-list" }
 ]

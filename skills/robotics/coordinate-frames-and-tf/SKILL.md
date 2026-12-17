@@ -5,6 +5,8 @@ description: >-
   user supplies. Use when the user asks to review robot frames, TF parents, or
   a missing transform before navigation.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_frames.py. No network and no extra packages.
 metadata:
   category: robotics
   subshelf: ros2

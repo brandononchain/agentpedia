@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:5a6ca3745a52c2e5fcf8771e261ddbad87b41fa6bbcf26c1b7f7b1e8c05be282",
+  "contentDigest": "sha256:5052ed3f35d6f4c5fc08af4d8d15c82ed141a0c243e9a076b7f597faac44881a",
   "id": "skill-pricing-page-copy",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "pricing-page-copy"
   },
-  "tier": "listed"
+  "tier": "verified"
 }

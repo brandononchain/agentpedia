@@ -1,0 +1,29 @@
+{
+  "entry": "skills/robotics/coordinate-frames-and-tf",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/check_frames.py",
+        "assets/frames.txt"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "edges=4",
+        "orphan_edges=1",
+        "status=fail",
+        "moves_robot=no"
+      ],
+      "id": "frames-fail"
+    }
+  ],
+  "id": "skill-coordinate-frames-and-tf",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

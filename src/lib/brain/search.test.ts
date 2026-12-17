@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { searchEntries } from "./search";
+import { searchEntries, searchEntriesBm25 } from "./search";
 import type { BrainIndex, BrainEntry } from "./types";
 import { tokenize } from "./tokenize";
 
@@ -78,11 +78,11 @@ function indexOf(entries: BrainEntry[]): BrainIndex {
   };
 }
 
-test("a name match outranks a passing mention, and on-hold is dropped", () => {
+test("a name match outranks a passing mention, and on-hold is dropped", async () => {
   const held = doc({ name: "alpha-held", title: "Alpha", status: "on-hold" });
   const named = doc({ name: "alpha-tool", title: "Alpha tool" });
   const mentioned = doc({ name: "other-tool", title: "Notes", description: "alpha alpha alpha alpha" });
-  const hits = searchEntries({ query: "alpha", limit: 5, today: "2026-11-21" }, indexOf([held, named, mentioned]));
+  const hits = await searchEntries({ query: "alpha", limit: 5, today: "2026-11-21", mode: "bm25" }, indexOf([held, named, mentioned]));
   assert.equal(hits.some((hit) => hit.name === "alpha-held"), false);
   assert.equal(hits[0]?.name, "alpha-tool");
   assert.ok(hits[0].why.some((line) => line.startsWith("matched ")));
@@ -92,18 +92,24 @@ test("a name match outranks a passing mention, and on-hold is dropped", () => {
   assert.equal(hits[0].status, "passed");
 });
 
-test("certified ranks above an equal relevance listed entry", () => {
+test("certified ranks above an equal relevance listed entry", async () => {
   const listed = doc({ name: "beta-listed", title: "Beta notes" });
   const certified = doc({ name: "beta-certified", title: "Beta notes", claimedTier: "certified" });
-  const hits = searchEntries({ query: "beta notes", limit: 2, today: "2026-11-21" }, indexOf([listed, certified]));
+  const hits = await searchEntries({ query: "beta notes", limit: 2, today: "2026-11-21", mode: "bm25" }, indexOf([listed, certified]));
   assert.equal(hits[0]?.name, "beta-certified");
   assert.equal(hits[0].tier, "certified");
   assert.equal(hits[1]?.tier, "listed");
 });
 
-test("min_grade filters", () => {
+test("min_grade filters", async () => {
   const weak = doc({ name: "gamma-d", title: "Gamma", grade: "D" });
   const strong = doc({ name: "gamma-a", title: "Gamma", grade: "A" });
-  const hits = searchEntries({ query: "gamma", minGrade: "B", today: "2026-11-21" }, indexOf([weak, strong]));
+  const hits = await searchEntries({ query: "gamma", minGrade: "B", today: "2026-11-21", mode: "bm25" }, indexOf([weak, strong]));
   assert.deepEqual(hits.map((hit) => hit.name), ["gamma-a"]);
+});
+
+test("searchEntriesBm25 stays available for baselines", () => {
+  const named = doc({ name: "delta-tool", title: "Delta" });
+  const hits = searchEntriesBm25({ query: "delta", today: "2026-11-21" }, indexOf([named]));
+  assert.equal(hits[0]?.name, "delta-tool");
 });

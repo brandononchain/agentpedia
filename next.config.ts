@@ -1,10 +1,16 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  serverExternalPackages: ["@huggingface/transformers", "onnxruntime-node", "sharp"],
   outputFileTracingIncludes: {
-    "/api/v1/skills/[name]": ["./skills/**/*", "./data/brain-index.json", "./data/certificates.json"],
-    "/api/v1/agents/[name]": ["./agents/**/*", "./data/brain-index.json", "./data/certificates.json"],
-    "/mcp": ["./skills/**/*", "./agents/**/*", "./data/brain-index.json", "./data/certificates.json"],
+    "/api/v1/skills/[name]": ["./skills/**/*", "./data/brain-index.json", "./data/certificates.json", "./data/brain-embeddings/**/*"],
+    "/api/v1/agents/[name]": ["./agents/**/*", "./data/brain-index.json", "./data/certificates.json", "./data/brain-embeddings/**/*"],
+    "/api/v1/skills/search": ["./data/brain-index.json", "./data/brain-embeddings/**/*", "./data/.embedding-cache/**/*"],
+    "/api/v1/context": ["./skills/**/*", "./agents/**/*", "./data/brain-index.json", "./data/brain-embeddings/**/*", "./data/.embedding-cache/**/*"],
+    "/api/v1/datasets": ["./data/brain-datasets/**/*"],
+    "/api/v1/datasets/[id]": ["./data/brain-datasets/**/*"],
+    "/api/v1/datasets/[id]/download": ["./data/brain-datasets/**/*"],
+    "/mcp": ["./skills/**/*", "./agents/**/*", "./data/brain-index.json", "./data/certificates.json", "./data/brain-embeddings/**/*", "./data/brain-datasets/**/*", "./data/.embedding-cache/**/*"],
   },
   async rewrites() {
     return [

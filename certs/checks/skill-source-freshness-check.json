@@ -1,0 +1,39 @@
+{
+  "entry": "skills/data-engineering/source-freshness-check",
+  "evals": [
+    {
+      "argv": [
+        "python3",
+        "scripts/check_freshness.py",
+        "--column",
+        "loaded_at",
+        "--as-of",
+        "2026-11-21T00:00:00Z",
+        "--warn-count",
+        "1",
+        "--warn-period",
+        "day",
+        "--error-count",
+        "2",
+        "--error-period",
+        "day",
+        "assets/sample.csv"
+      ],
+      "expectExit": 0,
+      "expectStdoutContains": [
+        "status=error",
+        "max_loaded_at=2026-11-16T18:00:00Z"
+      ],
+      "id": "freshness-error"
+    }
+  ],
+  "id": "skill-source-freshness-check",
+  "install": {
+    "id": "install-copy",
+    "kind": "copy-tree"
+  },
+  "memoryMb": 256,
+  "network": false,
+  "schema": "agentpedia.check-manifest.v1",
+  "timeoutSec": 20
+}

@@ -5,6 +5,8 @@ description: >-
   not support. Use when the user asks to verify citations, fact-check a writeup,
   or see which sentences need a source.
 license: Apache-2.0
+compatibility: >-
+  Python 3.10 or newer for scripts/check_citations.py. No network and no extra packages.
 metadata:
   category: web-research
   subshelf: citations

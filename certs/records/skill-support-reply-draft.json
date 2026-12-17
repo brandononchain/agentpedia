@@ -1,13 +1,13 @@
 {
-  "contentDigest": "sha256:f0b779ae7194f52f3c71a492d3ef15907b40a7326201e4019b725297eaa15a8b",
+  "contentDigest": "sha256:f08203f0c0c1b245510ff4f27f90215eee3d62d1b29842d988f3f82261bf3590",
   "id": "skill-support-reply-draft",
   "issuedAt": "2026-11-14",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "e481f65766b0e5a4158e9e8e0c7099f3e05dd208",
+  "sourceCommit": "e323bb3a121b03e9d6772fc8e3a2f8263d79b246",
   "subject": {
     "kind": "skill",
     "name": "support-reply-draft"
   },
-  "tier": "listed"
+  "tier": "verified"
 }
