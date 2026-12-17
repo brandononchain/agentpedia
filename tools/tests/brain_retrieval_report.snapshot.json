@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T15:47:33.891Z",
-  "indexVersion": "f826e763bbb97eb98e5ba82c2ba6cc522fb07949",
+  "generatedAt": "2026-12-17T03:17:27.583Z",
+  "indexVersion": "0a27eeb43d1b738e940c3c670473456a24b8ed77",
   "sets": [
     {
       "label": "easy",
@@ -9,17 +9,17 @@
         "mode": "bm25",
         "recallAt1": 0.9565217391304348,
         "recallAt5": 1,
-        "mrr": 0.9746376811594203,
+        "mrr": 0.9710144927536233,
         "hitsAt1": 44,
         "hitsAt5": 46,
         "total": 46
       },
       "after": {
         "mode": "hybrid",
-        "recallAt1": 0.9565217391304348,
+        "recallAt1": 0.9347826086956522,
         "recallAt5": 1,
-        "mrr": 0.9782608695652174,
-        "hitsAt1": 44,
+        "mrr": 0.967391304347826,
+        "hitsAt1": 43,
         "hitsAt5": 46,
         "total": 46
       }
@@ -29,10 +29,10 @@
       "cases": 80,
       "before": {
         "mode": "bm25",
-        "recallAt1": 0.5625,
+        "recallAt1": 0.55,
         "recallAt5": 0.825,
-        "mrr": 0.6675000000000002,
-        "hitsAt1": 45,
+        "mrr": 0.6591666666666668,
+        "hitsAt1": 44,
         "hitsAt5": 66,
         "total": 80
       },
@@ -40,7 +40,7 @@
         "mode": "hybrid",
         "recallAt1": 0.65,
         "recallAt5": 0.8375,
-        "mrr": 0.7416666666666667,
+        "mrr": 0.7354166666666667,
         "hitsAt1": 52,
         "hitsAt5": 67,
         "total": 80
