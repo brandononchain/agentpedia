@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3631,
-    "imported": 195,
+    "queued": 3623,
+    "imported": 203,
     "rejected": 66,
     "discovered": 6693
   },
@@ -273,8 +273,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/doubt-driven-development"
     },
     {
       "name": "executing-plans",
@@ -441,8 +441,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/planning-and-task-breakdown"
     },
     {
       "name": "receiving-code-review",
@@ -6033,8 +6033,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 159.17,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/finance-ops/value-creation-plan"
     },
     {
       "name": "process-letter",
@@ -15453,8 +15453,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/referrals"
     },
     {
       "name": "remotion-to-hyperframes",
@@ -15597,8 +15597,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/revops"
     },
     {
       "name": "rhino3d-scripts",
@@ -19905,8 +19905,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/market-segments"
     },
     {
       "name": "market-sizing",
@@ -20421,8 +20421,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/prioritization-frameworks"
     },
     {
       "name": "prioritize-assumptions",
@@ -24357,8 +24357,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.11,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/futures-position-sizer"
     },
     {
       "name": "cot-contrarian-detector",
