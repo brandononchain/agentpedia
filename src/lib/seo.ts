@@ -1,6 +1,6 @@
 import { catalog } from "@/lib/catalog";
 import { latestDate } from "@/lib/git-dates";
-import { ORGANIZATION_SAME_AS, SITE_NAME, SITE_ORIGIN, SITE_TAGLINE } from "@/lib/site";
+import { absoluteUrl, ORGANIZATION_SAME_AS, SITE_NAME, SITE_ORIGIN, SITE_TAGLINE } from "@/lib/site";
 import { SITE_IDENTITY, SITE_NOT } from "@/lib/structured";
 
 export const HOME_TITLE = `${SITE_NAME} — ${SITE_TAGLINE}`;
@@ -32,12 +32,14 @@ export function metaDescription(text: string) {
   return `${slice.slice(0, cut > 90 ? cut : 157).replace(/[.,;: ]+$/, "")}…`;
 }
 
-export type FaqItem = { q: string; a: string };
+export type FaqItem = { q: string; a: string; href?: string; linkLabel?: string };
 
 export const HOME_FAQ: FaqItem[] = [
   {
     q: "What is Agentpedia?",
     a: `${SITE_IDENTITY} A skill is a SKILL.md file with a lint score and a static security audit. An agent bundles those skills for one job. Domains group shelves; shelves group skills by the work they do.`,
+    href: "/browse",
+    linkLabel: "Browse the catalog",
   },
   {
     q: "Is Agentpedia the Microsoft Agent wiki or AgentPedia.so?",
@@ -46,18 +48,26 @@ export const HOME_FAQ: FaqItem[] = [
   {
     q: "What is a domain, a shelf, and a sub-shelf?",
     a: "A domain is a broad field of work. A shelf is a topic inside that domain. A sub-shelf is a section inside a shelf. Breadcrumbs read Domain → Shelf → Skill.",
+    href: "/#domains",
+    linkLabel: "See domains",
   },
   {
     q: "What does a lint score of 100 mean?",
     a: "The score starts at 100. An error subtracts 25, a warning subtracts 8, and an info finding subtracts 2, so 100 means zero of each. The build does not publish a skill that has an error or a warning.",
+    href: "/lint",
+    linkLabel: "How an entry is checked",
   },
   {
     q: "What does a certificate mean?",
     a: "A certificate records a tier and the static audit on that same tree. Listed is lint 100 and an audit that is not on hold. Verified adds a recorded check run. Certified adds a named review. Phase 1 reads the files and does not execute the entry.",
+    href: "/certification",
+    linkLabel: "Read the certification guide",
   },
   {
     q: "How are new entries added?",
     a: "Each skill and agent carries an added date in its file. Recent changes lists those dates. The date is not backdated.",
+    href: "/changelog",
+    linkLabel: "Recent changes",
   },
 ];
 
@@ -65,18 +75,26 @@ export const CERT_FAQ: FaqItem[] = [
   {
     q: "What does Listed mean?",
     a: "A skill is Listed when skill-lint scores 100 and the static audit is not on hold. An agent is Listed when its manifest is accepted, every bundled skill scores 100, and its own audit is not on hold. A high finding inside the grace period is a warning and can still be listed. Listed does not execute the entry.",
+    href: "/lint",
+    linkLabel: "How an entry is checked",
   },
   {
     q: "What does Verified mean?",
     a: "Verified is Listed plus a recorded run of tools/verify_checks.py. The harness copies the entry into a disposable sandbox with a scrubbed environment, a timeout, a memory ceiling, and blocked sockets unless the manifest declares network. The run shows that the declared checks printed what the manifest required.",
+    href: "/security/methodology",
+    linkLabel: "Security methodology",
   },
   {
     q: "What does Certified mean?",
     a: "Certified is a current Verified run plus a human review stored in the certificate: a GitHub login, a date, and notes against the maintainer checklist. Approval is through tools/review.py or a pull request. The review queue lists Verified entries waiting for that review. When an author login is recorded, that person cannot review their own entry. The publisher does not invent the review.",
+    href: "/review-queue",
+    linkLabel: "Open the review queue",
   },
   {
     q: "What does re-check pending mean?",
     a: "The entry, the harness, or the declared checks changed after the certificate was written, so the old claim is no longer current. Re-check pending takes priority over an expiry date.",
+    href: "/certification",
+    linkLabel: "Certification overview",
   },
 ];
 
@@ -86,7 +104,12 @@ export function faqNode(items: FaqItem[]) {
     mainEntity: items.map((item) => ({
       "@type": "Question",
       name: item.q,
-      acceptedAnswer: { "@type": "Answer", text: item.a },
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.href
+          ? `${item.a} ${item.linkLabel ?? "Learn more"}: ${absoluteUrl(item.href)}`
+          : item.a,
+      },
     })),
   };
 }
