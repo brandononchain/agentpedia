@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:48b9346d2f80c8ad4c81f3fbf85f337ce288db1ea71bae2322c7915bdc5ab6df",
+  "id": "skill-doubt-driven-development",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "doubt-driven-development"
+  },
+  "tier": "listed"
+}

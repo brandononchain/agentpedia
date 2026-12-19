@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:22d1404ada8a8130d9efabbdf40b21099a397878c9acb484a92af675bba53e52",
+  "id": "skill-planning-and-task-breakdown",
+  "issuedAt": "2026-12-17",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4a5405232a12a7e3873703bd5d00d592d4bb882f",
+  "subject": {
+    "kind": "skill",
+    "name": "planning-and-task-breakdown"
+  },
+  "tier": "listed"
+}
