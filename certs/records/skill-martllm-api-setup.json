@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:28dda37df00b84bdcf1b1a4768a2c378e1d26a99657c22a8ecfe1457d1f24e45",
+  "id": "skill-martllm-api-setup",
+  "issuedAt": "2026-12-20",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "950fa42e94760233f42dd2ed0a596ea6332a7425",
+  "subject": {
+    "kind": "skill",
+    "name": "martllm-api-setup"
+  },
+  "tier": "listed"
+}
