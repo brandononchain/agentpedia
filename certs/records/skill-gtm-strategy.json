@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f15a8d8a98439b786fa31bc2b7ad1f2d5896ba44d7ecce0ab46b26a117882620",
+  "id": "skill-gtm-strategy",
+  "issuedAt": "2026-12-21",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e269746d14eeb6513cef1be9194b81662d24d709",
+  "subject": {
+    "kind": "skill",
+    "name": "gtm-strategy"
+  },
+  "tier": "listed"
+}

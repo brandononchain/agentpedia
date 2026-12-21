@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:f23f961625d72601c9b7d044c2c74869711d5c1fd187fd634ed045da4fad7b5a",
+  "id": "skill-legal-writing",
+  "issuedAt": "2026-12-21",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e269746d14eeb6513cef1be9194b81662d24d709",
+  "subject": {
+    "kind": "skill",
+    "name": "legal-writing"
+  },
+  "tier": "listed"
+}

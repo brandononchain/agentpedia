@@ -1,16 +1,16 @@
 # Agentpedia
 
 <!-- badges:start -->
-[![skills](https://img.shields.io/badge/skills-391-0e4f57?style=flat-square&labelColor=f4efe4)](https://github.com/brandononchain/agentpedia)
+[![skills](https://img.shields.io/badge/skills-399-0e4f57?style=flat-square&labelColor=f4efe4)](https://github.com/brandononchain/agentpedia)
 [![agents](https://img.shields.io/badge/agents-37-efe6d2?style=flat-square&labelColor=10110e)](https://github.com/brandononchain/agentpedia)
 [![shelves](https://img.shields.io/badge/shelves-41-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/)
 [![lint](https://img.shields.io/badge/lint-all_100,_0_errors-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/lint)
-[![audit](https://img.shields.io/badge/audit-428_A-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/security)
-[![listed](https://img.shields.io/badge/listed-378-efe6d2?style=flat-square&labelColor=10110e)](https://agentpedia.sh/certification)
+[![audit](https://img.shields.io/badge/audit-436_A-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/security)
+[![listed](https://img.shields.io/badge/listed-386-efe6d2?style=flat-square&labelColor=10110e)](https://agentpedia.sh/certification)
 [![verified](https://img.shields.io/badge/verified-50-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/certification)
 [![certified](https://img.shields.io/badge/certified-0-10110e?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/certification)
 [![on hold](https://img.shields.io/badge/on_hold-0-c9c0ae?style=flat-square&labelColor=10110e)](https://agentpedia.sh/security)
-[![latest drop](https://img.shields.io/badge/latest_drop-2026--12--17-10110e?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/changelog)
+[![latest drop](https://img.shields.io/badge/latest_drop-2026--12--21-10110e?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh/changelog)
 [![license](https://img.shields.io/badge/license-Apache--2.0-c9c0ae?style=flat-square&labelColor=10110e)](LICENSE)
 [![site](https://img.shields.io/badge/site-agentpedia.sh-0e4f57?style=flat-square&labelColor=f4efe4)](https://agentpedia.sh)
 <!-- badges:end -->
@@ -24,16 +24,16 @@ Agentpedia (agentpedia.sh) is the open, audited encyclopedia of AI agent skills 
 <!-- stats:start -->
 | | |
 | --- | --- |
-| Skills | 391 |
+| Skills | 399 |
 | Agents | 37 |
 | Shelves | 41 |
-| Lint | 100 on all 391 skills, 0 errors, 0 warnings |
-| Audit | 428 A, 0 B, 0 C, 0 D, 0 F |
-| Listed | 378 |
+| Lint | 100 on all 399 skills, 0 errors, 0 warnings |
+| Audit | 436 A, 0 B, 0 C, 0 D, 0 F |
+| Listed | 386 |
 | Verified | 50 |
 | Certified | 0 |
 | On hold | 0 |
-| Latest drop | 2026-12-17 |
+| Latest drop | 2026-12-21 |
 <!-- stats:end -->
 
 Most published skills do not meet their own authoring rules. In [From Anatomy to Smells](https://arxiv.org/abs/2607.01456), Hong, Imani, and Ahmed at UC Irvine studied 238 real `SKILL.md` files. 237 of them — over 99 percent — had at least one skill smell, and those smells rarely got fixed later.
