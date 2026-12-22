@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:240ca0b03e0c3b3e8eb4c688f60ae350ea21c6bf56e053c354c3c2903fd41c82",
+  "id": "skill-exam-forecast",
+  "issuedAt": "2026-12-18",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e7291a2fedd6783f384bc5e026a3db944599cd00",
+  "subject": {
+    "kind": "skill",
+    "name": "exam-forecast"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:eee5419f178ae637c1ab75b462421ad8f86a9931a26fee084c9691e3364caedb",
+  "id": "skill-trade-performance-coach",
+  "issuedAt": "2026-12-18",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e7291a2fedd6783f384bc5e026a3db944599cd00",
+  "subject": {
+    "kind": "skill",
+    "name": "trade-performance-coach"
+  },
+  "tier": "listed"
+}

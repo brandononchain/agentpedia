@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:47677706af74750bc4200069f541014b1e4af0336df7681734d8383e56759f3a",
+  "id": "skill-api-and-interface-design",
+  "issuedAt": "2026-12-22",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1b6a9bcf565d736a06a6eb66e76624d682760970",
+  "subject": {
+    "kind": "skill",
+    "name": "api-and-interface-design"
+  },
+  "tier": "listed"
+}

@@ -437,3 +437,55 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/tradermonty/claude-trading-skills/blob/34e5657260bdc289baf3079a61cfbd211cd96dd1/skills/futures-position-sizer/SKILL.md
 - value-creation-plan, Copyright Anthropic, Apache-2.0
   Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/value-creation-plan/SKILL.md
+- idea-refine, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/idea-refine/SKILL.md
+- writing-skills, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/SKILL.md
+- test-driven-development, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md
+- api-and-interface-design, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/api-and-interface-design/SKILL.md
+- morning-note, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/equity-research/skills/morning-note/SKILL.md
+- social, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/social/SKILL.md
+- dd-meeting-prep, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/dd-meeting-prep/SKILL.md
+- irac-practice, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/irac-practice/SKILL.md
+- interview-system-designer, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/interview-system-designer/SKILL.md
+- outline-builder, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/outline-builder/SKILL.md
+- cold-call-prep, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/cold-call-prep/SKILL.md
+- handbook-updates, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/employment-legal/skills/handbook-updates/SKILL.md
+- live-qa, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/live-qa/SKILL.md
+- gtm-strategy, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-go-to-market/skills/gtm-strategy/SKILL.md
+- copy-editing, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/copy-editing/SKILL.md
+- legal-writing, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/legal-writing/SKILL.md
+- strategy-pivot-designer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/da50e206162247d64853d9d77f2120aef39d7f87/skills/strategy-pivot-designer/SKILL.md
+- exam-forecast, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/exam-forecast/SKILL.md
+- startup-canvas, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/startup-canvas/SKILL.md
+- live-polls, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-execution/skills/live-polls/SKILL.md
+- job-description-analyzer, Copyright (c) 2026 Resume Skills, MIT
+  Source: https://github.com/Paramchoudhary/ResumeSkills/blob/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/job-description-analyzer/SKILL.md
+- receiving-code-review, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/receiving-code-review/SKILL.md
+- source-driven-development, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/source-driven-development/SKILL.md
+- community-marketing, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/90606af73c0848bc7d86e011a2e305c83961e0b3/skills/community-marketing/SKILL.md
+- call-summary, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/8c4d3998a134409430a7596fff7167de6260ed16/sales/skills/call-summary/SKILL.md
+- trade-performance-coach, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/faf2219a1c44ea9ca4ab494a1246cb343c63cce6/skills/trade-performance-coach/SKILL.md
