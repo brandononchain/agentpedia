@@ -167,7 +167,9 @@ Until that secret is set, records are unsigned on purpose (`signed: false`, `sig
 
 `/brain` documents the hosted search API and the MCP server at `/mcp`. Brain v2 ranks with hybrid BM25 + local MiniLM embeddings × trust, serves `POST /api/v1/context` packs, and exports training datasets at `/api/v1/datasets`. `npm run build` writes `data/brain-index.json`, `data/brain-embeddings/`, and `data/brain-datasets/` (all gitignored). Do not hand-edit them. Vector-store swap notes: `docs/brain-vector-store.md`. Unpublished clients: `packages/agentpedia-js`, `packages/agentpedia-py`.
 
-Anonymous callers get 100 requests a day per IP. A key is `ap_live_` plus 32 letters or digits. `tools/brain_key.py` stores only `sha256(key)` in Upstash. Plans: free 1,000 calls a month, builder 25,000, team 150,000, enterprise custom (`monthlyLimit` on the key, otherwise 1,000,000). Paid plans are not billed yet.
+Anonymous callers get 100 requests a day per IP. A key is `ap_live_` plus 32 letters or digits. `tools/brain_key.py` stores only `sha256(key)` in Upstash. Plans: free 1,000 calls a month, builder 25,000, team 150,000, enterprise custom (`monthlyLimit` on the key, otherwise 1,000,000), plus prepaid `credits` keys.
+
+**Prepaid credits:** 1 credit = 1 metered Brain API or MCP call. Credit packs (Starter $10 / 2,500, Builder $19 / 25,000, Team $99 / 150,000) and paid audit intents settle in USDC on Base or Solana (0% fee). The server verifies transfers directly via JSON-RPC against the official USDC contracts, claims each `(network, tx)` once in Redis, and credits an atomic ledger (`brain:credits:{keyHash}`). Set `AGENTPEDIA_USDC_BASE_ADDRESS` and/or `AGENTPEDIA_USDC_SOLANA_ADDRESS` (see `.env.example`). When unset, checkout returns 503 and `/brain` shows that payments are not configured.
 
 ## Deploy on Vercel
 
@@ -184,8 +186,12 @@ No database. Two optional secrets.
 | --- | --- | --- |
 | `NEXT_PUBLIC_SITE_URL` | No | Overrides the public origin in `config/site.json`. |
 | `AGENTPEDIA_SIGNING_KEY` | No | Base64 Ed25519 seed, or PKCS#8 PEM. Signs certificates at build time. |
-| `UPSTASH_REDIS_REST_URL` | No | Upstash REST endpoint for Brain keys, rate limits, and monthly usage. |
+| `UPSTASH_REDIS_REST_URL` | No | Upstash REST endpoint for Brain keys, rate limits, monthly usage, credits, and checkout. |
 | `UPSTASH_REDIS_REST_TOKEN` | No | Token for that Redis database. |
+| `AGENTPEDIA_USDC_BASE_ADDRESS` | No | Public EVM address receiving Base USDC for prepaid top-ups. |
+| `AGENTPEDIA_USDC_SOLANA_ADDRESS` | No | Public Solana address receiving Solana USDC for prepaid top-ups. |
+| `BASE_RPC_URL` | No | Base JSON-RPC URL (default `https://mainnet.base.org`). |
+| `SOLANA_RPC_URL` | No | Solana JSON-RPC URL (default `https://api.mainnet-beta.solana.com`). |
 
 The pages are statically generated from the catalog at build time. Blocked or warned skills fail the build, so a preview deploy cannot publish an entry the linter rejected.
 

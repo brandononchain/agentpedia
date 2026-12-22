@@ -3023,3 +3023,140 @@ select.select-field {
   flex-wrap: wrap;
   gap: 0.25rem 0.35rem;
 }
+
+/* Brain prepaid USDC top-up (Operate surface on /brain#plans) */
+.brain-topup {
+  margin: 1.5rem 0 2rem;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.brain-topup-lede,
+.brain-topup-note,
+.brain-topup-warn,
+.brain-topup-error {
+  overflow-wrap: anywhere;
+}
+
+.brain-topup-panel {
+  margin-top: 1rem;
+  padding: 1rem 0 0;
+  border-top: 1px solid var(--rule);
+  min-width: 0;
+}
+
+.brain-topup-heading {
+  font-family: var(--font-literata), Literata, serif;
+  font-size: 1.55rem;
+  margin: 0 0 0.5rem;
+}
+
+.brain-topup-fieldset {
+  border: 0;
+  margin: 0 0 1rem;
+  padding: 0;
+  min-width: 0;
+}
+
+.brain-topup-fieldset legend {
+  font-family: var(--font-atkinson), "Atkinson Hyperlegible", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+  color: var(--ink);
+}
+
+.brain-topup-choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0.35rem 0;
+  font-family: var(--font-atkinson), "Atkinson Hyperlegible", sans-serif;
+  font-size: 0.95rem;
+  min-width: 0;
+}
+
+.brain-topup-choice input {
+  margin-top: 0.2rem;
+  flex-shrink: 0;
+}
+
+.brain-topup-choice span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.brain-topup-field {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0 0 1rem;
+  font-family: var(--font-atkinson), "Atkinson Hyperlegible", sans-serif;
+  font-size: 0.95rem;
+  min-width: 0;
+}
+
+.brain-topup-field .field {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.brain-topup-facts {
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.brain-topup-facts > div {
+  min-width: 0;
+}
+
+.brain-topup-facts dt {
+  font-family: var(--font-atkinson), "Atkinson Hyperlegible", sans-serif;
+  font-size: 0.95rem;
+  color: var(--muted-ink);
+  margin: 0;
+}
+
+.brain-topup-facts dd {
+  margin: 0.15rem 0 0;
+  overflow-wrap: anywhere;
+}
+
+.brain-topup-address code,
+.brain-topup-key .snippet,
+.brain-topup-key code {
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.brain-topup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.brain-topup-warn {
+  color: var(--ink);
+  background: color-mix(in srgb, var(--accent-ink) 8%, var(--paper));
+  border: 1px solid var(--rule);
+  border-radius: var(--r-sm);
+  padding: 0.75rem 0.9rem;
+}
+
+.brain-topup-error {
+  color: var(--blocked, #8b1e1e);
+  margin: 0 0 0.75rem;
+}
+
+.brain-topup-key {
+  margin: 1rem 0;
+  min-width: 0;
+}
+
+.brain-topup .solid-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}

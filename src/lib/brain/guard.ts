@@ -1,7 +1,8 @@
 import { createHash } from "node:crypto";
 import { Ratelimit } from "@upstash/ratelimit";
-import { Redis } from "@upstash/redis";
 import { ANON_DAILY_LIMIT, isPlan, monthlyLimit, yyyymm, type PlanId } from "@/lib/brain/plans";
+import { deductCredits, getCreditBalance } from "@/lib/brain/credits";
+import { getBrainRedis, resetBrainRedis, brainUsesRedis as redisConfigured } from "@/lib/brain/redis";
 
 export type KeyRecord = {
   org: string;
@@ -15,12 +16,12 @@ export type KeyRecord = {
 
 export type LimitSnapshot = {
   ok: boolean;
-  name: "daily" | "monthly" | "sliding";
+  name: "daily" | "monthly" | "sliding" | "credits";
   limit: number;
   remaining: number;
   reset: number;
   used: number;
-  window: "day" | "month";
+  window: "day" | "month" | "credits";
 };
 
 export type GuardIdentity =
@@ -39,7 +40,6 @@ const memory: MemoryState = {
   keys: new Map(),
 };
 
-let redisClient: Redis | null | undefined;
 const slidingLimiters = new Map<string, Ratelimit>();
 
 export function resetBrainGuard() {
@@ -47,7 +47,7 @@ export function resetBrainGuard() {
   memory.months.clear();
   memory.keys.clear();
   slidingLimiters.clear();
-  redisClient = undefined;
+  resetBrainRedis();
 }
 
 export function hashApiKey(key: string) {
@@ -58,16 +58,27 @@ export function rememberKeyForTests(rawKey: string, record: KeyRecord) {
   memory.keys.set(hashApiKey(rawKey), record);
 }
 
+/** Persist a key record by hash (Redis or in-memory). Never store the raw key. */
+export async function putKeyRecord(keyHash: string, record: KeyRecord): Promise<void> {
+  const client = getBrainRedis();
+  if (!client) {
+    memory.keys.set(keyHash, record);
+    return;
+  }
+  await client.set(`brain:key:${keyHash}`, record);
+  await client.sadd("brain:keys", keyHash);
+}
+
+export async function loadKeyRecord(keyHash: string): Promise<KeyRecord | null> {
+  return loadKey(keyHash);
+}
+
 function redis() {
-  if (redisClient !== undefined) return redisClient;
-  const url = process.env.UPSTASH_REDIS_REST_URL;
-  const token = process.env.UPSTASH_REDIS_REST_TOKEN;
-  redisClient = url && token ? new Redis({ url, token }) : null;
-  return redisClient;
+  return getBrainRedis();
 }
 
 export function brainUsesRedis() {
-  return redis() !== null;
+  return redisConfigured();
 }
 
 function clientIp(request: Request) {
@@ -84,7 +95,15 @@ function slidingMemory(key: string, limit: number, windowMs: number, now: number
   const reset = (fresh[0] ?? now) + windowMs;
   if (fresh.length >= limit) {
     memory.hits.set(key, fresh);
-    return { ok: false, name: windowMs > 86_400_000 ? "sliding" : "daily", limit, remaining: 0, reset, used: fresh.length, window: windowMs > 86_400_000 ? "month" : "day" };
+    return {
+      ok: false,
+      name: windowMs > 86_400_000 ? "sliding" : "daily",
+      limit,
+      remaining: 0,
+      reset,
+      used: fresh.length,
+      window: windowMs > 86_400_000 ? "month" : "day",
+    };
   }
   fresh.push(now);
   memory.hits.set(key, fresh);
@@ -156,7 +175,13 @@ function limiter(prefix: string, tokens: number, window: "1 d" | "30 d") {
   return created;
 }
 
-async function slidingRemote(prefix: string, id: string, tokens: number, window: "1 d" | "30 d", name: LimitSnapshot["name"]): Promise<LimitSnapshot> {
+async function slidingRemote(
+  prefix: string,
+  id: string,
+  tokens: number,
+  window: "1 d" | "30 d",
+  name: LimitSnapshot["name"],
+): Promise<LimitSnapshot> {
   const gate = limiter(prefix, tokens, window);
   if (!gate) {
     const windowMs = window === "1 d" ? 86_400_000 : 30 * 86_400_000;
@@ -189,8 +214,22 @@ async function monthRemote(org: string, limit: number): Promise<LimitSnapshot> {
   return { ok: true, name: "monthly", limit, remaining: Math.max(0, limit - used), reset, used, window: "month" };
 }
 
+function creditsSnapshot(balance: number, ok: boolean): LimitSnapshot {
+  return {
+    ok,
+    name: "credits",
+    limit: balance + (ok ? 1 : 0),
+    remaining: balance,
+    reset: Date.now() + 365 * 86_400_000,
+    used: ok ? 1 : 0,
+    window: "credits",
+  };
+}
+
+const TOP_UP_HINT = "Top up with USDC on Base or Solana at /brain#plans (POST /api/v1/checkout/orders).";
+
 export type GuardResult =
-  | { ok: true; identity: GuardIdentity; limit: LimitSnapshot; usage: LimitSnapshot }
+  | { ok: true; identity: GuardIdentity; limit: LimitSnapshot; usage: LimitSnapshot; credits?: number }
   | { ok: false; status: number; code: string; message: string; limit?: LimitSnapshot };
 
 export async function guardRequest(request: Request): Promise<GuardResult> {
@@ -212,7 +251,12 @@ export async function guardRequest(request: Request): Promise<GuardResult> {
 
   const match = /^Bearer\s+(ap_live_[A-Za-z0-9]{32})$/.exec(header.trim());
   if (!match) {
-    return { ok: false, status: 401, code: "invalid_key", message: "Authorization must be Bearer ap_live_ followed by 32 letters or digits." };
+    return {
+      ok: false,
+      status: 401,
+      code: "invalid_key",
+      message: "Authorization must be Bearer ap_live_ followed by 32 letters or digits.",
+    };
   }
   const keyHash = hashApiKey(match[1]);
   const record = await loadKey(keyHash);
@@ -222,34 +266,84 @@ export async function guardRequest(request: Request): Promise<GuardResult> {
   if (record.scopes?.length && !record.scopes.includes("read")) {
     return { ok: false, status: 403, code: "forbidden", message: "This API key does not include the read scope." };
   }
+
+  const identity: GuardIdentity = {
+    kind: "key",
+    ip,
+    org: record.org,
+    plan: record.plan,
+    record,
+    keyHash,
+  };
+
+  // Prepaid-only keys: meter exclusively via atomic credit deduction.
+  if (record.plan === "credits") {
+    const deducted = await deductCredits(keyHash, 1);
+    if (!deducted.ok) {
+      return {
+        ok: false,
+        status: 402,
+        code: "insufficient_credits",
+        message: `No prepaid credits remaining. ${TOP_UP_HINT}`,
+        limit: creditsSnapshot(deducted.balance, false),
+      };
+    }
+    await touchKey(keyHash, record);
+    const usage = creditsSnapshot(deducted.balance, true);
+    return { ok: true, identity, limit: usage, usage, credits: deducted.balance };
+  }
+
   const cap = monthlyLimit(record.plan, record.monthlyLimit);
   const sliding = await slidingRemote(`plan:${record.plan}`, record.org, cap, "30 d", "sliding");
   if (!sliding.ok) {
+    // After sliding window exhaustion, try prepaid credits before failing.
+    const creditTry = await tryCredits(keyHash);
+    if (creditTry) {
+      await touchKey(keyHash, record);
+      return { ok: true, identity, limit: sliding, usage: creditTry.usage, credits: creditTry.balance };
+    }
     return {
       ok: false,
-      status: 429,
-      code: "rate_limited",
-      message: `Sliding window of ${cap} calls for the ${record.plan} plan is exhausted.`,
+      status: 402,
+      code: "insufficient_credits",
+      message: `Sliding window of ${cap} calls for the ${record.plan} plan is exhausted and no prepaid credits remain. ${TOP_UP_HINT}`,
       limit: sliding,
     };
   }
+
   const usage = await monthRemote(record.org, cap);
   if (!usage.ok) {
+    const creditTry = await tryCredits(keyHash);
+    if (creditTry) {
+      await touchKey(keyHash, record);
+      return { ok: true, identity, limit: sliding, usage: creditTry.usage, credits: creditTry.balance };
+    }
     return {
       ok: false,
-      status: 429,
-      code: "rate_limited",
-      message: `Monthly limit of ${cap} calls reached for the ${record.plan} plan.`,
+      status: 402,
+      code: "insufficient_credits",
+      message: `Monthly limit of ${cap} calls reached for the ${record.plan} plan and no prepaid credits remain. ${TOP_UP_HINT}`,
       limit: usage,
     };
   }
+
   await touchKey(keyHash, record);
+  const credits = await getCreditBalance(keyHash);
   return {
     ok: true,
-    identity: { kind: "key", ip, org: record.org, plan: record.plan, record, keyHash },
+    identity,
     limit: sliding,
     usage,
+    credits: credits > 0 ? credits : undefined,
   };
+}
+
+async function tryCredits(keyHash: string): Promise<{ usage: LimitSnapshot; balance: number } | null> {
+  const balance = await getCreditBalance(keyHash);
+  if (balance <= 0) return null;
+  const deducted = await deductCredits(keyHash, 1);
+  if (!deducted.ok) return null;
+  return { usage: creditsSnapshot(deducted.balance, true), balance: deducted.balance };
 }
 
 export function limitHeaders(limit: LimitSnapshot, usage: LimitSnapshot) {

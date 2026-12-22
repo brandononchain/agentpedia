@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T03:17:27.583Z",
-  "indexVersion": "0a27eeb43d1b738e940c3c670473456a24b8ed77",
+  "generatedAt": "2026-12-22T18:37:54.415Z",
+  "indexVersion": "7cefa7ff13f114ee28019aec7e6a9c0fb5b5ef3c",
   "sets": [
     {
       "label": "easy",
@@ -16,10 +16,10 @@
       },
       "after": {
         "mode": "hybrid",
-        "recallAt1": 0.9347826086956522,
+        "recallAt1": 0.9565217391304348,
         "recallAt5": 1,
-        "mrr": 0.967391304347826,
-        "hitsAt1": 43,
+        "mrr": 0.9782608695652174,
+        "hitsAt1": 44,
         "hitsAt5": 46,
         "total": 46
       }
@@ -29,10 +29,10 @@
       "cases": 80,
       "before": {
         "mode": "bm25",
-        "recallAt1": 0.55,
+        "recallAt1": 0.5625,
         "recallAt5": 0.825,
-        "mrr": 0.6591666666666668,
-        "hitsAt1": 44,
+        "mrr": 0.6622916666666667,
+        "hitsAt1": 45,
         "hitsAt5": 66,
         "total": 80
       },

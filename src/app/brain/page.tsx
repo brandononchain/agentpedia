@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleFrame } from "@/components/article-frame";
+import { CreditTopUp } from "@/components/brain/credit-topup";
 import { Contents } from "@/components/contents";
 import { CopyButton } from "@/components/copy-button";
 import { DataTable } from "@/components/data-table";
 import { catalog } from "@/lib/catalog";
-import { PLAN_COPY } from "@/lib/brain/plans";
+import { AUDIT_OPTIONS, CREDIT_PACKS, ENTERPRISE_CONTACT, PLAN_COPY } from "@/lib/brain/plans";
 import { SITE_NAME, SITE_ORIGIN, siteMeta } from "@/lib/site";
 
 const BRAIN_TOC = [
@@ -13,7 +14,7 @@ const BRAIN_TOC = [
   { id: "trust", text: "How ranking works", depth: 2 as const },
   { id: "context", text: "Context packs", depth: 2 as const },
   { id: "datasets", text: "Datasets", depth: 2 as const },
-  { id: "plans", text: "Plans", depth: 2 as const },
+  { id: "plans", text: "Plans & prepaid credits", depth: 2 as const },
   { id: "install", text: "Install", depth: 2 as const },
   { id: "sdks", text: "Client SDKs", depth: 2 as const },
   { id: "verify", text: "Verify a certificate", depth: 2 as const },
@@ -193,9 +194,9 @@ export default function BrainPage() {
           </p>
         </section>
         <section id="plans">
-          <h2>Plans</h2>
+          <h2>Plans &amp; prepaid credits</h2>
           <p>
-            Skill text is free. The paid plans meter calls and, later, the trust work around an entry. Stripe is not wired up yet. A paid audit does not buy a better grade. The grade comes from the static audit.
+            Skill text is free. Metered Brain API and MCP calls use integer credits: one credit is one call. Free, builder, team, and enterprise API keys keep their monthly quotas. When a monthly quota is exhausted — or for a prepaid <code>credits</code> key — calls draw from a prepaid credit balance. Top up with USDC on Base or Solana at 0% fee, verified on-chain with no middleman. A paid audit never buys a better grade; the grade comes from the static audit.
           </p>
           <DataTable
             caption="Brain plans"
@@ -234,6 +235,47 @@ export default function BrainPage() {
                 included: PLAN_COPY.enterprise.calls,
                 status: PLAN_COPY.enterprise.note,
               },
+              {
+                id: "credits",
+                plan: "Credits",
+                price: PLAN_COPY.credits.price,
+                included: PLAN_COPY.credits.calls,
+                status: PLAN_COPY.credits.note,
+              },
+            ]}
+          />
+          <DataTable
+            caption="Prepaid credit packs (USDC)"
+            columns={[
+              { key: "pack", header: "Pack" },
+              { key: "price", header: "Price", align: "num" },
+              { key: "credits", header: "Credits" },
+            ]}
+            rows={[
+              {
+                id: CREDIT_PACKS.starter.id,
+                pack: CREDIT_PACKS.starter.label,
+                price: `$${CREDIT_PACKS.starter.usd}`,
+                credits: CREDIT_PACKS.starter.credits.toLocaleString("en-US"),
+              },
+              {
+                id: CREDIT_PACKS.builder.id,
+                pack: CREDIT_PACKS.builder.label,
+                price: `$${CREDIT_PACKS.builder.usd}`,
+                credits: CREDIT_PACKS.builder.credits.toLocaleString("en-US"),
+              },
+              {
+                id: CREDIT_PACKS.team.id,
+                pack: CREDIT_PACKS.team.label,
+                price: `$${CREDIT_PACKS.team.usd}`,
+                credits: CREDIT_PACKS.team.credits.toLocaleString("en-US"),
+              },
+              {
+                id: "enterprise",
+                pack: ENTERPRISE_CONTACT.label,
+                price: ENTERPRISE_CONTACT.price,
+                credits: ENTERPRISE_CONTACT.note,
+              },
             ]}
           />
           <DataTable
@@ -243,14 +285,28 @@ export default function BrainPage() {
               { key: "price", header: "Price", align: "num" },
             ]}
             rows={[
-              { id: "verified", item: "Verified, per entry", price: "$149" },
-              { id: "cert-skill", item: "Certified skill", price: "$1,500" },
-              { id: "cert-agent", item: "Certified agent", price: "$3,500" },
+              {
+                id: AUDIT_OPTIONS.verified.id,
+                item: AUDIT_OPTIONS.verified.label,
+                price: `$${AUDIT_OPTIONS.verified.usd}`,
+              },
+              {
+                id: AUDIT_OPTIONS.certified_skill.id,
+                item: AUDIT_OPTIONS.certified_skill.label,
+                price: `$${AUDIT_OPTIONS.certified_skill.usd.toLocaleString("en-US")}`,
+              },
+              {
+                id: AUDIT_OPTIONS.certified_agent.id,
+                item: AUDIT_OPTIONS.certified_agent.label,
+                price: `$${AUDIT_OPTIONS.certified_agent.usd.toLocaleString("en-US")}`,
+              },
               { id: "monitor", item: "Monitoring, per entry per month", price: "$29" },
             ]}
           />
+          <CreditTopUp />
           <p>
-            Paid plans are coming soon. Write to <a href={catalog.owner.site}>{catalog.owner.name}</a> if you want one. Anonymous search keeps working without a card.
+            Anonymous search keeps working without a key. For custom enterprise volume, write to{" "}
+            <a href={catalog.owner.site}>{catalog.owner.name}</a>.
           </p>
         </section>
         <section id="install">

@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { guardRequest, rememberKeyForTests, resetBrainGuard } from "./guard";
+import { setCreditBalanceForTests, resetCreditsMemory } from "./credits";
+import { guardRequest, hashApiKey, rememberKeyForTests, resetBrainGuard } from "./guard";
 
 function request(headers: Record<string, string> = {}) {
   return new Request("https://agentpedia.sh/api/v1/skills/search", { headers });
@@ -8,6 +9,7 @@ function request(headers: Record<string, string> = {}) {
 
 test("anonymous callers stop at 100 a day", async () => {
   resetBrainGuard();
+  resetCreditsMemory();
   delete process.env.UPSTASH_REDIS_REST_URL;
   delete process.env.UPSTASH_REDIS_REST_TOKEN;
   for (let index = 0; index < 100; index += 1) {
@@ -25,6 +27,7 @@ test("anonymous callers stop at 100 a day", async () => {
 
 test("a key is metered against the monthly plan", async () => {
   resetBrainGuard();
+  resetCreditsMemory();
   delete process.env.UPSTASH_REDIS_REST_URL;
   delete process.env.UPSTASH_REDIS_REST_TOKEN;
   const raw = `ap_live_${"a".repeat(32)}`;
@@ -43,9 +46,65 @@ test("a key is metered against the monthly plan", async () => {
   assert.equal(second.ok, true);
   assert.equal(third.ok, false);
   if (!third.ok) {
-    assert.equal(third.status, 429);
-    assert.ok(third.limit?.name === "monthly" || third.limit?.name === "sliding");
+    assert.equal(third.status, 402);
+    assert.equal(third.code, "insufficient_credits");
     assert.match(third.message, /enterprise/);
+    assert.match(third.message, /Top up/);
+  }
+});
+
+test("after monthly quota, prepaid credits keep the key alive", async () => {
+  resetBrainGuard();
+  resetCreditsMemory();
+  delete process.env.UPSTASH_REDIS_REST_URL;
+  delete process.env.UPSTASH_REDIS_REST_TOKEN;
+  const raw = `ap_live_${"h".repeat(32)}`;
+  rememberKeyForTests(raw, {
+    org: "topup-org",
+    plan: "enterprise",
+    created: "2026-11-21T00:00:00Z",
+    last_used: null,
+    scopes: ["read"],
+    monthlyLimit: 1,
+  });
+  setCreditBalanceForTests(hashApiKey(raw), 2);
+  const first = await guardRequest(request({ authorization: `Bearer ${raw}` }));
+  const second = await guardRequest(request({ authorization: `Bearer ${raw}` }));
+  const third = await guardRequest(request({ authorization: `Bearer ${raw}` }));
+  const fourth = await guardRequest(request({ authorization: `Bearer ${raw}` }));
+  assert.equal(first.ok, true);
+  assert.equal(second.ok, true);
+  assert.equal(third.ok, true);
+  assert.equal(fourth.ok, false);
+  if (second.ok) assert.equal(second.usage.window, "credits");
+  if (!fourth.ok) assert.equal(fourth.status, 402);
+});
+
+test("credits plan keys deduct atomically and return 402 when empty", async () => {
+  resetBrainGuard();
+  resetCreditsMemory();
+  delete process.env.UPSTASH_REDIS_REST_URL;
+  delete process.env.UPSTASH_REDIS_REST_TOKEN;
+  const raw = `ap_live_${"i".repeat(32)}`;
+  rememberKeyForTests(raw, {
+    org: "prepaid",
+    plan: "credits",
+    created: "2026-11-21T00:00:00Z",
+    last_used: null,
+    scopes: ["read"],
+  });
+  setCreditBalanceForTests(hashApiKey(raw), 1);
+  const ok = await guardRequest(request({ authorization: `Bearer ${raw}` }));
+  const blocked = await guardRequest(request({ authorization: `Bearer ${raw}` }));
+  assert.equal(ok.ok, true);
+  if (ok.ok) {
+    assert.equal(ok.credits, 0);
+    assert.equal(ok.usage.window, "credits");
+  }
+  assert.equal(blocked.ok, false);
+  if (!blocked.ok) {
+    assert.equal(blocked.status, 402);
+    assert.equal(blocked.code, "insufficient_credits");
   }
 });
 
