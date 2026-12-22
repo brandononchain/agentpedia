@@ -64,5 +64,7 @@ export function usageBody(guard: Extract<GuardResult, { ok: true }>, usage: Limi
     remaining: usage.remaining,
     window: usage.window,
     reset: new Date(usage.reset).toISOString(),
+    credits: guard.credits ?? null,
+    creditUnit: "1 credit = 1 metered Brain API or MCP call",
   };
 }

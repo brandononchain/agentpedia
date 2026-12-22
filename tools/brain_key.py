@@ -23,7 +23,7 @@ import sys
 import urllib.request
 from datetime import datetime, timezone
 
-PLANS = ("free", "builder", "team", "enterprise")
+PLANS = ("free", "builder", "team", "enterprise", "credits")
 ALPHABET = string.ascii_letters + string.digits
 
 
