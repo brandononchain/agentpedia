@@ -1,10 +1,10 @@
 {
-  "contentDigest": "sha256:28dda37df00b84bdcf1b1a4768a2c378e1d26a99657c22a8ecfe1457d1f24e45",
+  "contentDigest": "sha256:fb2bbeb6911169ecfd0534e628643dd11c8fa74a978ad212b54e97fe5a4a7a42",
   "id": "skill-martllm-api-setup",
   "issuedAt": "2026-12-20",
   "review": null,
   "schema": "agentpedia.certificate-record.v1",
-  "sourceCommit": "950fa42e94760233f42dd2ed0a596ea6332a7425",
+  "sourceCommit": "569ff6dd3ebb9e47245d07a4c49b0cc3e57debd1",
   "subject": {
     "kind": "skill",
     "name": "martllm-api-setup"
