@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d745dee9ba1b64a0768de2a58eb120ee6f3c2235c17c6a6e163a2b61e5960bd2",
+  "id": "skill-interview-system-designer",
+  "issuedAt": "2026-12-22",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1b6a9bcf565d736a06a6eb66e76624d682760970",
+  "subject": {
+    "kind": "skill",
+    "name": "interview-system-designer"
+  },
+  "tier": "listed"
+}

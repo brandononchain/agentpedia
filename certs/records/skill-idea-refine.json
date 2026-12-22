@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c544cf26251e2f9276256f7d8d7358efd7aaa651891574d7547f48afcd2e3476",
+  "id": "skill-idea-refine",
+  "issuedAt": "2026-12-22",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1b6a9bcf565d736a06a6eb66e76624d682760970",
+  "subject": {
+    "kind": "skill",
+    "name": "idea-refine"
+  },
+  "tier": "listed"
+}
