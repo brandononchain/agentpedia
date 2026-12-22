@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3623,
-    "imported": 203,
+    "queued": 3614,
+    "imported": 212,
     "rejected": 66,
     "discovered": 6693
   },
@@ -165,8 +165,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/api-and-interface-design"
     },
     {
       "name": "brainstorming",
@@ -357,8 +357,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/idea-refine"
     },
     {
       "name": "incremental-implementation",
@@ -537,8 +537,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/test-driven-development"
     },
     {
       "name": "test-driven-development",
@@ -585,8 +585,8 @@
       "licenseState": "compatible",
       "shelf": "devops-cloud",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/skill-authoring/writing-skills"
     },
     {
       "name": "gws-calendar-agenda",
@@ -5229,8 +5229,8 @@
       "licenseState": "compatible",
       "shelf": "productivity",
       "score": 165.41,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/morning-note"
     },
     {
       "name": "client-review",
@@ -6021,8 +6021,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 159.18,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/dd-meeting-prep"
     },
     {
       "name": "value-creation-plan",
@@ -7401,8 +7401,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 156.1,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/irac-practice"
     },
     {
       "name": "termination-review",
@@ -16173,8 +16173,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/social"
     },
     {
       "name": "software-factory",
@@ -24285,8 +24285,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 142.2,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/interview-system-designer"
     },
     {
       "name": "weekly-performance-digest",
