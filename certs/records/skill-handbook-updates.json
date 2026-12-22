@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6de0ea20e875f0a06b3ce1cde8f174c2c79038fd74618340d1a098ae47a8b0b8",
+  "id": "skill-handbook-updates",
+  "issuedAt": "2026-12-21",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e269746d14eeb6513cef1be9194b81662d24d709",
+  "subject": {
+    "kind": "skill",
+    "name": "handbook-updates"
+  },
+  "tier": "listed"
+}

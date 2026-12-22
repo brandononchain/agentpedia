@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:eaa539bb3811f69b03eca4e2dc818f19abf97a25be6f35e3fa3da8028e7f4407",
+  "id": "skill-job-description-analyzer",
+  "issuedAt": "2026-12-18",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e7291a2fedd6783f384bc5e026a3db944599cd00",
+  "subject": {
+    "kind": "skill",
+    "name": "job-description-analyzer"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:94efe18cbb4166dbf86ed0c43dff4d208e912f8bf6c3bae3d7761a23123e4b71",
+  "id": "skill-outline-builder",
+  "issuedAt": "2026-12-21",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e269746d14eeb6513cef1be9194b81662d24d709",
+  "subject": {
+    "kind": "skill",
+    "name": "outline-builder"
+  },
+  "tier": "listed"
+}

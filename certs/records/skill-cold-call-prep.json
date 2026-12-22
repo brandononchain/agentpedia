@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:d1a961239b5d20a211205cf79e9e3857aa3b5e3d1771f82c96f4187f1c51ec0e",
+  "id": "skill-cold-call-prep",
+  "issuedAt": "2026-12-21",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e269746d14eeb6513cef1be9194b81662d24d709",
+  "subject": {
+    "kind": "skill",
+    "name": "cold-call-prep"
+  },
+  "tier": "listed"
+}

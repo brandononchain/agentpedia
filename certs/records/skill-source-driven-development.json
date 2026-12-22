@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7115b75a58827a0e11f93dc42810ed223fafa465d04650d8872f77b2021c8cc2",
+  "id": "skill-source-driven-development",
+  "issuedAt": "2026-12-18",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e7291a2fedd6783f384bc5e026a3db944599cd00",
+  "subject": {
+    "kind": "skill",
+    "name": "source-driven-development"
+  },
+  "tier": "listed"
+}

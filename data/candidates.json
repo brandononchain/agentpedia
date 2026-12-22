@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3614,
-    "imported": 212,
+    "queued": 3598,
+    "imported": 228,
     "rejected": 66,
     "discovered": 6693
   },
@@ -453,8 +453,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/receiving-code-review"
     },
     {
       "name": "requesting-code-review",
@@ -501,8 +501,8 @@
       "licenseState": "compatible",
       "shelf": "docs-writing",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/docs-writing/source-driven-development"
     },
     {
       "name": "subagent-driven-development",
@@ -4065,8 +4065,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 167.42,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/call-summary"
     },
     {
       "name": "enrich-lead",
@@ -5421,8 +5421,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 163.9,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/legal-writing"
     },
     {
       "name": "frameworks-on-cloudflare",
@@ -5661,8 +5661,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 162.15,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/exam-forecast"
     },
     {
       "name": "matter-intake",
@@ -7137,8 +7137,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 156.11,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/people/handbook-updates"
     },
     {
       "name": "infringement-triage",
@@ -7473,8 +7473,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 156.09,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/outline-builder"
     },
     {
       "name": "customize",
@@ -7629,8 +7629,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 156.07,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/cold-call-prep"
     },
     {
       "name": "demand-received",
@@ -17685,8 +17685,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/community-marketing"
     },
     {
       "name": "competitor-profiling",
@@ -17745,8 +17745,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/copy-editing"
     },
     {
       "name": "copywriting",
@@ -19833,8 +19833,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/live-polls"
     },
     {
       "name": "live-qa",
@@ -19845,8 +19845,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/live-qa"
     },
     {
       "name": "mageck",
@@ -21045,8 +21045,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/startup-canvas"
     },
     {
       "name": "statistical-analysis",
@@ -22905,8 +22905,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.61,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/strategy-pivot-designer"
     },
     {
       "name": "theme-detector",
@@ -23217,8 +23217,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.41,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/trade-performance-coach"
     },
     {
       "name": "k12-lesson-prep",
@@ -33165,8 +33165,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/sales-gtm/gtm-strategy"
     },
     {
       "name": "hads",
