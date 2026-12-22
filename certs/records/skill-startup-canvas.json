@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:39f7461769e0a27958c3c9ec8a1acde3f20705ccdfcfe658949dae1b369d4c0c",
+  "id": "skill-startup-canvas",
+  "issuedAt": "2026-12-18",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e7291a2fedd6783f384bc5e026a3db944599cd00",
+  "subject": {
+    "kind": "skill",
+    "name": "startup-canvas"
+  },
+  "tier": "listed"
+}

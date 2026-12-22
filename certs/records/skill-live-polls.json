@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0c6204f2362074733eeb4a527b894cc8b8f76bcebe0b79d9ef08f278d8bc9658",
+  "id": "skill-live-polls",
+  "issuedAt": "2026-12-18",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e7291a2fedd6783f384bc5e026a3db944599cd00",
+  "subject": {
+    "kind": "skill",
+    "name": "live-polls"
+  },
+  "tier": "listed"
+}
