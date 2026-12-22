@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T16:25:37.477352+00:00",
+  "generatedAt": "2026-12-22T17:38:53.883026+00:00",
   "repoUrl": "https://github.com/brandononchain/agentpedia",
   "owner": {
     "name": "Brandon",
@@ -10,7 +10,7 @@
   "aaifUrl": "https://aaif.io/projects/agent-skills",
   "studyUrl": "https://arxiv.org/abs/2607.01456",
   "stats": {
-    "skills": 417,
+    "skills": 418,
     "agents": 37,
     "categories": 41,
     "shelves": 42,
@@ -18,7 +18,7 @@
     "errors": 0,
     "warnings": 0,
     "info": 0,
-    "clean": 417
+    "clean": 418
   },
   "scoring": {
     "start": 100,
@@ -240,7 +240,7 @@
       ],
       "shelfCount": 11,
       "occupiedShelfCount": 11,
-      "skills": 97,
+      "skills": 98,
       "agents": 12
     },
     {
@@ -485,11 +485,11 @@
           "label": "Guides",
           "description": "Writes the agent guide a repository should carry.",
           "number": 7,
-          "skills": 6,
+          "skills": 7,
           "agents": 0
         }
       ],
-      "count": 24,
+      "count": 25,
       "agentCount": 1,
       "domainLabel": "Software & Agents",
       "domainNumber": 1
@@ -7573,6 +7573,132 @@
         "auditedCommit": "599f5be77668981f5b84b6836397448f79d7d2be",
         "contentDigest": "sha256:fd09b9b2c62a512ff864ba746a2930be176ca25376beb81d1e02975f01b3b4f5",
         "lockHash": "80ab03b5b82b5abe2b9b983b6c0ad8edd4640ec61f55b7e21c6121bada9ffaa7",
+        "lockHashAlg": "skills-lock-v2",
+        "rulesetVersion": "1.0.0",
+        "auditor": "agentpedia-audit v1",
+        "auditedAt": "2026-12-22",
+        "expiresAt": "2027-03-22",
+        "cveLookup": "disabled",
+        "stages": [
+          {
+            "id": "static",
+            "phase": 1,
+            "title": "Static analysis",
+            "status": "complete",
+            "detail": "Rules S, C, and D ran on this tree. No code from the entry was executed."
+          },
+          {
+            "id": "sandbox",
+            "phase": 2,
+            "title": "Sandbox run",
+            "status": "not-run",
+            "detail": "Design hook. A later phase runs the entry with no network and canary credentials."
+          },
+          {
+            "id": "redteam",
+            "phase": 3,
+            "title": "Prompt-injection red team",
+            "status": "not-run",
+            "detail": "Design hook. A later phase sends hostile text at the entry against mock tools."
+          },
+          {
+            "id": "manual",
+            "phase": 4,
+            "title": "Manual review",
+            "status": "not-run",
+            "detail": "Design hook. A later phase requires a reviewer who is not the entry's author."
+          }
+        ]
+      }
+    },
+    {
+      "name": "martllm-api-setup",
+      "title": "MartLLM API setup",
+      "description": "Points an OpenAI-compatible or Anthropic-compatible client at the MartLLM API, keeps the key in the environment, and checks the setup with a model list and one small chat call. Use when the user asks to connect a script, SDK, or coding tool to MartLLM.",
+      "category": "dev-tools",
+      "categoryLabel": "Dev Tools",
+      "categoryBlurb": "Commit messages, a Conventional Commits check, a SemVer bump, changelogs, review notes, CODEOWNERS matches, tests, agent guides, and the risk in a diff.",
+      "domain": "software-agents",
+      "domainLabel": "Software & Agents",
+      "shelfNumber": 3,
+      "subshelf": "guides",
+      "subshelfLabel": "Guides",
+      "callNumber": "3.7",
+      "tags": [
+        "api",
+        "setup",
+        "openai-compatible",
+        "anthropic-compatible"
+      ],
+      "added": "2026-12-16",
+      "featured": false,
+      "license": "Apache-2.0",
+      "compatibility": "",
+      "author": "nhocqn",
+      "authorUrl": "https://github.com/nhocqn",
+      "authorKind": "person",
+      "curator": "Brandon",
+      "source": "inbound",
+      "upstream": null,
+      "lint": {
+        "score": 100,
+        "errors": 0,
+        "warnings": 0,
+        "info": 0,
+        "badge": "clean",
+        "findings": []
+      },
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2677,
+          "url": "/raw/skills/dev-tools/martllm-api-setup/SKILL.md"
+        }
+      ],
+      "body": "# MartLLM API setup\n\nMartLLM (formerly UberLLM) is an API marketplace for chat, image, video and audio models. It accepts the OpenAI and Anthropic wire formats, so most clients work once the base URL and key are set. This skill changes those two settings and checks that they work. It does not create an account or show the key.\n\nMartLLM does not run the models itself. It sends each request to a third-party provider or seller for the requested model, so the prompts go to that provider.\n\n## Steps\n\n1. Have the user put their MartLLM key in the environment variable `MARTLLM_API_KEY`. New keys start with `mart_`. Older keys start with `ull_`, from the old name UberLLM, and keep working. Do not ask for the key in chat, and do not write it into code or a committed file.\n2. For an OpenAI-compatible client or SDK, set the base URL to `https://api.martllm.com/v1`. For an Anthropic-compatible client, set it to `https://api.martllm.com`, which serves `/v1/messages`.\n3. List the models with `GET https://api.martllm.com/v1/models` and send `Authorization: Bearer $MARTLLM_API_KEY`. Use a model id exactly as the list returns it.\n4. Send one small chat request, for example `POST https://api.martllm.com/v1/chat/completions` with the model `deepseek/deepseek-v4-flash` and one user message.\n5. Check the result. A working setup returns the model's reply. HTTP 401 with `invalid_api_key` means the key was rejected. HTTP 402 with `insufficient_credits` means the prepaid balance cannot cover the call, and the user can top up from $5. Failed requests cost $0.\n\n## Example\n\nUser: Point my OpenAI SDK script at MartLLM and check that it works.\n\nAgent: Sets the client's base URL to `https://api.martllm.com/v1` and reads the key from `MARTLLM_API_KEY`. Calls the models endpoint, then sends one chat completion to `deepseek/deepseek-v4-flash`. Reports the reply text and the HTTP status, and never prints the key.\n\n## Boundaries\n\nDo not invent model ids, prices or keys. Do not store the key in the repository. If the user has no key yet, point them to https://martllm.com/signup.\n",
+      "install": {
+        "claude": {
+          "label": "Claude Code",
+          "hint": "Project skills live in .claude/skills. For every project on the machine, use $HOME/.claude/skills instead.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .claude/skills/martllm-api-setup\ncp -R skills/dev-tools/martllm-api-setup/. .claude/skills/martllm-api-setup\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .claude/skills/martllm-api-setup\ncp -R agentpedia/skills/dev-tools/martllm-api-setup/. .claude/skills/martllm-api-setup\n"
+        },
+        "codex": {
+          "label": "Codex",
+          "hint": "Codex reads .codex/skills in the project, or $HOME/.codex/skills for a personal install.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .codex/skills/martllm-api-setup\ncp -R skills/dev-tools/martllm-api-setup/. .codex/skills/martllm-api-setup\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .codex/skills/martllm-api-setup\ncp -R agentpedia/skills/dev-tools/martllm-api-setup/. .codex/skills/martllm-api-setup\n"
+        },
+        "cursor": {
+          "label": "Cursor",
+          "hint": "Put the folder in .cursor/skills so Cursor can load the SKILL.md on demand.",
+          "snippet": "# From a checkout of this repo\nmkdir -p .cursor/skills/martllm-api-setup\ncp -R skills/dev-tools/martllm-api-setup/. .cursor/skills/martllm-api-setup\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p .cursor/skills/martllm-api-setup\ncp -R agentpedia/skills/dev-tools/martllm-api-setup/. .cursor/skills/martllm-api-setup\n"
+        },
+        "grok": {
+          "label": "Grok Bot",
+          "hint": "Agent SDK bots load skills from bot/skills. Copy the folder there and keep the name.",
+          "snippet": "# From a checkout of this repo\nmkdir -p bot/skills/martllm-api-setup\ncp -R skills/dev-tools/martllm-api-setup/. bot/skills/martllm-api-setup\n\n# Or clone, then copy\ngit clone --depth 1 https://github.com/brandononchain/agentpedia.git\nmkdir -p bot/skills/martllm-api-setup\ncp -R agentpedia/skills/dev-tools/martllm-api-setup/. bot/skills/martllm-api-setup\n"
+        }
+      },
+      "rawUrl": "/raw/skills/dev-tools/martllm-api-setup/SKILL.md",
+      "zipUrl": "/raw/zips/martllm-api-setup.zip",
+      "sourcePath": "skills/dev-tools/martllm-api-setup",
+      "audit": {
+        "score": 100,
+        "grade": "A",
+        "status": "passed",
+        "summary": "Passed. The static audit found no critical or high findings.",
+        "graceDays": 14,
+        "graceDaysLeft": null,
+        "counts": {
+          "critical": 0,
+          "high": 0,
+          "medium": 0,
+          "low": 0,
+          "info": 0
+        },
+        "findings": [],
+        "auditedCommit": "569ff6dd3ebb9e47245d07a4c49b0cc3e57debd1",
+        "contentDigest": "sha256:fb2bbeb6911169ecfd0534e628643dd11c8fa74a978ad212b54e97fe5a4a7a42",
+        "lockHash": "15f10774b4628169bd7024c732fc3081a847ad2d0f1ed0f960642aa0bc5f8439",
         "lockHashAlg": "skills-lock-v2",
         "rulesetVersion": "1.0.0",
         "auditor": "agentpedia-audit v1",
@@ -59735,6 +59861,7 @@
         "code-simplification",
         "context-engineering",
         "incremental-implementation",
+        "martllm-api-setup",
         "misconception-note",
         "marketing-ideas",
         "draft-offer",
@@ -60652,15 +60779,15 @@
       }
     ],
     "stats": {
-      "entries": 454,
+      "entries": 455,
       "grades": {
-        "A": 454,
+        "A": 455,
         "B": 0,
         "C": 0,
         "D": 0,
         "F": 0
       },
-      "passed": 454,
+      "passed": 455,
       "warning": 0,
       "onHold": 0
     }
