@@ -437,6 +437,24 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/tradermonty/claude-trading-skills/blob/34e5657260bdc289baf3079a61cfbd211cd96dd1/skills/futures-position-sizer/SKILL.md
 - value-creation-plan, Copyright Anthropic, Apache-2.0
   Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/value-creation-plan/SKILL.md
+- idea-refine, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/idea-refine/SKILL.md
+- writing-skills, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills/SKILL.md
+- test-driven-development, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/test-driven-development/SKILL.md
+- api-and-interface-design, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/6d9652ef3c1d10676d2bd61284e66c86cd3c6b41/skills/api-and-interface-design/SKILL.md
+- morning-note, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/equity-research/skills/morning-note/SKILL.md
+- social, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/social/SKILL.md
+- dd-meeting-prep, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/private-equity/skills/dd-meeting-prep/SKILL.md
+- irac-practice, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/irac-practice/SKILL.md
+- interview-system-designer, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/interview-system-designer/SKILL.md
 - outline-builder, Copyright Anthropic, Apache-2.0
   Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/law-student/skills/outline-builder/SKILL.md
 - cold-call-prep, Copyright Anthropic, Apache-2.0

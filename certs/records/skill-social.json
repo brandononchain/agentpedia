@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e89644f1d0f343b28d68741d84dc6540ef4593d6d3e4d9e3729860af36f71fd2",
+  "id": "skill-social",
+  "issuedAt": "2026-12-22",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1b6a9bcf565d736a06a6eb66e76624d682760970",
+  "subject": {
+    "kind": "skill",
+    "name": "social"
+  },
+  "tier": "listed"
+}
