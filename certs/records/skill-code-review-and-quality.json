@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e90f476e9bc9ce260649494d9177067bb9a5eef21f45ccbe544063087dc34b17",
+  "id": "skill-code-review-and-quality",
+  "issuedAt": "2026-12-23",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e5fc282bd27b3b92b2ece415c7972b0b0fa8589d",
+  "subject": {
+    "kind": "skill",
+    "name": "code-review-and-quality"
+  },
+  "tier": "listed"
+}

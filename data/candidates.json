@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3598,
-    "imported": 228,
-    "rejected": 66,
+    "queued": 3579,
+    "imported": 236,
+    "rejected": 77,
     "discovered": 6693
   },
   "candidates": [
@@ -213,8 +213,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/code-review-and-quality"
     },
     {
       "name": "debugging-and-error-recovery",
@@ -1113,8 +1113,8 @@
       "licenseState": "compatible",
       "shelf": "docs-writing",
       "score": 180.29,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/docs-writing/documentation-writer"
     },
     {
       "name": "refactor",
@@ -7965,8 +7965,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 153.13,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/literature-review"
     },
     {
       "name": "paper-lookup",
@@ -18801,8 +18801,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: scientific library skill auto-adapted onto Education; steps are fragments and the job is time-series ML, not a lesson"
     },
     {
       "name": "alphagenome",
@@ -18813,8 +18813,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: genomics API skill auto-adapted onto Education; description copied the repo blurb and steps are coordinate fragments"
     },
     {
       "name": "analytical-method-validation",
@@ -18825,8 +18825,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: lab-method validation skill assigned to Education; adapted steps are truncated fragments"
     },
     {
       "name": "analyze-feature-requests",
@@ -18849,8 +18849,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: scientific library skill auto-adapted onto Education; steps are AnnData API fragments"
     },
     {
       "name": "ansoff-matrix",
@@ -18873,8 +18873,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: research-harness skill auto-adapted onto Education; adapted steps are slogans, not a lesson"
     },
     {
       "name": "arboreto",
@@ -18885,8 +18885,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: gene-network library skill auto-adapted onto Education; steps tell the agent to run GRNBoost2"
     },
     {
       "name": "astropy",
@@ -18897,8 +18897,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: astronomy library skill; importer lint failed and the job is not an Education lesson"
     },
     {
       "name": "beachhead-segment",
@@ -18921,8 +18921,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: vendor Benchling API skill; description copied the repo blurb and steps write to a tenant"
     },
     {
       "name": "bgpt-paper-search",
@@ -18933,8 +18933,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: vendor paper-search API skill auto-adapted onto Education; steps are response-mode fragments"
     },
     {
       "name": "bids",
@@ -18945,8 +18945,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: neuroimaging dataset skill auto-adapted onto Education; steps are BIDS layout fragments"
     },
     {
       "name": "bioservices",
@@ -18957,8 +18957,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: bioinformatics web-service skill; description copied the repo blurb and steps call remote databases"
     },
     {
       "name": "brainstorm-experiments-existing",
@@ -19173,8 +19173,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/competitor-analysis"
     },
     {
       "name": "consciousness-council",
@@ -19365,8 +19365,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/lab-methods/experimental-design"
     },
     {
       "name": "exploratory-data-analysis",
@@ -20253,8 +20253,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/peer-review"
     },
     {
       "name": "pennylane",
@@ -21357,8 +21357,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/wwas"
     },
     {
       "name": "zarr-python",
@@ -23037,8 +23037,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.54,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/exposure-coach"
     },
     {
       "name": "trade-hypothesis-ideator",

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:021945ebc78201093347928af385e2f89bc6da006a03ea66b11639f7ee8fb019",
+  "id": "skill-competitor-analysis",
+  "issuedAt": "2026-12-23",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e5fc282bd27b3b92b2ece415c7972b0b0fa8589d",
+  "subject": {
+    "kind": "skill",
+    "name": "competitor-analysis"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:cc8f2df5cd76c781d483a592ea9aa24c70ae2d1eea19a160a658ee0d1fd7dbe3",
+  "id": "skill-experimental-design",
+  "issuedAt": "2026-12-23",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e5fc282bd27b3b92b2ece415c7972b0b0fa8589d",
+  "subject": {
+    "kind": "skill",
+    "name": "experimental-design"
+  },
+  "tier": "listed"
+}

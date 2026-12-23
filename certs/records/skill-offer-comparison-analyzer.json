@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3b3cb9910e7fa15d1782f61606fc8dbcfaf0cb048f46df5969439700f060a6de",
+  "id": "skill-offer-comparison-analyzer",
+  "issuedAt": "2026-12-23",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e5fc282bd27b3b92b2ece415c7972b0b0fa8589d",
+  "subject": {
+    "kind": "skill",
+    "name": "offer-comparison-analyzer"
+  },
+  "tier": "listed"
+}
