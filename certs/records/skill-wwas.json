@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b4373264aff0312c92789eed5af28fb79830702c50dfd14579a081496bb5a0a6",
+  "id": "skill-wwas",
+  "issuedAt": "2026-12-23",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e5fc282bd27b3b92b2ece415c7972b0b0fa8589d",
+  "subject": {
+    "kind": "skill",
+    "name": "wwas"
+  },
+  "tier": "listed"
+}
