@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:4bc258e69fc20329b5bc154df891ff048d99e9cfcc8afa989c93ca468c2f6cec",
+  "id": "skill-health-vietnam-reference",
+  "issuedAt": "2026-12-23",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "2f55992036c31dfed773935ac2743ea5b5b1045b",
+  "subject": {
+    "kind": "skill",
+    "name": "health-vietnam-reference"
+  },
+  "tier": "listed"
+}
