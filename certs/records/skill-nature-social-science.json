@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:30aa25dd9803bb575ecd0f0e58fb28e0649cddf7c0d187680b20646182a50afa",
+  "id": "skill-nature-social-science",
+  "issuedAt": "2026-12-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4dbf2144a678d6a97034b1a924d10a969ad03d2c",
+  "subject": {
+    "kind": "skill",
+    "name": "nature-social-science"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:055827ca03027b63748124343456f613b90626450f4c3c49f45ba1bc4bbec821",
+  "id": "skill-sql-queries",
+  "issuedAt": "2026-12-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4dbf2144a678d6a97034b1a924d10a969ad03d2c",
+  "subject": {
+    "kind": "skill",
+    "name": "sql-queries"
+  },
+  "tier": "listed"
+}

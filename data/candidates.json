@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3579,
-    "imported": 236,
-    "rejected": 77,
+    "queued": 3556,
+    "imported": 243,
+    "rejected": 93,
     "discovered": 6693
   },
   "candidates": [
@@ -249,8 +249,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/deprecation-and-migration"
     },
     {
       "name": "documentation-and-adrs",
@@ -321,8 +321,8 @@
       "licenseState": "compatible",
       "shelf": "design-frontend",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/design-frontend/frontend-ui-engineering"
     },
     {
       "name": "git-workflow-and-versioning",
@@ -609,8 +609,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 181.46,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn smell.description.no-when: description does not say when the skill should be used"
     },
     {
       "name": "git-commit",
@@ -3729,8 +3729,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 168.38,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/data-engineering/sql-queries"
     },
     {
       "name": "convert-excel-to-md",
@@ -5577,8 +5577,8 @@
       "licenseState": "compatible",
       "shelf": "security-compliance",
       "score": 162.24,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-compliance/reg-gap-analysis"
     },
     {
       "name": "ip-clause-review",
@@ -8301,8 +8301,8 @@
       "licenseState": "compatible",
       "shelf": "security-compliance",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn smell.description.no-when: description does not say when the skill should be used"
     },
     {
       "name": "agent-platform-access-audit",
@@ -19029,8 +19029,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 50: error link.relative.missing: relative path does not exist: references/design-and-qc.md; error link.relative.missing: relative path does not exist: references/upstream-manual.md"
     },
     {
       "name": "business-model",
@@ -19053,8 +19053,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: assets/hydrogen-ignition.json"
     },
     {
       "name": "cellprofiler",
@@ -19065,8 +19065,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: assets/nuclei.cppipe"
     },
     {
       "name": "cellxgene-census",
@@ -19077,8 +19077,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: scientific library skill auto-adapted onto Education; steps are Census API fragments"
     },
     {
       "name": "cirq",
@@ -19089,8 +19089,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: quantum library skill auto-adapted onto Education; steps are Cirq API fragments"
     },
     {
       "name": "citation-management",
@@ -19113,8 +19113,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: clinical research skill assigned to Education; adapted steps are survival-analysis fragments"
     },
     {
       "name": "clinical-reports",
@@ -19125,8 +19125,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: clinical report skill assigned to Education; adapted steps copied prohibition fragments"
     },
     {
       "name": "code-review",
@@ -19137,8 +19137,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: moved stub; upstream copy says the skill moved to another plugin"
     },
     {
       "name": "cohort-analysis",
@@ -19185,8 +19185,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: multi-agent council skill auto-adapted onto Education; steps are archetype slogans"
     },
     {
       "name": "customer-journey-map",
@@ -19209,8 +19209,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: scientific library skill auto-adapted onto Education; steps are Dask usage fragments"
     },
     {
       "name": "database-lookup",
@@ -19221,8 +19221,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: scientific database API skill auto-adapted onto Education; steps are output-format fragments"
     },
     {
       "name": "datalad",
@@ -19233,8 +19233,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: dataset-tool skill auto-adapted onto Education; steps are DataLad flag fragments"
     },
     {
       "name": "datamol",
@@ -19245,8 +19245,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: chemistry library skill auto-adapted onto Education; steps are Datamol API fragments"
     },
     {
       "name": "deepchem",
@@ -19557,8 +19557,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "rejected: overlaps proofread-mechanics and edit-pass-clarity already on Writing"
     },
     {
       "name": "growth-loops",
@@ -20001,8 +20001,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/monetization-strategy"
     },
     {
       "name": "ncats-arax",
@@ -20457,8 +20457,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/privacy-policy"
     },
     {
       "name": "product-strategy",
@@ -21273,8 +21273,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/user-segmentation"
     },
     {
       "name": "user-stories",

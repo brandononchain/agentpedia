@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:dcf005de4d4be20e438a370d052173d148afd9c2826ceffaf3bf7d563fe6a6f5",
+  "id": "skill-reg-gap-analysis",
+  "issuedAt": "2026-12-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4dbf2144a678d6a97034b1a924d10a969ad03d2c",
+  "subject": {
+    "kind": "skill",
+    "name": "reg-gap-analysis"
+  },
+  "tier": "listed"
+}

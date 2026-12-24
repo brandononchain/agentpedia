@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b97211798731fccf3cadff03bd007005fa480e888d133b9e23bf7b7fe5cd2ee9",
+  "id": "skill-privacy-policy",
+  "issuedAt": "2026-12-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4dbf2144a678d6a97034b1a924d10a969ad03d2c",
+  "subject": {
+    "kind": "skill",
+    "name": "privacy-policy"
+  },
+  "tier": "listed"
+}
