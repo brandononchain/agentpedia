@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3254eee2ffa18601b149529c0fb1708eeef9e1d187ed4479fb3d4d40c106877b",
+  "id": "skill-monetization-strategy",
+  "issuedAt": "2026-12-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4dbf2144a678d6a97034b1a924d10a969ad03d2c",
+  "subject": {
+    "kind": "skill",
+    "name": "monetization-strategy"
+  },
+  "tier": "listed"
+}

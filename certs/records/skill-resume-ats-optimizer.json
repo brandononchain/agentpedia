@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:efae7cc13ab4d6757d7a42a41d638d2fc55d30e12f197acc14d8d140627361d6",
+  "id": "skill-resume-ats-optimizer",
+  "issuedAt": "2026-12-24",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "4dbf2144a678d6a97034b1a924d10a969ad03d2c",
+  "subject": {
+    "kind": "skill",
+    "name": "resume-ats-optimizer"
+  },
+  "tier": "listed"
+}
