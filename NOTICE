@@ -507,3 +507,21 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/experimental-design/SKILL.md
 - exposure-coach, Copyright (c) 2026 TraderMonty, MIT
   Source: https://github.com/tradermonty/claude-trading-skills/blob/592b7b31cc41612e62ca6f8e615e9d27a7bedbb5/skills/exposure-coach/SKILL.md
+- monetization-strategy, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-product-strategy/skills/monetization-strategy/SKILL.md
+- user-segmentation, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-market-research/skills/user-segmentation/SKILL.md
+- nature-social-science, Copyright Yuan Yizhe, Apache-2.0
+  Source: https://github.com/Yuan1z0825/nature-skills/blob/14e087af4d798b2b096c7bd1f4d6d31e3ac928f5/skills/nature-social-science/SKILL.md
+- deprecation-and-migration, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/deprecation-and-migration/SKILL.md
+- sql-queries, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/data/skills/sql-queries/SKILL.md
+- privacy-policy, Copyright (c) 2026 Pawel Huryn, MIT
+  Source: https://github.com/phuryn/pm-skills/blob/9af7bfd0bc47fdad43c2eaa7a43cd13918e7aaef/pm-toolkit/skills/privacy-policy/SKILL.md
+- resume-ats-optimizer, Copyright (c) 2026 Resume Skills, MIT
+  Source: https://github.com/Paramchoudhary/ResumeSkills/blob/74ae19e7c62b0516d1c298328e5544976c12da5d/skills/resume-ats-optimizer/SKILL.md
+- frontend-ui-engineering, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/frontend-ui-engineering/SKILL.md
+- reg-gap-analysis, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/privacy-legal/skills/reg-gap-analysis/SKILL.md
