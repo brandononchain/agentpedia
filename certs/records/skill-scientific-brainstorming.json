@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a0c6c80c93c826c6d923b587b87f995449cdce501a4a0be3b7045d653969f856",
+  "id": "skill-scientific-brainstorming",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "scientific-brainstorming"
+  },
+  "tier": "listed"
+}

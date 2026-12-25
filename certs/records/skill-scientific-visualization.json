@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6c04a112871e61c8bcc166afd7b99c76da6c4aa58f3ac45574899641643b44fa",
+  "id": "skill-scientific-visualization",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "scientific-visualization"
+  },
+  "tier": "listed"
+}
