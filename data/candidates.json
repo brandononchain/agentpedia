@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3556,
-    "imported": 243,
-    "rejected": 93,
+    "queued": 3447,
+    "imported": 253,
+    "rejected": 192,
     "discovered": 6693
   },
   "candidates": [
@@ -19257,8 +19257,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn smell.description.no-when: description does not say when the skill should be used"
     },
     {
       "name": "deepspot-m",
@@ -19269,8 +19269,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; histology library wrapper, not one Agentpedia job"
     },
     {
       "name": "deeptools",
@@ -19281,8 +19281,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; NGS library wrapper"
     },
     {
       "name": "depmap",
@@ -19293,8 +19293,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; cancer dependency library wrapper"
     },
     {
       "name": "dhdna-profiler",
@@ -19305,8 +19305,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; truncated scoring rubric"
     },
     {
       "name": "diffdock",
@@ -19317,8 +19317,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; molecular docking library wrapper"
     },
     {
       "name": "dnanexus-integration",
@@ -19329,8 +19329,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; vendor genomics platform integration"
     },
     {
       "name": "esm",
@@ -19341,8 +19341,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; protein generation SDK wrapper"
     },
     {
       "name": "etetoolkit",
@@ -19353,8 +19353,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "experimental-design",
@@ -19377,8 +19377,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; library/CLI wrapper"
     },
     {
       "name": "fictiv",
@@ -19389,8 +19389,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; vendor browser workflow"
     },
     {
       "name": "flowio",
@@ -19401,8 +19401,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment; FCS library wrapper"
     },
     {
       "name": "flowkit",
@@ -19413,8 +19413,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment or library/vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "fluidsim",
@@ -19425,8 +19425,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment or library/vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "folklore-variant-evidence",
@@ -19437,8 +19437,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "clinical genetics lookup; not an Agentpedia education job"
     },
     {
       "name": "generate-image",
@@ -19449,8 +19449,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor image generation; description collapsed to repo marketing copy"
     },
     {
       "name": "geniml",
@@ -19461,8 +19461,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment or library/vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "genomic-coordinates",
@@ -19473,8 +19473,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment or library/vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "genomic-intelligence",
@@ -19485,8 +19485,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "description collapsed to repo marketing copy; library wrapper"
     },
     {
       "name": "geopandas",
@@ -19497,8 +19497,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "get-available-resources",
@@ -19509,8 +19509,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 92: warn smell.description.no-when: description does not say when the skill should be used"
     },
     {
       "name": "gget",
@@ -19521,8 +19521,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "bioinformatics CLI wrapper including sequence download"
     },
     {
       "name": "ginkgo-cloud-lab",
@@ -19533,8 +19533,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor cloud-lab ordering workflow"
     },
     {
       "name": "glycoengineering",
@@ -19545,8 +19545,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "protein engineering library wrapper"
     },
     {
       "name": "grammar-check",
@@ -19581,8 +19581,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment or library/vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "histolab",
@@ -19593,8 +19593,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "auto-adapted fragment or library/vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "hypogenic",
@@ -19605,8 +19605,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "HypoGeniC package wrapper"
     },
     {
       "name": "hypothesis-generation",
@@ -19617,8 +19617,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/hypothesis-generation"
     },
     {
       "name": "ideal-customer-profile",
@@ -19665,8 +19665,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: scripts/check_version.py"
     },
     {
       "name": "impeccable",
@@ -19713,8 +19713,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor image generation via OpenRouter"
     },
     {
       "name": "intended-vs-implemented",
@@ -19725,8 +19725,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "moved stub that only points at another plugin install"
     },
     {
       "name": "iso-standards-readiness",
@@ -19737,8 +19737,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/security-compliance/iso-standards-readiness"
     },
     {
       "name": "job-stories",
@@ -19761,8 +19761,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CAD library wrapper"
     },
     {
       "name": "labarchive-integration",
@@ -19773,8 +19773,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor ELN API integration"
     },
     {
       "name": "lamindb",
@@ -19785,8 +19785,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "LaminDB library wrapper"
     },
     {
       "name": "latchbio-integration",
@@ -19797,8 +19797,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor Latch workflow integration"
     },
     {
       "name": "lean-canvas",
@@ -19821,8 +19821,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "PDF/OCR library wrapper"
     },
     {
       "name": "live-polls",
@@ -19857,8 +19857,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CRISPR screen library wrapper"
     },
     {
       "name": "marine-carbonate-chemistry",
@@ -19869,8 +19869,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: scripts/solve_carbonate.py"
     },
     {
       "name": "markdown-mermaid-writing",
@@ -19881,8 +19881,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/docs-writing/markdown-mermaid-writing"
     },
     {
       "name": "market-research-reports",
@@ -19893,8 +19893,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/market-research-reports"
     },
     {
       "name": "market-segments",
@@ -19929,8 +19929,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "matlab",
@@ -19941,8 +19941,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "MATLAB/Octave library wrapper"
     },
     {
       "name": "medchem",
@@ -19953,8 +19953,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "medicinal chemistry library wrapper"
     },
     {
       "name": "metrics-dashboard",
@@ -19977,8 +19977,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor compute wrapper; description collapsed to repo marketing copy"
     },
     {
       "name": "molfeat",
@@ -19989,8 +19989,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "molecular featurization library wrapper"
     },
     {
       "name": "monetization-strategy",
@@ -20013,8 +20013,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "biomedical knowledge-graph API wrapper"
     },
     {
       "name": "networkx",
@@ -20025,8 +20025,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "neurokit2",
@@ -20037,8 +20037,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "neuropixels-analysis",
@@ -20049,8 +20049,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "nmrglue",
@@ -20061,8 +20061,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: assets/processing.json"
     },
     {
       "name": "nwb-conversion",
@@ -20073,8 +20073,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: assets/session-template.json"
     },
     {
       "name": "omero-integration",
@@ -20085,8 +20085,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "onekgpd",
@@ -20097,8 +20097,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "ontology-term-resolution",
@@ -20109,8 +20109,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "openpiv",
@@ -20121,8 +20121,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "opentrons-integration",
@@ -20133,8 +20133,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "opportunity-solution-tree",
@@ -20157,8 +20157,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "pacsomatic",
@@ -20169,8 +20169,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "paperclip",
@@ -20181,8 +20181,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, vendor, or genomics wrapper; not one Agentpedia job"
     },
     {
       "name": "paperzilla",
@@ -20193,8 +20193,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor Paperzilla CLI wrapper"
     },
     {
       "name": "parallel-web",
@@ -20205,8 +20205,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "description collapsed to repo marketing copy"
     },
     {
       "name": "pathml",
@@ -20217,8 +20217,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "computational pathology library wrapper"
     },
     {
       "name": "pathogen-variant-surveillance",
@@ -20229,8 +20229,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "pathogen genomic surveillance lookup"
     },
     {
       "name": "pathway-enrichment",
@@ -20241,8 +20241,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "gene-set enrichment library workflow"
     },
     {
       "name": "peer-review",
@@ -20265,8 +20265,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "quantum circuit library wrapper"
     },
     {
       "name": "pestle-analysis",
@@ -20289,8 +20289,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "sequence-alignment library wrapper"
     },
     {
       "name": "pi-agent",
@@ -20301,8 +20301,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor coding-harness install and operate guide"
     },
     {
       "name": "pkpd-modeling",
@@ -20313,8 +20313,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "pharmacokinetic modeling; clinical-adjacent"
     },
     {
       "name": "polars",
@@ -20325,8 +20325,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "DataFrame library wrapper"
     },
     {
       "name": "polars-bio",
@@ -20337,8 +20337,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "porters-five-forces",
@@ -20397,8 +20397,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "biomedical knowledge-graph query wrapper"
     },
     {
       "name": "primer-design",
@@ -20409,8 +20409,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "PCR primer design workflow"
     },
     {
       "name": "prioritization-frameworks",
@@ -20493,8 +20493,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pufferlib",
@@ -20505,8 +20505,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pybamm",
@@ -20517,8 +20517,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pycalphad",
@@ -20529,8 +20529,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: assets/equilibrium.json"
     },
     {
       "name": "pydeseq2",
@@ -20541,8 +20541,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pydicom",
@@ -20553,8 +20553,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 25: error link.relative.missing: relative path does not exist: scripts/extract_metadata.py; error link.relative.missing: relative path does not exist: scripts/dicom_inventory.py; error link.relative.missing: relative path does not exist: scripts/pixel_frame_planner.py"
     },
     {
       "name": "pyhealth",
@@ -20565,8 +20565,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pylabrobot",
@@ -20577,8 +20577,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pymatgen",
@@ -20589,8 +20589,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "pymc",
@@ -20601,8 +20601,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pymoo",
@@ -20613,8 +20613,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pyopenms",
@@ -20625,8 +20625,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pysam",
@@ -20637,8 +20637,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pytdc",
@@ -20649,8 +20649,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "pytorch-lightning",
@@ -20661,8 +20661,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library, clinical, or vendor wrapper; not one Agentpedia job"
     },
     {
       "name": "qiime2-amplicon",
@@ -20673,8 +20673,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "QIIME 2 library wrapper"
     },
     {
       "name": "qiskit",
@@ -20685,8 +20685,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Qiskit library wrapper"
     },
     {
       "name": "qutip",
@@ -20697,8 +20697,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "QuTiP library wrapper"
     },
     {
       "name": "rdkit",
@@ -20709,8 +20709,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "RDKit library wrapper"
     },
     {
       "name": "relion",
@@ -20721,8 +20721,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "RELION library wrapper"
     },
     {
       "name": "relsa-severity-assessment",
@@ -20733,8 +20733,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "animal-study severity scoring workflow"
     },
     {
       "name": "research-grants",
@@ -20745,8 +20745,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/research-grants"
     },
     {
       "name": "research-lookup",
@@ -20757,8 +20757,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "description collapsed to repo marketing copy"
     },
     {
       "name": "retro",
@@ -20781,8 +20781,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "description collapsed to repo marketing copy"
     },
     {
       "name": "scanpy",
@@ -20793,8 +20793,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Scanpy library wrapper"
     },
     {
       "name": "scholar-evaluation",
@@ -20805,8 +20805,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/scholar-evaluation"
     },
     {
       "name": "scientific-brainstorming",
@@ -20817,8 +20817,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/scientific-brainstorming"
     },
     {
       "name": "scientific-critical-thinking",
@@ -20829,8 +20829,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/scientific-critical-thinking"
     },
     {
       "name": "scientific-schematics",
@@ -20841,8 +20841,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "description collapsed to repo marketing copy; vendor figure generation"
     },
     {
       "name": "scientific-slides",
@@ -20853,8 +20853,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/scientific-slides"
     },
     {
       "name": "scientific-visualization",
@@ -20865,8 +20865,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/scientific-visualization"
     },
     {
       "name": "scientific-writing",
@@ -20889,8 +20889,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 98: info smell.description.not-third-person: description is not written in third person"
     },
     {
       "name": "scikit-learn",
@@ -20901,8 +20901,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "scikit-learn library wrapper"
     },
     {
       "name": "scikit-survival",
@@ -20913,8 +20913,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "scikit-survival library wrapper"
     },
     {
       "name": "scvelo",
@@ -20925,8 +20925,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "scVelo library wrapper"
     },
     {
       "name": "scvi-tools",
@@ -20937,8 +20937,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "scvi-tools library wrapper"
     },
     {
       "name": "seaborn",
