@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e35db9fc5deb7462e7f2f963ece2f0e7288c088a81a09e43e4a74053d274a789",
+  "id": "skill-research-grants",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "research-grants"
+  },
+  "tier": "listed"
+}

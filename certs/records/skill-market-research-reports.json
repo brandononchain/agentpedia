@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1b75499a63f9dfc907cc909e01b02247da65b943fb26f1a76660dbd942c65dec",
+  "id": "skill-market-research-reports",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "market-research-reports"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1c70fea118c10f6b0dad6acb85b48c6d3a412fb9a1c20c9c557d48c2f679b9ea",
+  "id": "skill-markdown-mermaid-writing",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "markdown-mermaid-writing"
+  },
+  "tier": "listed"
+}

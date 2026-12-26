@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:8e0e461dc528ff297ac0dc8273fbdeb354ec57977dfa645cabba5a56293d9066",
+  "id": "skill-scientific-critical-thinking",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "scientific-critical-thinking"
+  },
+  "tier": "listed"
+}

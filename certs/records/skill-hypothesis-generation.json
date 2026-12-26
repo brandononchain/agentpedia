@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:51faac1f518b518208e9060a48588a72ee1fcef92b9f82b1ada15dbfc2036518",
+  "id": "skill-hypothesis-generation",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "hypothesis-generation"
+  },
+  "tier": "listed"
+}

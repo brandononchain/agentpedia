@@ -525,3 +525,23 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/frontend-ui-engineering/SKILL.md
 - reg-gap-analysis, Copyright Anthropic, Apache-2.0
   Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/privacy-legal/skills/reg-gap-analysis/SKILL.md
+- hypothesis-generation, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/hypothesis-generation/SKILL.md
+- iso-standards-readiness, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/iso-standards-readiness/SKILL.md
+- markdown-mermaid-writing, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/markdown-mermaid-writing/SKILL.md
+- market-research-reports, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/market-research-reports/SKILL.md
+- research-grants, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/research-grants/SKILL.md
+- scholar-evaluation, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scholar-evaluation/SKILL.md
+- scientific-brainstorming, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-brainstorming/SKILL.md
+- scientific-critical-thinking, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-critical-thinking/SKILL.md
+- scientific-slides, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-slides/SKILL.md
+- scientific-visualization, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-visualization/SKILL.md

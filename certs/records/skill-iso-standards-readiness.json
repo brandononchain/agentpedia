@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:736360a9d821ccf913db098cbd008d35bf4e5fb707b4a1bc3b931fc9c6002c9c",
+  "id": "skill-iso-standards-readiness",
+  "issuedAt": "2026-12-25",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "cd3ea9e51c7a1c95c637676bf2649e07ce4d8ede",
+  "subject": {
+    "kind": "skill",
+    "name": "iso-standards-readiness"
+  },
+  "tier": "listed"
+}
