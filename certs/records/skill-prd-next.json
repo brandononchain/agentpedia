@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:a864ce7217638c3c33299854d01015a772961651f34ebdea91edb397ef0e5c1d",
+  "id": "skill-prd-next",
+  "issuedAt": "2026-12-28",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e64a942942bf59b4e981c70d6e81ec63f7cbc235",
+  "subject": {
+    "kind": "skill",
+    "name": "prd-next"
+  },
+  "tier": "listed"
+}

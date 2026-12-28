@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:1eeb7a316a3dfd1fc427271416747fa07291701b25569fc264264e2e7ad807c4",
+  "id": "skill-news-reaction-failure-analyzer",
+  "issuedAt": "2026-12-28",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e64a942942bf59b4e981c70d6e81ec63f7cbc235",
+  "subject": {
+    "kind": "skill",
+    "name": "news-reaction-failure-analyzer"
+  },
+  "tier": "listed"
+}

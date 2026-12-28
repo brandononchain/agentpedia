@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:93ddd3084480b5a2ed3e33db0740517e6ae29acc974da926bc8eb27665cb1599",
+  "id": "skill-requesting-code-review",
+  "issuedAt": "2026-12-28",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e64a942942bf59b4e981c70d6e81ec63f7cbc235",
+  "subject": {
+    "kind": "skill",
+    "name": "requesting-code-review"
+  },
+  "tier": "listed"
+}
