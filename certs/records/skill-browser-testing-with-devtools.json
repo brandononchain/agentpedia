@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:0f9eb3dde804edf33d8b351fc396078a3de79a2d9f33ffde206485944fd48e2d",
+  "id": "skill-browser-testing-with-devtools",
+  "issuedAt": "2026-12-29",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ad350bdc953cda128e12ef1e8427837a62b352bd",
+  "subject": {
+    "kind": "skill",
+    "name": "browser-testing-with-devtools"
+  },
+  "tier": "listed"
+}

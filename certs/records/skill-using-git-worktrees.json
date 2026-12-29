@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:e9fb685f2d2388815c62c6488002664a382272f8fd53d9a0c39c4c8aabe38605",
+  "id": "skill-using-git-worktrees",
+  "issuedAt": "2026-12-29",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ad350bdc953cda128e12ef1e8427837a62b352bd",
+  "subject": {
+    "kind": "skill",
+    "name": "using-git-worktrees"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:99e603414786d763e5edf50edc42515b76b7890a0e1e5c6debea25ace2206a7b",
+  "id": "skill-finishing-a-development-branch",
+  "issuedAt": "2026-12-29",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ad350bdc953cda128e12ef1e8427837a62b352bd",
+  "subject": {
+    "kind": "skill",
+    "name": "finishing-a-development-branch"
+  },
+  "tier": "listed"
+}
