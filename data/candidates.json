@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3447,
-    "imported": 253,
-    "rejected": 192,
+    "queued": 3425,
+    "imported": 261,
+    "rejected": 206,
     "discovered": 6693
   },
   "candidates": [
@@ -189,8 +189,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/browser-testing-with-devtools"
     },
     {
       "name": "ci-cd-and-automation",
@@ -309,8 +309,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/finishing-a-development-branch"
     },
     {
       "name": "frontend-ui-engineering",
@@ -561,8 +561,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/using-git-worktrees"
     },
     {
       "name": "writing-plans",
@@ -15765,8 +15765,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/schema"
     },
     {
       "name": "scout-issue",
@@ -17697,8 +17697,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/web-research/competitor-profiling"
     },
     {
       "name": "competitors",
@@ -17865,8 +17865,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/launch"
     },
     {
       "name": "lead-magnets",
@@ -20949,8 +20949,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for the seaborn plotting package; not an Agentpedia education skill"
     },
     {
       "name": "sentiment-analysis",
@@ -20973,8 +20973,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for the SHAP explainability package; not an Agentpedia education skill"
     },
     {
       "name": "shipping-artifacts",
@@ -20985,8 +20985,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "moved stub that only points at another plugin and how to install it"
     },
     {
       "name": "simpy",
@@ -20997,8 +20997,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for the SimPy simulation package; not an Agentpedia education skill"
     },
     {
       "name": "sprint-plan",
@@ -21021,8 +21021,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 25: error link.relative.missing: relative path does not exist: references/algorithms.md; error link.relative.missing: relative path does not exist: scripts/custom_env_template.py; error link.relative.missing: relative path does not exist: scripts/train_rl_agent.py"
     },
     {
       "name": "stakeholder-map",
@@ -21057,8 +21057,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: references/test_selection_guide.md"
     },
     {
       "name": "statistical-power",
@@ -21069,8 +21069,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 40: warn smell.description.no-when: description does not say when the skill should be used; info smell.description.not-third-person: description is not written in third person; error link.relative.missing: relative path does not exist: scripts/power.py; error link.relative.missing: relative path does not exist: scripts/simulate_power.py"
     },
     {
       "name": "statsmodels",
@@ -21081,8 +21081,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for the statsmodels package; not an Agentpedia education skill"
     },
     {
       "name": "survey-design",
@@ -21117,8 +21117,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for the SymPy package; not an Agentpedia education skill"
     },
     {
       "name": "tellurium",
@@ -21129,8 +21129,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for Tellurium/SBML simulation; not an Agentpedia education skill"
     },
     {
       "name": "test-scenarios",
@@ -21153,8 +21153,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for TileDB-VCF; not an Agentpedia education skill"
     },
     {
       "name": "timesfm-forecasting",
@@ -21165,8 +21165,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: scripts/check_system.py"
     },
     {
       "name": "torch-geometric",
@@ -21177,8 +21177,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for PyTorch Geometric; not an Agentpedia education skill"
     },
     {
       "name": "torchdrug",
@@ -21189,8 +21189,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for TorchDrug; not an Agentpedia education skill"
     },
     {
       "name": "transformers",
@@ -21213,8 +21213,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/clinical-notes/treatment-plans"
     },
     {
       "name": "triage",
@@ -27057,8 +27057,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 139.5,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/options-payoff"
     },
     {
       "name": "redshift-guide",

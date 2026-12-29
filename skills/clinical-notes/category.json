@@ -1,0 +1,22 @@
+{
+  "label": "Clinical Notes",
+  "blurb": "Structured health summaries and care-plan drafts that never diagnose or prescribe.",
+  "number": 31,
+  "subshelves": [
+    {
+      "slug": "summaries",
+      "label": "Summaries",
+      "description": "A chronological summary from supplied records."
+    },
+    {
+      "slug": "care-plans",
+      "label": "Care Plans",
+      "description": "A draft plan the clinician still owns."
+    },
+    {
+      "slug": "forms",
+      "label": "Forms",
+      "description": "Filled forms from facts the user already stated."
+    }
+  ]
+}

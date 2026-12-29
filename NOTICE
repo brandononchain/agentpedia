@@ -545,3 +545,19 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-slides/SKILL.md
 - scientific-visualization, Copyright (c) 2025 K-Dense Inc., MIT
   Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-visualization/SKILL.md
+- using-git-worktrees, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md
+- finishing-a-development-branch, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch/SKILL.md
+- browser-testing-with-devtools, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/browser-testing-with-devtools/SKILL.md
+- schema, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/schema/SKILL.md
+- launch, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/launch/SKILL.md
+- competitor-profiling, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/competitor-profiling/SKILL.md
+- options-payoff, Copyright (c) 2025 Alex Yang, MIT
+  Source: https://github.com/himself65/finance-skills/blob/f318f0d19a953b8633db383c7002b359efce02a0/plugins/market-analysis/skills/options-payoff/SKILL.md
+- treatment-plans, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/treatment-plans/SKILL.md
