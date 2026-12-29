@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:9bb40e6ea375fee6ad216704276d9d416be2b87eaa00061650b52ead569824c9",
+  "id": "skill-product-marketing",
+  "issuedAt": "2026-12-28",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "e64a942942bf59b4e981c70d6e81ec63f7cbc235",
+  "subject": {
+    "kind": "skill",
+    "name": "product-marketing"
+  },
+  "tier": "listed"
+}

@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3447,
-    "imported": 253,
-    "rejected": 192,
+    "queued": 3404,
+    "imported": 261,
+    "rejected": 227,
     "discovered": 6693
   },
   "candidates": [
@@ -429,8 +429,8 @@
       "licenseState": "compatible",
       "shelf": "design-frontend",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/design-frontend/performance-optimization"
     },
     {
       "name": "planning-and-task-breakdown",
@@ -465,8 +465,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/requesting-code-review"
     },
     {
       "name": "security-and-hardening",
@@ -6441,8 +6441,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 157.03,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/crypto-onchain/solidity-security"
     },
     {
       "name": "uv-package-manager",
@@ -14853,8 +14853,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/product-marketing"
     },
     {
       "name": "programmatic-seo",
@@ -14889,8 +14889,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: references/signal-plays.md"
     },
     {
       "name": "protobuf-grpc-api-review",
@@ -20949,8 +20949,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: seaborn library wrapper auto-adapted onto Education; steps are plotting fragments, not a lesson"
     },
     {
       "name": "sentiment-analysis",
@@ -20973,8 +20973,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: SHAP library wrapper auto-adapted onto Education; steps are explainer fragments, not a lesson"
     },
     {
       "name": "shipping-artifacts",
@@ -20985,8 +20985,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: moved stub; the copy only says where the skill went and how to install it"
     },
     {
       "name": "simpy",
@@ -20997,8 +20997,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: SimPy library wrapper auto-adapted onto Education; steps are simulation API fragments"
     },
     {
       "name": "sprint-plan",
@@ -21021,8 +21021,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 25: error link.relative.missing: relative path does not exist: references/algorithms.md; error link.relative.missing: relative path does not exist: scripts/custom_env_template.py; error link.relative.missing: relative path does not exist: scripts/train_rl_agent.py"
     },
     {
       "name": "stakeholder-map",
@@ -21057,8 +21057,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: references/test_selection_guide.md"
     },
     {
       "name": "statistical-power",
@@ -21069,8 +21069,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 40: warn smell.description.no-when: description does not say when the skill should be used; info smell.description.not-third-person: description is not written in third person; error link.relative.missing: relative path does not exist: scripts/power.py; error link.relative.missing: relative path does not exist: scripts/simulate_power.py"
     },
     {
       "name": "statsmodels",
@@ -21081,8 +21081,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: statsmodels library wrapper auto-adapted onto Education; steps are model-fitting fragments"
     },
     {
       "name": "survey-design",
@@ -21117,8 +21117,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: SymPy library wrapper auto-adapted onto Education; steps are reference-file fragments"
     },
     {
       "name": "tellurium",
@@ -21129,8 +21129,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: Tellurium library wrapper auto-adapted onto Education; steps are SBML workflow fragments"
     },
     {
       "name": "test-scenarios",
@@ -21153,8 +21153,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: TileDB-VCF library wrapper auto-adapted onto Education; steps are ingest/query fragments"
     },
     {
       "name": "timesfm-forecasting",
@@ -21165,8 +21165,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: scripts/check_system.py"
     },
     {
       "name": "torch-geometric",
@@ -21177,8 +21177,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: PyTorch Geometric library wrapper auto-adapted onto Education; steps are dataset fragments"
     },
     {
       "name": "torchdrug",
@@ -21189,8 +21189,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: TorchDrug library wrapper auto-adapted onto Education; steps are training-loop fragments"
     },
     {
       "name": "transformers",
@@ -21201,8 +21201,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper; Hugging Face Transformers, not one Agentpedia job"
     },
     {
       "name": "treatment-plans",
@@ -21213,8 +21213,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "clinical treatment-plan skill; not an Education lesson and not diagnostic advice"
     },
     {
       "name": "triage",
@@ -21237,8 +21237,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper; UMAP, not one Agentpedia job"
     },
     {
       "name": "uncertainty-and-units",
@@ -21249,8 +21249,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/education/uncertainty-and-units"
     },
     {
       "name": "user-personas",
@@ -21297,8 +21297,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor/API wrapper; US fiscal data fetch, not one Agentpedia job"
     },
     {
       "name": "vaex",
@@ -21309,8 +21309,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper; Vaex, not one Agentpedia job"
     },
     {
       "name": "value-proposition",
@@ -21333,8 +21333,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "bioinformatics wrapper; not one Agentpedia job"
     },
     {
       "name": "what-if-oracle",
@@ -21345,8 +21345,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skill frontmatter is CC BY-NC-SA 4.0; not on the allow list"
     },
     {
       "name": "wwas",
@@ -21369,8 +21369,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 146.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper; Zarr, not one Agentpedia job"
     },
     {
       "name": "eas-app-stores",
@@ -24381,8 +24381,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 142.06,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/news-reaction-failure-analyzer"
     },
     {
       "name": "changelog-generator",
@@ -27933,8 +27933,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 138.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library/CLI wrapper; autoskill, not one Agentpedia job"
     },
     {
       "name": "autoskill",
@@ -27945,8 +27945,8 @@
       "licenseState": "compatible",
       "shelf": "education",
       "score": 138.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library/CLI wrapper; autoskill, not one Agentpedia job"
     },
     {
       "name": "caveman-evidence-review",
@@ -27981,8 +27981,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 138.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/prd-alirezarezvani"
     },
     {
       "name": "triage",
@@ -41625,8 +41625,8 @@
       "licenseState": "compatible",
       "shelf": "people",
       "score": 121.3,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: K2F format wrapper; install ping and vendor layout engine, and the catalog already lists resume skills"
     },
     {
       "name": "frontend-session-rca",
@@ -42345,8 +42345,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.35,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/prd-next"
     },
     {
       "name": "prd-create",
@@ -42357,8 +42357,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.34,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: slash-command PRD kit that files issues, commits, and sends work to uzi; not one catalog job"
     },
     {
       "name": "invoice-generator",
@@ -42381,8 +42381,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: PRD close workflow tied to git branches and issue trackers; not one catalog job"
     },
     {
       "name": "prd-done",
@@ -42393,8 +42393,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: implementation workflow that pushes, opens a PR, and merges; not one catalog job"
     },
     {
       "name": "prd-full",
@@ -42405,8 +42405,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: multi-command implementation loop; description collapsed to repo marketing copy"
     },
     {
       "name": "prd-start",
@@ -42417,8 +42417,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: implementation kickoff that creates a branch; description collapsed to repo marketing copy"
     },
     {
       "name": "prd-update-decisions",
@@ -42429,8 +42429,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "dropped: auto-adapted fragment of a PRD kit already covered by existing product specs"
     },
     {
       "name": "prd-update-progress",
@@ -42441,8 +42441,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "PRD kit progress updater; not one catalog job"
     },
     {
       "name": "prd-worktree",
@@ -42453,8 +42453,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "PRD kit worktree helper; not one catalog job"
     },
     {
       "name": "prds-get",
@@ -42465,8 +42465,8 @@
       "licenseState": "compatible",
       "shelf": "product",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "PRD kit listing helper; not one catalog job"
     },
     {
       "name": "cargo-content",
