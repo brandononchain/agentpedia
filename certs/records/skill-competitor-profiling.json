@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:8456bd74e0e12c1552325cc0f296c9a43c9c1407fc2bed0d5276bc91f339c669",
+  "id": "skill-competitor-profiling",
+  "issuedAt": "2026-12-29",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ad350bdc953cda128e12ef1e8427837a62b352bd",
+  "subject": {
+    "kind": "skill",
+    "name": "competitor-profiling"
+  },
+  "tier": "listed"
+}

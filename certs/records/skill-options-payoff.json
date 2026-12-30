@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:52364a3e9a7acf2d73352ed4293cfd47e2b8f0a1d5929bd35025a7fd80a203b9",
+  "id": "skill-options-payoff",
+  "issuedAt": "2026-12-29",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ad350bdc953cda128e12ef1e8427837a62b352bd",
+  "subject": {
+    "kind": "skill",
+    "name": "options-payoff"
+  },
+  "tier": "listed"
+}

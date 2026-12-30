@@ -6,8 +6,8 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3384,
-    "imported": 269,
+    "queued": 3377,
+    "imported": 276,
     "rejected": 239,
     "discovered": 6693
   },
@@ -189,8 +189,8 @@
       "licenseState": "compatible",
       "shelf": "agent-ops",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/browser-testing-with-devtools"
     },
     {
       "name": "ci-cd-and-automation",
@@ -309,8 +309,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/finishing-a-development-branch"
     },
     {
       "name": "frontend-ui-engineering",
@@ -561,8 +561,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/using-git-worktrees"
     },
     {
       "name": "writing-plans",
@@ -15765,8 +15765,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/schema"
     },
     {
       "name": "scout-issue",
@@ -17697,8 +17697,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/web-research/competitor-profiling"
     },
     {
       "name": "competitors",
@@ -17865,8 +17865,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/launch"
     },
     {
       "name": "lead-magnets",
@@ -21214,7 +21214,7 @@
       "shelf": "education",
       "score": 146.0,
       "status": "rejected",
-      "reason": "clinical treatment-plan skill; not an Education lesson and not diagnostic advice"
+      "reason": "clinical treatment-plan skill; Agentpedia never lists clinical or diagnostic skills"
     },
     {
       "name": "triage",
@@ -27057,8 +27057,8 @@
       "licenseState": "compatible",
       "shelf": "trading",
       "score": 139.5,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/options-payoff"
     },
     {
       "name": "redshift-guide",

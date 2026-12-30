@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bf4b38878e3cc0469eb67c63754ffd4782452e1a5c164b21313ea96bf96e1659",
+  "id": "skill-schema",
+  "issuedAt": "2026-12-29",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "ad350bdc953cda128e12ef1e8427837a62b352bd",
+  "subject": {
+    "kind": "skill",
+    "name": "schema"
+  },
+  "tier": "listed"
+}
