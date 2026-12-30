@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3404,
-    "imported": 261,
-    "rejected": 227,
+    "queued": 3384,
+    "imported": 269,
+    "rejected": 239,
     "discovered": 6693
   },
   "candidates": [
@@ -4617,8 +4617,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 166.71,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/product/user-research"
     },
     {
       "name": "ux-copy",
@@ -5793,8 +5793,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 160.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/web-research/last30days"
     },
     {
       "name": "tailwind-design-system",
@@ -6885,8 +6885,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 156.21,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "implements staking, AMM, and flash-loan contracts; not a read-only crypto skill"
     },
     {
       "name": "team-composition-analysis",
@@ -7845,8 +7845,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 153.86,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "requires a TRES connector and ERP sync writes; crypto shelf is read-only"
     },
     {
       "name": "tres-report-create",
@@ -7917,8 +7917,8 @@
       "licenseState": "compatible",
       "shelf": "media-content",
       "score": 153.51,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/media-content/pptx-slide-specification"
     },
     {
       "name": "pptx-deck-context",
@@ -7977,8 +7977,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 153.03,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/web-research/paper-lookup"
     },
     {
       "name": "markitdown",
@@ -8013,8 +8013,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 152.76,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "library wrapper for the PyZotero API"
     },
     {
       "name": "baoyu-post-to-wechat",
@@ -8121,8 +8121,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 152.41,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor Exa search wrapper; catalog bars vendor telemetry and phone-home"
     },
     {
       "name": "baoyu-post-to-x",
@@ -16089,8 +16089,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/site-architecture"
     },
     {
       "name": "skill-distribution-audit",
@@ -16149,8 +16149,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/sms"
     },
     {
       "name": "snowflake-semanticview",
@@ -17577,8 +17577,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/ad-creative"
     },
     {
       "name": "ads",
@@ -17625,8 +17625,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 151.59,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/marketing/aso"
     },
     {
       "name": "attribution",
@@ -24417,8 +24417,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.99,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "reverse-engineering and exploit-prep techniques for compiled targets"
     },
     {
       "name": "ctf-web",
@@ -24429,8 +24429,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.88,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "web exploitation techniques including injection, auth bypass, and SSRF"
     },
     {
       "name": "argent-android-emulator-setup",
@@ -24609,8 +24609,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.82,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CTF exploitation or malware skill; not listed"
     },
     {
       "name": "aws-serverless",
@@ -24693,8 +24693,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.77,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CTF exploitation or malware skill; not listed"
     },
     {
       "name": "ctf-forensics",
@@ -24705,8 +24705,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.74,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CTF exploitation or malware skill; not listed"
     },
     {
       "name": "ctf-misc",
@@ -24717,8 +24717,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CTF exploitation or malware skill; not listed"
     },
     {
       "name": "aws-containers",
@@ -24753,8 +24753,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.65,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CTF exploitation or malware skill; not listed"
     },
     {
       "name": "kubernetes-operator",
@@ -24861,8 +24861,8 @@
       "licenseState": "compatible",
       "shelf": "web-research",
       "score": 141.45,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "CTF exploitation or malware skill; not listed"
     },
     {
       "name": "amazon-bedrock",

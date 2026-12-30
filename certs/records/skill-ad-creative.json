@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:cd1e545c20605d494b077f56d9b1dc50cc03f91da9b5fd439b30c50463dcb1a2",
+  "id": "skill-ad-creative",
+  "issuedAt": "2026-12-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8d3333038a6a8ee423f8c7d5b0fa9793f7f1e069",
+  "subject": {
+    "kind": "skill",
+    "name": "ad-creative"
+  },
+  "tier": "listed"
+}

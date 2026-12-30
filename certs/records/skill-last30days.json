@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:bbbc9599ab75734a0df57919aa701d9bdf54687b4c3ffe5cf8fc19d41e6f2182",
+  "id": "skill-last30days",
+  "issuedAt": "2026-12-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8d3333038a6a8ee423f8c7d5b0fa9793f7f1e069",
+  "subject": {
+    "kind": "skill",
+    "name": "last30days"
+  },
+  "tier": "listed"
+}

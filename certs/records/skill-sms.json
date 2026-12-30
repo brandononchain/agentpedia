@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:32d929b4d668f6410a0ec4ba02cb4f5038dc7bcb155ca0db479eff6f70fd1bc2",
+  "id": "skill-sms",
+  "issuedAt": "2026-12-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8d3333038a6a8ee423f8c7d5b0fa9793f7f1e069",
+  "subject": {
+    "kind": "skill",
+    "name": "sms"
+  },
+  "tier": "listed"
+}
