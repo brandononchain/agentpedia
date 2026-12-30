@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:35246678c683a9a21bf87228cef8cf9f828de2c31818b12c437b278246f15157",
+  "id": "skill-site-architecture",
+  "issuedAt": "2026-12-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8d3333038a6a8ee423f8c7d5b0fa9793f7f1e069",
+  "subject": {
+    "kind": "skill",
+    "name": "site-architecture"
+  },
+  "tier": "listed"
+}

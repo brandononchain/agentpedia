@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:73806be408bf333fabd19b5945799c38d8650b2d771e7a2b68a02f4c040c9215",
+  "id": "skill-paper-lookup",
+  "issuedAt": "2026-12-30",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "8d3333038a6a8ee423f8c7d5b0fa9793f7f1e069",
+  "subject": {
+    "kind": "skill",
+    "name": "paper-lookup"
+  },
+  "tier": "listed"
+}
