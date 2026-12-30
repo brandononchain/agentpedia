@@ -545,6 +545,38 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-slides/SKILL.md
 - scientific-visualization, Copyright (c) 2025 K-Dense Inc., MIT
   Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/e4e38c16181e688f379e7fbe287a9fae882b447d/skills/scientific-visualization/SKILL.md
+- uncertainty-and-units, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/uncertainty-and-units/SKILL.md
+- prd-alirezarezvani, Copyright (c) 2025 Alireza Rezvani, MIT
+  Source: https://github.com/alirezarezvani/claude-skills/blob/40b19f35dbeb989f87fae219f700cbc7af635a61/.gemini/skills/prd/SKILL.md
+- prd-next, Copyright (c) 2026 Vlad Mocanu, MIT
+  Source: https://github.com/vtmocanu/skills/blob/dd19c8cb7822ce07ef823f010e2fed7a9c10c20e/skills/agent-kit/prd/prd-next/SKILL.md
+- product-marketing, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/skills/product-marketing/SKILL.md
+- requesting-code-review, Copyright (c) 2025 Jesse Vincent, MIT
+  Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/requesting-code-review/SKILL.md
+- solidity-security, Copyright (c) 2024 Seth Hobson, MIT
+  Source: https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/blockchain-web3/skills/solidity-security/SKILL.md
+- news-reaction-failure-analyzer, Copyright (c) 2026 TraderMonty, MIT
+  Source: https://github.com/tradermonty/claude-trading-skills/blob/5be313d89708209b6e9e6530bec7ac6f834e5721/skills/news-reaction-failure-analyzer/SKILL.md
+- performance-optimization, Copyright (c) 2025 Addy Osmani, MIT
+  Source: https://github.com/addyosmani/agent-skills/blob/702dac3bb2282d8c88c003acb15070e21331cd08/skills/performance-optimization/SKILL.md
+- last30days, Copyright (c) 2026 Matt Van Horn, MIT
+  Source: https://github.com/mvanhorn/last30days-skill/blob/7b47ad6499e0cc16816fcf7e4967891b879a5e3c/skills/last30days/SKILL.md
+- paper-lookup, Copyright (c) 2025 K-Dense Inc., MIT
+  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/paper-lookup/SKILL.md
+- user-research, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/design/skills/user-research/SKILL.md
+- site-architecture, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/site-architecture/SKILL.md
+- ad-creative, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/ad-creative/SKILL.md
+- aso, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/aso/SKILL.md
+- pptx-slide-specification, Copyright (c) 2024 Seth Hobson, MIT
+  Source: https://github.com/wshobson/agents/blob/6bd882757248cbe78282d8625b61fec169bf3045/plugins/pptx-deck-creation/skills/pptx-slide-specification/SKILL.md
+- sms, Copyright (c) 2025 Corey Haines, MIT
+  Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/sms/SKILL.md
 - using-git-worktrees, Copyright (c) 2025 Jesse Vincent, MIT
   Source: https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-git-worktrees/SKILL.md
 - finishing-a-development-branch, Copyright (c) 2025 Jesse Vincent, MIT
@@ -559,5 +591,3 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/competitor-profiling/SKILL.md
 - options-payoff, Copyright (c) 2025 Alex Yang, MIT
   Source: https://github.com/himself65/finance-skills/blob/f318f0d19a953b8633db383c7002b359efce02a0/plugins/market-analysis/skills/options-payoff/SKILL.md
-- treatment-plans, Copyright (c) 2025 K-Dense Inc., MIT
-  Source: https://github.com/K-Dense-AI/scientific-agent-skills/blob/cf1d86a151032053f89089b79f24642240b754cb/skills/treatment-plans/SKILL.md
