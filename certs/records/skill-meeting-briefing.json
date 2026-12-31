@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:2c3d1dd9d474482fdd66e79b6662c4c96e327a2f8f616686f771371613f7e417",
+  "id": "skill-meeting-briefing",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "meeting-briefing"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b704aa0933aa88898b57b17764011ca3538008776c9d395bffbf22b5ed90f62d",
+  "id": "skill-claude-automation-recommender",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "claude-automation-recommender"
+  },
+  "tier": "listed"
+}
