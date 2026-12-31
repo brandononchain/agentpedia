@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3377,
-    "imported": 276,
-    "rejected": 239,
+    "queued": 3251,
+    "imported": 284,
+    "rejected": 357,
     "discovered": 6693
   },
   "candidates": [
@@ -345,8 +345,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 182.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "idea-refine",
@@ -597,8 +597,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 181.58,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "constraint-driven-development",
@@ -645,8 +645,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.96,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "excalidraw-diagram-generator",
@@ -669,8 +669,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.64,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-workflow-meeting-prep",
@@ -681,8 +681,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.6,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-workflow-standup-report",
@@ -693,8 +693,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.58,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-workflow-weekly-digest",
@@ -705,8 +705,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.58,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-project-manager",
@@ -717,8 +717,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.58,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-draft-email-from-doc",
@@ -729,8 +729,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.58,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-researcher",
@@ -741,8 +741,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.57,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-email-drive-link",
@@ -753,8 +753,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.57,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-save-email-attachments",
@@ -765,8 +765,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.55,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-events-renew",
@@ -777,8 +777,8 @@
       "licenseState": "compatible",
       "shelf": "design-frontend",
       "score": 180.53,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-find-free-time",
@@ -789,8 +789,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.53,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-doc-from-template",
@@ -801,8 +801,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.52,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-plan-weekly-schedule",
@@ -813,8 +813,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.52,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "multi-stage-dockerfile",
@@ -837,8 +837,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.51,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-block-focus-time",
@@ -849,8 +849,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.5,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-label-and-archive-emails",
@@ -861,8 +861,8 @@
       "licenseState": "compatible",
       "shelf": "productivity",
       "score": 180.5,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-reschedule-meeting",
@@ -873,8 +873,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.5,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-save-email-to-doc",
@@ -885,8 +885,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.5,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-schedule-recurring-event",
@@ -897,8 +897,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.49,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-share-doc-and-notify",
@@ -909,8 +909,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.49,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-it-admin",
@@ -921,8 +921,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-batch-invite-to-event",
@@ -933,8 +933,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-collect-form-responses",
@@ -945,8 +945,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-events-from-sheet",
@@ -957,8 +957,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-review-meet-participants",
@@ -969,8 +969,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-review-overdue-tasks",
@@ -981,8 +981,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-customer-support",
@@ -993,8 +993,8 @@
       "licenseState": "compatible",
       "shelf": "customer-support",
       "score": 180.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-event-coordinator",
@@ -1005,8 +1005,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-sales-ops",
@@ -1017,8 +1017,8 @@
       "licenseState": "compatible",
       "shelf": "sales-gtm",
       "score": 180.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-meet-space",
@@ -1029,8 +1029,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-forward-labeled-emails",
@@ -1041,8 +1041,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 180.47,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-hr-coordinator",
@@ -1053,8 +1053,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.46,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-post-mortem-setup",
@@ -1065,8 +1065,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.46,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-modelarmor-sanitize-prompt",
@@ -1077,8 +1077,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.45,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-share-event-materials",
@@ -1089,8 +1089,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.45,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-log-deal-update",
@@ -1101,8 +1101,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 180.44,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "documentation-writer",
@@ -1137,8 +1137,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 179.73,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/dev-tools/java-springboot"
     },
     {
       "name": "playwright-generate-test",
@@ -2253,8 +2253,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 177.91,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/docs-writing/write-coding-standards-from-file"
     },
     {
       "name": "folder-structure-blueprint-generator",
@@ -3045,8 +3045,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 176.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-gmail-send",
@@ -3057,8 +3057,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 176.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-docs",
@@ -3069,8 +3069,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 175.96,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-docs-write",
@@ -3081,8 +3081,8 @@
       "licenseState": "compatible",
       "shelf": "dev-tools",
       "score": 175.61,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-calendar-insert",
@@ -3093,8 +3093,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 175.52,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "github-actions-hardening",
@@ -3201,8 +3201,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 173.75,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor MCP translator; sql-queries already covers dialect drafts from pasted SQL"
     },
     {
       "name": "daily-prep",
@@ -3357,8 +3357,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 171.31,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "generic name and json-render vendor package wrapper"
     },
     {
       "name": "claude-md-improver",
@@ -3393,8 +3393,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 170.37,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/agent-ops/claude-automation-recommender"
     },
     {
       "name": "documentation",
@@ -3897,8 +3897,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.79,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/legal-response"
     },
     {
       "name": "risk-assessment",
@@ -3969,8 +3969,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 167.6,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "duplicates product/sprint-plan already on main"
     },
     {
       "name": "close-management",
@@ -4041,8 +4041,8 @@
       "licenseState": "compatible",
       "shelf": "security-compliance",
       "score": 167.48,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/meeting-briefing"
     },
     {
       "name": "email-sequence",
@@ -4113,8 +4113,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.36,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/legal-brief"
     },
     {
       "name": "vendor-check",
@@ -10317,8 +10317,8 @@
       "licenseState": "compatible",
       "shelf": "personal-life",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "HyperFrames animation asset block, not a catalog job"
     },
     {
       "name": "cut-the-curve",
@@ -12633,8 +12633,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-chat",
@@ -12645,8 +12645,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-chat-send",
@@ -12657,8 +12657,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-classroom",
@@ -12669,8 +12669,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-drive",
@@ -12681,8 +12681,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-drive-upload",
@@ -12693,8 +12693,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-events",
@@ -12705,8 +12705,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-events-subscribe",
@@ -12717,8 +12717,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-forms",
@@ -12729,8 +12729,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-gmail-forward",
@@ -12741,8 +12741,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-gmail-read",
@@ -12753,8 +12753,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-gmail-reply",
@@ -12765,8 +12765,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-gmail-reply-all",
@@ -12777,8 +12777,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-gmail-triage",
@@ -12789,8 +12789,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-keep",
@@ -12801,8 +12801,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-meet",
@@ -12813,8 +12813,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-modelarmor",
@@ -12825,8 +12825,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-modelarmor-create-template",
@@ -12837,8 +12837,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-modelarmor-sanitize-response",
@@ -12849,8 +12849,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-people",
@@ -12861,8 +12861,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-script",
@@ -12873,8 +12873,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-script-push",
@@ -12885,8 +12885,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-shared",
@@ -12897,8 +12897,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-sheets",
@@ -12909,8 +12909,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-sheets-append",
@@ -12921,8 +12921,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-sheets-read",
@@ -12933,8 +12933,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-slides",
@@ -12945,8 +12945,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-tasks",
@@ -12957,8 +12957,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-workflow",
@@ -12969,8 +12969,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "gws-workflow-file-announce",
@@ -12981,8 +12981,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "handoff",
@@ -14229,8 +14229,8 @@
       "licenseState": "compatible",
       "shelf": "skill-authoring",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "overlaps docs-to-skill and skill-author already on main"
     },
     {
       "name": "microsoft-store-publisher",
@@ -14613,8 +14613,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-exec-assistant",
@@ -14625,8 +14625,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "persona-team-lead",
@@ -14637,8 +14637,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "pester-migration",
@@ -15249,8 +15249,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-bulk-download-folder",
@@ -15261,8 +15261,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-compare-sheet-tabs",
@@ -15273,8 +15273,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-copy-sheet-for-new-month",
@@ -15285,8 +15285,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-expense-tracker",
@@ -15297,8 +15297,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-feedback-form",
@@ -15309,8 +15309,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-gmail-filter",
@@ -15321,8 +15321,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-presentation",
@@ -15333,8 +15333,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-shared-drive",
@@ -15345,8 +15345,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-task-list",
@@ -15357,8 +15357,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-create-vacation-responder",
@@ -15369,8 +15369,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-find-large-files",
@@ -15381,8 +15381,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-organize-drive-folder",
@@ -15393,8 +15393,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-send-team-announcement",
@@ -15405,8 +15405,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-share-folder-with-team",
@@ -15417,8 +15417,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-sync-contacts-to-sheet",
@@ -15429,8 +15429,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "recipe-watch-drive-changes",
@@ -15441,8 +15441,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "Google Workspace CLI wrapper; catalog skills work from material the user supplies and do not run vendor CLIs or mutate mail and calendars"
     },
     {
       "name": "referrals",
@@ -15957,8 +15957,8 @@
       "licenseState": "compatible",
       "shelf": "personal-life",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/devops-cloud/servicehealth-incident-correlation"
     },
     {
       "name": "setup",
@@ -22425,8 +22425,8 @@
       "licenseState": "compatible",
       "shelf": "personal-life",
       "score": 144.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor catalog fetch and Google product routing"
     },
     {
       "name": "generate-skill",
@@ -26577,8 +26577,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 139.99,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/finance-ops/invoice"
     },
     {
       "name": "invoice",
@@ -26589,8 +26589,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 139.99,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "duplicate of nexu-io invoice template already imported as invoice"
     },
     {
       "name": "aws-resilience-lifecycle",
@@ -27657,8 +27657,8 @@
       "licenseState": "compatible",
       "shelf": "skill-authoring",
       "score": 139.13,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "SKILL.md missing at plugins/skill-creator/skills/skill-creator/SKILL.md"
     },
     {
       "name": "traction-eos",
@@ -29901,8 +29901,8 @@
       "licenseState": "compatible",
       "shelf": "skill-authoring",
       "score": 135.68,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "overlaps writing-skills already on main"
     },
     {
       "name": "design-systems-slds-validate",
@@ -31629,8 +31629,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 133.1,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor CLI wrapper for OKX DEX market data; catalog prefers sourced notes over vendor installs"
     },
     {
       "name": "parasite-seo",
@@ -31653,8 +31653,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 132.92,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "signs, sends, swaps, and broadcasts on-chain transactions; crypto shelf is read-only"
     },
     {
       "name": "affiliate-marketing",
@@ -32145,8 +32145,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 132.57,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "routes buy/sell/snipe, deposits, and staking; crypto shelf is read-only"
     },
     {
       "name": "website-structure",
@@ -32217,8 +32217,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 132.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor install and Onchain OS onboarding guide"
     },
     {
       "name": "hr-pro",
@@ -33429,8 +33429,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "implements minting NFT contracts and marketplace flows; crypto shelf is read-only"
     },
     {
       "name": "north-star-metric",
@@ -34113,8 +34113,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "runs Hardhat/Foundry suites with private keys and mainnet forks"
     },
     {
       "name": "workflow-orchestration-patterns",
@@ -34545,8 +34545,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: references/subscription.md"
     },
     {
       "name": "okx-ai",
@@ -34557,8 +34557,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor Dev Kit and OKX.AI marketplace operations"
     },
     {
       "name": "okx-defi",
@@ -34569,8 +34569,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "manages deposits, staking, liquidity, and withdrawals; crypto shelf is read-only"
     },
     {
       "name": "okx-mcp-services",
@@ -34581,8 +34581,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "wallet-backed vendor API credentials and MCP service wrapper"
     },
     {
       "name": "extension-to-functions-codebase",
@@ -42009,8 +42009,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 120.6,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "duplicates token-research-brief and includes investment-thesis framing"
     },
     {
       "name": "customer-success",
@@ -42369,8 +42369,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 120.33,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "overlaps the invoice draft; keep one invoice layout skill"
     },
     {
       "name": "prd-close",
@@ -42561,8 +42561,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 120.16,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "sends invoices and reminder sequences"
     },
     {
       "name": "pdf-form-filler",
@@ -42621,8 +42621,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 120.13,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vague invoice helper overlapping invoice-line-check and invoice draft"
     },
     {
       "name": "invoice-organizer",
@@ -46497,8 +46497,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 90.06,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "wallet signing and Move publish; crypto shelf is read-only"
     },
     {
       "name": "skill",

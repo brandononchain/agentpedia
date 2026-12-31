@@ -591,3 +591,19 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/competitor-profiling/SKILL.md
 - options-payoff, Copyright (c) 2025 Alex Yang, MIT
   Source: https://github.com/himself65/finance-skills/blob/f318f0d19a953b8633db383c7002b359efce02a0/plugins/market-analysis/skills/options-payoff/SKILL.md
+- servicehealth-incident-correlation, Copyright Google, Apache-2.0
+  Source: https://github.com/google/skills/blob/6b178b3d204f26def0ba36df99090e288b3ed469/skills/cloud/servicehealth-incident-correlation/SKILL.md
+- invoice, Copyright 2026 Open Design contributors, Apache-2.0
+  Source: https://github.com/nexu-io/open-design/blob/f7894f75dc31e4600f70f4becfbf7a6ce4147381/design-templates/invoice/SKILL.md
+- java-springboot, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/a76e5d427864407dd014a49602153da65083da3e/skills/java-springboot/SKILL.md
+- write-coding-standards-from-file, Copyright GitHub, Inc., MIT
+  Source: https://github.com/github/awesome-copilot/blob/a76e5d427864407dd014a49602153da65083da3e/skills/write-coding-standards-from-file/SKILL.md
+- claude-automation-recommender, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-plugins-official/blob/c9308d8f85c0dd11919e9c9620743e5246980241/plugins/claude-code-setup/skills/claude-automation-recommender/SKILL.md
+- legal-response, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/legal-response/SKILL.md
+- meeting-briefing, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/meeting-briefing/SKILL.md
+- legal-brief, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/brief/SKILL.md
