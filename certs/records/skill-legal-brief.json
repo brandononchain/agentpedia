@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:561ce77603356f5793ede268ac3490abdc00818ee669160f55fab58c00a32554",
+  "id": "skill-legal-brief",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "legal-brief"
+  },
+  "tier": "listed"
+}

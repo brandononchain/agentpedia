@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:7ee919f2070b97ac5a7adbb5f22a0fddeb765dc175f7038b559c58778de1327e",
+  "id": "skill-servicehealth-incident-correlation",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "servicehealth-incident-correlation"
+  },
+  "tier": "listed"
+}

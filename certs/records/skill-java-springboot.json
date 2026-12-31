@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:07ddba30457a36c9da588fc4d8b173ee07e47e921533ae9c6c6a8a453d006999",
+  "id": "skill-java-springboot",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "java-springboot"
+  },
+  "tier": "listed"
+}

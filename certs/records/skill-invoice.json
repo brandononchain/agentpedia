@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:53d0159cfdd972e93f8365370c4aa3a13332d6a8ceaaa7560d2545c52d40f6ea",
+  "id": "skill-invoice",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "invoice"
+  },
+  "tier": "listed"
+}

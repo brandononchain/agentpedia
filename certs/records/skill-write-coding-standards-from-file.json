@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:b97cde8e013f3b2ac0d17b6b50e4519262bffce246c1591005c51e250f9f6271",
+  "id": "skill-write-coding-standards-from-file",
+  "issuedAt": "2026-12-31",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "1bd372eeaf1c2ba6c16fda3752f7abf86513cffb",
+  "subject": {
+    "kind": "skill",
+    "name": "write-coding-standards-from-file"
+  },
+  "tier": "listed"
+}
