@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:3106f4f2ea899a7255257bf096e79d0e545c505ebe8918734cfc5d7f8c8d22b4",
+  "id": "skill-invention-intake",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "invention-intake"
+  },
+  "tier": "listed"
+}

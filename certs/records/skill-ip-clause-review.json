@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:adc702e998f8bf8aded60f169e6ff057c7f63c2c07fccdc4124a165568d5061a",
+  "id": "skill-ip-clause-review",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "ip-clause-review"
+  },
+  "tier": "listed"
+}

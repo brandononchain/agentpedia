@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:6d9a6bb1afbe721b4f6383a773f803d79a98cdaeb972a65732c3eb4ab1a92119",
+  "id": "skill-claim-chart",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "claim-chart"
+  },
+  "tier": "listed"
+}

@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:50963a2ed0c1e0cf300c4f5338326a7598c61252f76c645ce61d3cf47f24de5d",
+  "id": "skill-catalyst-calendar",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "catalyst-calendar"
+  },
+  "tier": "listed"
+}

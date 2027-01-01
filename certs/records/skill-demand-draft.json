@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:8a5c6a971f3ae59915f75c8a4c41e8e17e3f072e26c55752c3a2769b8aa17ee1",
+  "id": "skill-demand-draft",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "demand-draft"
+  },
+  "tier": "listed"
+}

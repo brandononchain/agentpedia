@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:c5a1d1b2d13af4123f87d5e38f87044ff7074c9683617b01fce92d86934a64e3",
+  "id": "skill-chronology",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "chronology"
+  },
+  "tier": "listed"
+}
