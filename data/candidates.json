@@ -6,9 +6,9 @@
     "compatible": 3875,
     "readmeOnly": 17,
     "withPath": 3872,
-    "queued": 3377,
-    "imported": 276,
-    "rejected": 239,
+    "queued": 3215,
+    "imported": 286,
+    "rejected": 391,
     "discovered": 6693
   },
   "candidates": [
@@ -1137,8 +1137,8 @@
       "licenseState": "compatible",
       "shelf": "data-engineering",
       "score": 179.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "playwright-generate-test",
@@ -2253,8 +2253,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 177.91,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "folder-structure-blueprint-generator",
@@ -3393,8 +3393,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 170.37,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "documentation",
@@ -3897,8 +3897,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.79,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "risk-assessment",
@@ -3969,8 +3969,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 167.6,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "duplicates sprint-plan already on the product shelf"
     },
     {
       "name": "close-management",
@@ -4041,8 +4041,8 @@
       "licenseState": "compatible",
       "shelf": "security-compliance",
       "score": 167.48,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "email-sequence",
@@ -4113,8 +4113,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.36,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69 as legal-brief"
     },
     {
       "name": "vendor-check",
@@ -4149,8 +4149,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 167.34,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/triage-nda"
     },
     {
       "name": "draft-offer",
@@ -4737,8 +4737,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 166.22,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "connector chain that reads calendar and mail and posts to Slack"
     },
     {
       "name": "agents-sdk",
@@ -5205,8 +5205,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 165.54,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/trading/catalyst-calendar"
     },
     {
       "name": "morning-note",
@@ -5481,8 +5481,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.89,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "unclear name; clinic drafting of pleadings is legal work product, not a catalog checklist"
     },
     {
       "name": "seo",
@@ -5505,8 +5505,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.4,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/policy-monitor"
     },
     {
       "name": "dpa-review",
@@ -5529,8 +5529,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.31,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/chronology"
     },
     {
       "name": "claim-chart",
@@ -5541,8 +5541,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.29,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/claim-chart"
     },
     {
       "name": "marketing-claims-review",
@@ -5565,8 +5565,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.24,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/demand-draft"
     },
     {
       "name": "reg-gap-analysis",
@@ -5589,8 +5589,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.22,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/ip-clause-review"
     },
     {
       "name": "invention-intake",
@@ -5601,8 +5601,8 @@
       "licenseState": "compatible",
       "shelf": "legal-contracts",
       "score": 162.21,
-      "status": "queued",
-      "reason": ""
+      "status": "imported",
+      "reason": "imported to skills/legal-contracts/invention-intake"
     },
     {
       "name": "cease-desist",
@@ -15933,8 +15933,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: seo-audit already on main and in open PR #35"
     },
     {
       "name": "server-side-conversion-tracking",
@@ -15957,8 +15957,8 @@
       "licenseState": "compatible",
       "shelf": "personal-life",
       "score": 152.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "setup",
@@ -18693,8 +18693,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 146.94,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: seo-audit already on main and in open PR #35"
     },
     {
       "name": "seo-audit",
@@ -18705,8 +18705,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 146.94,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: seo-audit already on main and in open PR #35"
     },
     {
       "name": "local-seo",
@@ -26577,8 +26577,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 139.99,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "invoice",
@@ -26589,8 +26589,8 @@
       "licenseState": "compatible",
       "shelf": "finance-ops",
       "score": 139.99,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: already in open unmerged PR #69"
     },
     {
       "name": "aws-resilience-lifecycle",
@@ -31629,8 +31629,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 133.1,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor CLI wrapper for OKX Onchain OS market queries"
     },
     {
       "name": "parasite-seo",
@@ -31653,8 +31653,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 132.92,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor wallet wrapper that signs, swaps, and broadcasts"
     },
     {
       "name": "affiliate-marketing",
@@ -32145,8 +32145,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 132.57,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor CLI wrapper; crypto shelf is read-only"
     },
     {
       "name": "website-structure",
@@ -32217,8 +32217,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 132.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor install and onboarding wrapper"
     },
     {
       "name": "hr-pro",
@@ -33429,8 +33429,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "implements minting contracts; crypto shelf is read-only"
     },
     {
       "name": "north-star-metric",
@@ -34113,8 +34113,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 130.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "runs contract suites with keys; crypto shelf is read-only"
     },
     {
       "name": "workflow-orchestration-patterns",
@@ -34545,8 +34545,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "lint 75: error link.relative.missing: relative path does not exist: references/subscription.md"
     },
     {
       "name": "okx-ai",
@@ -34557,8 +34557,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor CLI wrapper for OKX.AI marketplace"
     },
     {
       "name": "okx-defi",
@@ -34569,8 +34569,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor DeFi wrapper including deposits, staking, and withdrawals"
     },
     {
       "name": "okx-mcp-services",
@@ -34581,8 +34581,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 128.73,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "vendor wrapper that uses wallet-backed credentials"
     },
     {
       "name": "extension-to-functions-codebase",
@@ -35157,8 +35157,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 126.19,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: seo-audit already on main and in open PR #35"
     },
     {
       "name": "firecrawl-lead-gen",
@@ -40701,8 +40701,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 122.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: seo-audit already on main and in open PR #35"
     },
     {
       "name": "seo-auditor",
@@ -40713,8 +40713,8 @@
       "licenseState": "compatible",
       "shelf": "marketing",
       "score": 122.0,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "skipped: seo-audit already on main and in open PR #35"
     },
     {
       "name": "session-handoff",
@@ -42009,8 +42009,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 120.6,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "duplicates token-research-brief"
     },
     {
       "name": "customer-success",
@@ -46497,8 +46497,8 @@
       "licenseState": "compatible",
       "shelf": "crypto-onchain",
       "score": 90.06,
-      "status": "queued",
-      "reason": ""
+      "status": "rejected",
+      "reason": "wallet signing and Move publish"
     },
     {
       "name": "skill",

@@ -591,3 +591,19 @@ Upstream skills adapted into this catalog:
   Source: https://github.com/coreyhaines31/marketingskills/blob/47035bbd89c1b472dc54c011189d234d68e9c234/skills/competitor-profiling/SKILL.md
 - options-payoff, Copyright (c) 2025 Alex Yang, MIT
   Source: https://github.com/himself65/finance-skills/blob/f318f0d19a953b8633db383c7002b359efce02a0/plugins/market-analysis/skills/options-payoff/SKILL.md
+- triage-nda, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/knowledge-work-plugins/blob/cda82fc853026cda5cfac488ea6d931cf5c89859/legal/skills/triage-nda/SKILL.md
+- catalyst-calendar, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/financial-services/blob/18162e3e891fc005e5e44523e392e73a1a202da8/plugins/vertical-plugins/equity-research/skills/catalyst-calendar/SKILL.md
+- policy-monitor, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/privacy-legal/skills/policy-monitor/SKILL.md
+- chronology, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/litigation-legal/skills/chronology/SKILL.md
+- claim-chart, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/litigation-legal/skills/claim-chart/SKILL.md
+- demand-draft, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/litigation-legal/skills/demand-draft/SKILL.md
+- ip-clause-review, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/ip-legal/skills/ip-clause-review/SKILL.md
+- invention-intake, Copyright Anthropic, Apache-2.0
+  Source: https://github.com/anthropics/claude-for-legal/blob/4a6c651889c97cc9140580363c73e0eb17379c2b/ip-legal/skills/invention-intake/SKILL.md
