@@ -1,0 +1,13 @@
+{
+  "contentDigest": "sha256:306e171aa1ba7e1fd8df6d47ba5cab28561d2469a9bdbb0c4a279ddade4cec47",
+  "id": "skill-triage-nda",
+  "issuedAt": "2027-01-01",
+  "review": null,
+  "schema": "agentpedia.certificate-record.v1",
+  "sourceCommit": "444d803b8951ace00d8dba92ec5cdd910499c65a",
+  "subject": {
+    "kind": "skill",
+    "name": "triage-nda"
+  },
+  "tier": "listed"
+}
